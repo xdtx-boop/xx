@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <!--
+	1:color   设置字体颜色,也可以设置其他颜色
+	2:font-size
+	3:font-family可以指定文字的字体类型
+	4:@font-face 
+     第一步：先定义
+     第二步：再使用
+	-->
+    <style>
+      /* 第一步：先定义 */
+      @font-face {
+        /* 给你的字体起名字 */
+        font-family: "qn";
+        /* 字体路径 */
+        src: url(./字体/XiangJiaoKuanMaoShuaLingGanTi-2.ttf);
+        /* src: url(./字体/QingNiaoHuaGuangJianMeiHei-2.ttf); */
+
+      }
+      .p1 {
+        color: red;
+        /* font-size: 30px; */
+        /* font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+        /* 使用 */
+        font-family: "qn";
+      }
+    </style>
+  </head>
+  <body>
+    <p>烦孔血与尺井普生创。Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, ex. </p>
+    <p class="p1">持谓由老一落以家一者上脱皇而不才，定王。 Lorem ipsum dolor sit amet.</p>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>symbol</title>
+  </head>
+  <body>
+    <script>
+      //创建方式
+      //1:创建Symbol
+      //   let s1=Symbol('s1')
+      //   let s2=Symbol('s2')
+      //   console.log(s1);
+      //   console.log(s2);
+      //   console.log(s1===s2);
+
+      /*  Symbol()函数可以接受一个字符串作为参数，
+        表示对 Symbol 实例的描述。
+        这主要是为了在控制台显示，比较容易区分。 */
+
+      //2:Symbol.for 创建
+      let s1 = Symbol.for();
+      let s2 = Symbol.for();
+      console.log(s1);
+      console.log(s2);
+      console.log(s1===s2);
+      
+      
+      
+
+      //注意事项
+      //1:不能与其他数据进行运算
+    </script>
+  </body>
+</html>

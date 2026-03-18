@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 跨域：概念，解决跨域：
+      // jsonp :html中有一些标签天生具有跨域能力，例如img、link、script···，
+      // 利用script发送get请求，得到请求结果，就是jsonp
+      function handler(data) {
+        console.log(data);
+      }
+    </script>
+    <!-- 发送get请求 -->
+    <script src="http://127.0.0.1:8000/list"></script>
+    <!-- <script>
+        handler()
+    </script> -->
+  </body>
+</html>

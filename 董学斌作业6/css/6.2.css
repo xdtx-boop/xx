@@ -1,0 +1,51 @@
+@import url(./q/6.css);
+
+body>div {
+    display: block;
+    width: 200px;
+    height: 170px;
+}
+
+#d1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px 10px 10px;
+}
+div>span{
+    font: 500 20px arial;
+}
+.sp1{
+    color: #9C9C9C;
+    font-size: 16px;
+}
+ul {
+    list-style-type: none;
+    padding-left: 10px;
+}
+li{
+    margin:0;
+    padding: 2px 0 2px 0;
+}
+a>span {
+    display: inline-block;
+    background-color: #FDEFEE;
+    color: #E1241B;
+    width: 40px;
+    height: 25px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a {
+    display: block;
+    color: #9B9B9B;
+    white-space: nowrap;
+    text-overflow:ellipsis;
+    overflow: hidden;
+    margin:0 0 0 0;
+}
+a:hover{
+    color: red;
+}

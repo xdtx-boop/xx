@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /*
+      Math
+        -Math和其他的对象不同，它不是一个构造函数
+          它属于一个工具类，不用创建对象，它里面封装了数学运算相关的属性和方法
+ */
+      /*
+            Math.PI 表示圆周率 
+            Math.abs()可以用来计算一个数的绝对值
+            Math.ceil() 可以用来对一个数向上取整，小数位只要有值，就自动进1
+            Math.floor() 可以对一个数进行向下取整，小数部分会被舍掉
+            Math.round() 可以对一个数进行四舍五入取整
+            Math.random() 可以生成一个0-1之间的随机数
+                          -生成一个0-x之间的随机数Math.round(Math.random()*x)
+                          -生成一个x-y之间的随机数Math.round(Math.random()*（y-x)+x
+            Math.max() 可以获取多个数中的最大值
+            Math.min() 可以获取多个数中的最小值
+            Math.pow(x,y) 返回x的y次幂
+            Math.sqrt()  对一个数进行开方运算
+        */
+      // console.log(Math.PI);//属性
+      // console.log(Math.abs(-1));//方法
+      let res = Math.ceil(2.1);
+      res = Math.floor(2.9);
+      res = Math.round(2.6);
+      res = Math.random();
+      // let arr = [];
+      // for (let i = 0; i < 100; i++) {
+      //   // 取0-10之间的随机整数
+      //   // res = Math.round(Math.random() * 10);
+      //   // res = Math.floor(Math.random() * (100 + 1));
+      //   // 取一个10-50之间的随机整数
+      //   //  Math.round(Math.random() * （y-x）)+x;
+      //   // res = Math.round(Math.random() * 40)+10;
+      //   // Math.floor(Math.random() * (y-x + 1))+x;
+      //   res = Math.floor(Math.random() * (40 + 1)) + 10;
+
+      //   arr.push(res);
+      // }
+      // console.log(arr);
+
+      let arr = [10, 2, 301, 40, 204, 34];
+      // let i = Math.floor(Math.random() * arr.length);
+      // console.log(arr[i]); //0--5
+
+      res=Math.max(...arr)
+      res=Math.min(...arr)
+      res=Math.pow(2,3) //x的y次方
+      res=3**2 //x的y次方   es新增的写法
+      res=Math.sqrt(9)
+      console.log(res);
+      
+
+      // 猜数字小游戏
+      /*  var trueNum = Math.floor(Math.random() * 100 + 1);
+      var num = +prompt("请输入数字");
+      console.log(trueNum);
+      while (true) {
+        if (trueNum < num) {
+          alert("大了");
+          num = +prompt("请输入数字");
+        } else if (trueNum > num) {
+          alert("小了");
+          num = +prompt("请输入数字");
+        } else {
+          alert("恭喜你");
+          break;
+        }
+      } */
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -1,0 +1,18 @@
+#box1 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  margin-bottom: 10px;
+}
+#box2 {
+  width: 200px;
+  height: 200px;
+  background-color: pink;
+  margin-bottom: 10px;
+}
+#box3 {
+  width: 100px;
+  height: 100px;
+  background-color: yellow;
+  margin-bottom: 10px;
+}

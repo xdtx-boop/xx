@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>this和参数实现</title>
+  </head>
+  <body>
+    <input type="text" name="" id="" />
+    <script>
+      var int = document.querySelector("input");
+      // 需求：输出输入的内容
+      function inputChange() {
+        console.log(this.value);
+      }
+      // 不加防抖函数，不停的搜索
+      // int.addEventListener("keyup", inputChange);
+      // 加入防抖函数
+      int.addEventListener("keyup", debounce(inputChange, 1000));
+
+      //  防抖函数二：this和参数实现
+
+      function debounce(fn, delay) {
+        // console.log(this, "debounce"); //这里的this指向的是window
+        // 1、定义一个定时器，保存上一次的定时器
+        var timer = null;
+        // 2、真正执行的函数,传入参数
+        return function (...ages) {
+          //3、保存this,此时的this指向的是input
+          var _this = this;
+          // 4、判断定时器是否存在，清除定时器
+          if (timer) clearTimeout(timer);
+          // 重新调用setTimerout
+          timer = setTimeout(function () {
+            //console.log(this);//定时器里的this指向widow
+            // fn()直接执行，this指向window，要用前面保存好的this
+            fn.apply(_this, ages);
+            timer = null;
+          }, delay);
+        };
+      }
+    </script>
+  </body>
+</html>

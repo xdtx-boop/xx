@@ -1,0 +1,5 @@
+@import url(../comon/reset.css);
+@import url(../comon/base.css);
+@import url(../comon/header.css);
+@import url(./main.css);
+@import url(./footer.css);

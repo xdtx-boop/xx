@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>02.替换删除节点</title>
+  </head>
+  <body>
+    <!-- 需求一：点击按钮1，将《金瓶梅》替换为《水浒传》
+           需求二：点击按钮2，删除《金瓶梅》
+    -->
+    <button>替换</button>
+    <button>删除</button>
+    <ul>
+      <li>《红楼梦》</li>
+      <li>《三国演义》</li>
+      <li>《西游记》</li>
+      <li>《金瓶梅》</li>
+    </ul>
+    <script>
+      var btns = document.querySelectorAll("button");
+      var ul = document.querySelector("ul");
+      var jpm = ul.children[3];
+      btns[0].onclick = function () {
+        // 创建《水浒传》节点
+        const liEle = document.createElement("li");
+        const text = document.createTextNode("《水浒传》");
+        liEle.appendChild(text);
+        // 替换节点
+        ul.replaceChild(liEle, jpm);
+      };
+      btns[1].onclick = function () {
+        // 删除节点写法一
+        // ul.removeChild(jpm)
+        // 删除节点写法二
+        jpm.parentNode.removeChild(jpm);
+      };
+    </script>
+  </body>
+</html>

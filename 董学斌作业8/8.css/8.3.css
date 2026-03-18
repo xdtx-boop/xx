@@ -1,0 +1,39 @@
+@import url(./css/8.css);
+body>div{
+    width: 400px;
+    margin: 25px;
+    border: 1px black solid;
+}
+img{
+    width: 400px;
+}
+h3{
+    width: 370px;
+    margin: 16px 16px 16px 16px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+p{
+        width: 370px;
+    margin: 16px 16px 16px 16px;
+    font:normal normal 400 14px/1em arial;
+    color: gray;
+}
+#d1{
+    width: 370px;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    margin: 16px 16px 16px 16px;
+    padding: 5px;
+}  
+span{
+    font:normal normal 400 14px/1em arial;
+    color: gray;
+}
+a{
+    font: normal normal 400 14px/1em arial;
+    color: red
+    ;
+}

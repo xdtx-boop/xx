@@ -1,0 +1,7 @@
+#arrows {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-color: transparent transparent transparent red;
+  border-width: 40px;
+}

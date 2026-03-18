@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      //第一种方式：new 构造函数  创建对象
+      // 适用场景：不太清楚后期添加什么属性和方法
+      // var obj = new Object();
+      /*第二种方式：使用对象字面量，来创建一个对象 
+     需求：创建对象：
+        添加name、age、sex属性
+        添加sayHi方法 
+     */
+      // let obj={} //=== new Object()
+      // // console.log(typeof obj);
+      // // console.log(Object.prototype.toString.call(obj));
+      // obj.name='jack'
+      // console.log(obj);
+      // 适用场景：对象创建时，就清楚有什么属性和方法
+      // let fun = function () {
+      //   console.log("方法写法一");
+      // };
+      // function fun() {
+      //   console.log("方法写法四");
+      // }
+      // let obj = {
+      //   name: "jack",
+      //   age: 18,
+      //   // say: fun,//匿名函数创建,变量名
+      //   // say: function () {
+      //   //   console.log("方法写法二");
+      //   // },
+      //   // say: () => {
+      //   //   console.log("方法写法三");
+      //   // },
+      //   // say: fun,//声明函数创建，函数名
+      //   say() {
+      //     console.log("方法写法五：es6简写方法");
+      //   },
+      // };
+      // obj.say();
+
+      /* 
+      调用对象的属性  对象名.属性名
+                    对象名['属性名']
+      调用对象的方法  对象名.方法名 
+      */
+     let age=prompt('请输入你的年龄')
+      let per = {
+        name: "jack",
+        // 方法的简写
+        say() {
+          console.log("hello");
+        },
+        // 对象的属性名和属性值一致，简写一个,es6的写法
+        // age:age
+        age
+      };
+      console.log(per);
+      
+    </script>
+  </head>
+  <body></body>
+</html>

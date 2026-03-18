@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>01.Navigator</title>
+    <script>
+      console.log(navigator.appName); //Netscape  网景公司
+      console.log(navigator.userAgent);
+      /* 
+         Chrome
+         Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.69 Safari/537.36
+    */
+      //判断浏览是不是谷歌
+      if (/Chrome/i.test(navigator.userAgent)) {
+        alert("谷歌");
+      } else if (/firefox/i.test(navigator.userAgent)) {
+        alert("火狐");
+      } else if (/msie/i.test(navigator.userAgent)) {
+        alert("ie");
+        //在ie11中已经将微软和ie相关的标志都已经去除了，所以我们基本上
+        //不能通过userAgent来识别一个浏览器是否是ie11了
+        /* 如果userAgent不能判断，还可以通过一些浏览器中特有的对象
+               来判断浏览器的信息   例如ActiveActiveXObejct */
+      } else if ("ActiveXObject" in Window) {
+        alert("你是ie");
+      } else {
+        alert("你不是ie");
+      }
+    </script>
+  </head>
+  <body></body>
+</html>

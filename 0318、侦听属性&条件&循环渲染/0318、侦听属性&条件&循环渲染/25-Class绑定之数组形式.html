@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Class绑定之数组形式</title>
+    <script src="./js/vue.js"></script>
+    <style>
+      .static {
+        border: 1px solid black;
+        width: 100px;
+        height: 100px;
+      }
+
+      .active {
+        background-color: green;
+      }
+
+      .text-danger {
+        color: red;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="app">
+      <h1>{{msg}}</h1>
+      <!-- 静态写法 -->
+      <div>{{msg}}</div>
+      <br />
+      <!-- 动态写法：动静结合 -->
+      <!-- 写法一、直接类名，此时的类名必须要在css中被注册使用 -->
+      <div class="static" :class="['active','text-danger']">{{msg}}</div>
+      <br />
+      <!-- 写法二、数组中放变量名 -->
+      <div class="static" :class="[c1,c2]">{{msg}}</div>
+      <br />
+      <!-- 写法三、直接定义数组 -->
+      <div class="static" :class="styles">{{msg}}</div>
+      <!-- 适用场景：当样式的个数不确定，并且样式的名字也不确定的时候，可以采用数组形式。 -->
+    </div>
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "Class绑定之数组形式",
+            c1: "active",
+            c2: "text-danger",
+            styles: ["active", "text-danger"],
+          };
+        },
+      });
+    </script>
+  </body>
+</html>

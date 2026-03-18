@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <style>
+      .box {
+        width: 300px;
+        height: 300px;
+        background-color: #ccc;
+      }
+      .box1,
+      .box2 {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        /* 2、转换元素的性质 
+        display: ;
+          可选值：
+            none  隐藏元素
+            block  将元素转成块元素
+            inline 将元素转成行内元素
+            inline-block  将元素转成行内块元素
+
+        使用将块元素转成行内块元素，从而使元素横向排列的这种方式，我们要慎用    
+        */
+        display: inline-block;
+      }
+      .box2 {
+        background-color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 
+			1、文档流（normal flow）
+          我们创建的元素（标签）默认情况下，都在文档流中。
+          元素（标签）分为两种状态：在文档流中，脱离文档流
+						 
+			元素在文档流中的特点
+				块元素 
+           1:会独占一行
+           2:块元素的宽度默认是父元素的100%
+           3:块元素的高度默认是被内容撑开的
+				内联元素（行内元素）
+           1:不会独占一行
+           2:宽度高度默认都是被内容撑开的，不能自己定义宽高
+        行内块元素
+          1、兼具块元素，行内元素的特点
+          2、三像素空白
+          一旦元素脱离文档流了，它就不再区分块、行内、行内块了，在文档流中所具有的特点
+        也就不复存在
+
+      
+		-->
+    <div class="box">
+      <div class="box1">box1</div>
+      <div class="box2">box2</div>
+    </div>
+  </body>
+</html>

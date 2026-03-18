@@ -1,0 +1,39 @@
+@import url(./10css/10.css);
+
+main {
+    width: 750px;
+    margin: 50px 0 0 50px;
+}
+
+h3 {
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+
+}
+
+ul {
+    width: 700px;
+    overflow: hidden;
+
+}
+
+h3 span {
+    font: normal normal 700 25px/2em arial;
+
+}
+
+li:nth-child(2n) {
+    float: right;
+    margin: 20px 20px 20px 0;
+}
+
+li:nth-child(2n+1) {
+    float: left;
+    margin: 20px 20px 20px 20px;
+}
+
+li p {
+    font: normal normal 400 16px/2em arial;
+
+}

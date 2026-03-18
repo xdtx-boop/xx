@@ -1,0 +1,157 @@
+.zdl {
+    width: 160px;
+    float: left;
+}
+
+.zdl dt {
+    height: 17.5px;
+    margin: -1px 0 26px 0;
+}
+
+.zdl dd {
+    height: 18px;
+    margin: 10px 0 0;
+
+}
+
+.zdl dd a {
+    font-size: 12px;
+    color: #757575;
+}
+
+.ddd {
+    padding: 10px !important;
+}
+
+.dh {
+    background-color: transparent !important;
+}
+
+.help {
+
+    padding: 10px;
+    width: 1223px;
+    height: 80px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    border-bottom: 1px black solid;
+}
+
+.help li {
+    float: left;
+    width: 19.8%;
+    /* 关键3：li高度从25px改成适配雪花图的高度 */
+    height: 60px;
+    font-size: 16px;
+    /* 关键4：行高改成和li高度一致，垂直居中 */
+    line-height: 60px;
+    text-align: center;
+    border-left: 1px #E0E0E0 solid;
+    /* 新增：让li内部元素垂直居中更稳 */
+    box-sizing: border-box;
+    padding: 0 10px;
+}
+
+.help .helpli {
+    border-left: none;
+}
+
+.help li>a {
+    color: #616161;
+    transition: color .2s;
+    font-size: 16px;
+    /* 新增：让a标签支持内部元素对齐 */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.help li>a>i {
+    font-size: 24px;
+    color: #616161;
+    transition: color .2s;
+    vertical-align: middle;
+    margin-right: 2px;
+}
+
+/* 雪花图样式（微调适配修改后的help） */
+.xht-icon {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: url("../../img/xht.png") no-repeat;
+    background-size: 308px 234px;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+/* 适配截图里“多”在左下角，调整定位 */
+.xht-duo {
+    background-position: 0 -193px;
+}
+
+.xht-kuai {
+    background-position: -40px -193px;
+    /* 快：x轴左移65px */
+}
+
+.xht-hao {
+    background-position: -80px -193px;
+    /* 好：x轴左移130px */
+}
+
+.xht-sheng {
+    background-position: -120px -193px;
+    /* 省：x轴左移195px */
+}
+
+.xht-icon1 {
+    display: inline-block;
+    width: 120px;
+    /* 适配“图标+文字”的完整宽度 */
+    height: 30px;
+    /* 适配文字行高，完整显示内容 */
+    background: url("../../img/xht.png") no-repeat;
+    background-size: 308px 234px;
+    /* 保持原图尺寸 */
+    vertical-align: middle;
+    margin: 2px 0;
+
+    /* 每个区域留间距，避免重叠 */
+}
+
+.xht-1 {
+    background-position: -200px 0px;
+    /* 定位到第一个网站完整区域 */
+}
+
+/* 2. 诚信网站（完整图标+文字） */
+.xht-2 {
+    background-position: -200px -45px;
+    /* 定位到第二个网站完整区域 */
+}
+
+/* 3. 网络警察报警网站（完整图标+文字） */
+.xht-3 {
+    background-position: -200px -80px;
+    /* 定位到第三个网站完整区域 */
+}
+
+/* 4. 可信网站信用评价（完整图标+文字） */
+.xht-4 {
+    background-position: -200px -115px;
+    /* 定位到第四个网站完整区域 */
+}
+
+/* 5. 经营型网站备案信息（完整图标+文字） */
+.xht-5 {
+    background-position: -200px -150px;
+    /* 定位到第五个网站完整区域 */
+}
+
+.z1 {
+    display: flex;
+
+}

@@ -1,0 +1,13 @@
+@import url(./comon/public.css);
+
+header {
+    width: 400px;
+    height: 50px;
+    background-color: green;
+}
+
+main {
+    width: 400px;
+    height: 400px;
+    background-color: pink;
+}

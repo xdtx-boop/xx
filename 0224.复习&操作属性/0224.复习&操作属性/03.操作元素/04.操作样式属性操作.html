@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>04.操作样式属性操作</title>
+    <style>
+      div {
+        width: 100px;
+        height: 100px;
+        background-color: #bfa;
+      }
+      .box1 {
+        width: 200px;
+        height: 200px;
+        background-color: #f00;
+        font-size: 24px;
+        color: #fff;
+      }
+      .box2 {
+        border: 10px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box box2">box</div>
+    <script>
+      let boxEle = document.querySelector(".box");
+      // 需求1：点击div，div颜色变色，用行内样式实现
+      // boxEle.addEventListener("click", function () {
+      //   // 写法一
+      //   // boxEle.style = "background-color: #f00;font-size: 24px; color: #fff;";
+      //   // 写法二
+      //   boxEle.style.backgroundColor = "#f00";
+      //   boxEle.style.fontSize = "30px";
+      //   boxEle.style.color = "#fff";
+      // });
+      // 需求2:鼠标移入，div的宽高发生变化，字体大小变化，字体加粗
+      boxEle.addEventListener("mouseover", function () {
+        boxEle.className = "box box1 box2";
+        // 添加类名
+        // boxEle.classList.add("box1");
+        // 移除类名
+        // boxEle.classList.remove("box2");
+        // 没有则加，有则删除
+        // boxEle.classList.toggle('box')
+      });
+      /* 
+        补充：js里有个this的存在，在不同的情况下，指代不同的内容，
+          在事件函数里，this指代调用者，也就是指向事件源
+        */
+    </script>
+  </body>
+</html>

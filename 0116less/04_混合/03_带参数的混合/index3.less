@@ -1,0 +1,16 @@
+//带参数的混合 
+.box(@w, @h, @b, @c) {
+    //形参
+    width: @w;
+    height: @h;
+    margin-bottom: @b;
+    background-color: @c;
+}
+
+#box1 {
+    .box(100px, 100px, 10px, red) //实参
+}
+
+#box2 {
+    .box(50px, 50px, 20px, pink)
+}

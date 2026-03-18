@@ -1,0 +1,59 @@
+@import url(../css/z/z.css);
+
+.bj {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kj {
+    width: 1300px;
+    height: 500px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-content: space-around;
+    transform-style: preserve-3d;
+    transition: all 1s linear;
+}
+
+.kj>div {
+    width: 400px;
+    height: 230px;
+    position: relative;
+    border: 1px #fff solid;
+    transform-style: preserve-3d;
+    overflow: hidden;
+
+
+}
+
+.kj>div img {
+    position: absolute;
+    width: 400px;
+    height: 230px;
+    padding: 10px;
+    transition: all 1s linear;
+}
+
+.kj>div div {
+    position: absolute;
+    width: 400px;
+    height: 230px;
+    background-color: rgba(128, 128, 128, 0.4);
+    transition: all 1s linear;
+    z-index: 2;
+    transform: scaleY(1);
+    transform-origin: center center;
+}
+
+.kj>div:hover div {
+    transform: scaleY(0);
+}
+
+.kj>div:hover img {
+    transform: scale(1.2);
+}

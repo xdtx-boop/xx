@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>02.封装简单动画函数</title>
+    <style>
+      div {
+        width: 100px;
+        height: 100px;
+        background-color: #bfa;
+        position: relative;
+        left: 0;
+      }
+      span {
+        background-color: pink;
+        position: relative;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div>动画1</div>
+    <span>动画2</span>
+    <!-- 封装函数，传入不同的对象，目标停止值，都可以调用动画 -->
+    <script>
+      function animation(obj, target) {
+        var timer = setInterval(function () {
+          if (obj.offsetLeft >= target) {
+            clearInterval(timer);
+          }
+          obj.style.left = obj.offsetLeft + 1 + "px";
+        }, 30);
+      }
+      var box = document.querySelector("div");
+      var s1 = document.querySelector("span");
+
+      animation(box, 500);
+      animation(s1, 300);
+    </script>
+  </body>
+</html>

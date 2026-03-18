@@ -1,0 +1,36 @@
+#d1 {
+    margin: 50px 0 0 50px;
+}
+
+header {
+    width: 900px;
+}
+
+main {
+    width: 900px;
+}
+
+h2 {
+    line-height: 3em;
+}
+
+ul {
+    list-style-type: none;
+    border-bottom: 1px black solid;
+    overflow: hidden;
+    border-top: 1px black solid;
+}
+
+li {
+    float: left;
+    margin: 10px;
+}
+
+li:last-of-type {
+    float: right;
+    margin-right: 50px;
+}
+
+main>div {
+    float: left;
+}

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 1：打印出1-100之间的奇数和偶数,并分别求出奇数和，偶数和
+        // let onum = 0, jnum = 0;
+        // for (let a = 1; a < 100; ++a) {
+        //     if (a % 2 == 0) {
+        //         onum += a;
+        //     } else {
+        //         jnum += a;
+        //     }
+        //     console.log(a);
+        // }
+        // console.log(onum, jnum);
+
+
+        // // 2：打印出1-100能被4整除的数，统计下个数 。
+        // for (let a = 4; a <= 100; a += 4) {
+        //     console.log(a);
+
+        // }
+
+        // // 3:实现1-20数字的平均值和总和
+        // let num=0;
+        // for(let a=1;a<=20;++a){
+        //     num+=a
+        // }
+        // console.log(num);
+
+        // // 4：弹出输入框，接收班级人数，根据人数接收分数，计算班级平均数与总分数。
+        // let a = prompt("请输入班级人数")
+        // let b, c = 0, d = a, e = 0;
+        // for (Number(a); a > 0; a--) {
+        //     b = prompt(`请输入第${++e}人成绩`);
+        //     c += Number(b);
+        // }
+        // console.log(c/d,c);
+
+
+        //     5.甲乙丙丁加工零件，加工的总数是370，如果甲加工的零件数多10，如果Z加工的零件数少20，
+        //  如果丙加工的零件数乘以2，如果丁加工的零件数除以2，四个人的加工数量相等,
+        //  求甲乙丙丁各自加工多少个零件
+
+        // for (var a=0; a < 370; a++) {
+        //     for (var b=0; b < 370; b++) {
+        //         for (var c=0; c < 370; c++) {
+        //             for (var d=0; d < 370; d++) {
+        //                 if ((a + 10 === b - 20) && (b - 20 === c * 2) && (c * 2 === d / 2) && a + b + c + d == 370) {
+        //                     console.log(a, b, c, d);
+
+        //                 }
+        //             }
+
+        //         }
+
+
+        //     }
+
+        // }
+        // // 6、鸡兔同笼一共50只，脚160，求鸡多少只， 兔子多少只!
+        // var a=50,b=0;
+        // for(;a>0;a--){
+        //     b++;
+        //     if ((a*2+b*4)==160){
+        //         console.log(a,b);
+
+        //     }
+        // }
+
+
+        // 7、
+        //    输出1-100之间的质数
+        // // 质数又称为素数，是一个大于1的自然数，除了1和它自身外，不能被其他自然数整除的数叫做质数；否则称为合数。
+        // var a = 0, c = 0;
+        // for (let b = 0; b < 100; b++) {
+        //     a = b;
+        //     for (var c = 0; a > 0; a--) {
+        //         if (b % a == 0) {
+        //             c += 1
+        //         }
+        //     }
+        //     if (c ==2) {
+        //         console.log(b);
+        //     }
+        // }
+
+        //     8、输出1000以内的水仙花数，
+        // 例子:如果一个三位数abc=a *a *a+b * b* b+c* c* c则该数字是一个水仙花数
+        // for (var a = 1; a < 10; a++) {
+        //     for (var b = 0; b < 10; b++) {
+        //         for (var c = 0; c < 10; c++) {
+        //             if ((a * 100 + b * 10 + c) == (a * a * a + b * b * b + c * c * c)){
+        //                 console.log(`${a}${b}${c}`);
+
+        //             }
+        //         }
+
+        //     }
+
+        // }
+
+
+
+        // 9：九九乘法表。
+
+        // for (var a = 1; a < 10; a++) {
+        //     var n = ''
+        //     for (var b = 1; b <=a ; b++) {
+        //        n += `${a}x${b}=${a * b} `;
+        //     }
+        //     console.log(n);
+
+        // }
+
+
+
+        // 10、打印倒三角形案例
+        // var b = 0;
+        // for (var a = 3; a > 0; a--) {
+        //     var n = '', c = a, d = b;
+        //     b++;
+
+        //     for (; d > 0; --d) {
+        //         n += ' '
+        //     }
+
+        //     for (; c > 0; c--) {
+        //         n += "* "
+        //     }
+        //     console.log(n);
+
+        // }
+        // 11:打印1-100 所有的数，除了10，20，30，40，50，60，70，80，90，100。
+        // for(var a=1;a<100;a++){
+        //     if(a%10!=0){
+        //         console.log(a);
+        //     }
+        // }
+
+        // //     12:接收用户输入的用户名和密码，若用户名为 “admin” ,且密码为 “123456” ,
+        // // 则提示用户登录成功!  否则，让用户一直输入。
+
+        // for (var yh = '', mm = ''; !(yh == 'admin' && mm == "123456");) {
+        //     yh = prompt('用户名');
+        //     mm = prompt('密码');
+        // }
+        // 13：控制台接收两个数，打印出几行几列的*；
+        // var a = +prompt('输入长'), b = +prompt('输入宽'), e = '';
+        // for (; a > 0; a--) {
+        //     var c = b, d = '';
+        //     for (; c > 0; c--) {
+        //         d += '*';
+        //     }
+        //     e += `${d}\n`
+
+        // }
+        // console.log(e);
+
+
+        //     14:题目描述有四个功能：
+        //     存钱
+        //     取钱
+        //     显示余额
+        //     退出
+        //     注意：
+        // // 默认里面本身有100块钱。
+        // // 如果存钱，就用输入的钱数加上先前的钱，然后弹出余额。
+        // // 如果取钱，就减去取的钱，然后显示余额。
+        // // 如果选择显示余额，就显示当前余额。
+        // // 如果选择退出，就退出整个循环。 
+        // // 其中：若输入的不是数值，会提示非法输入；如果取得的钱超出了里面的额度，就会提示余额不足。
+        // var b = 100;
+        // for (; ;) {
+        //     var a = +prompt('请输入您要的操作\n1.存钱\n2.取钱\n3.显示余额\n4.退出')
+        //     if (!(isNaN(a)) && a == 1) {
+        //         var c = +prompt('存款数额')
+        //         if (!(isNaN(c))) {
+        //             b += c;
+        //             window.alert(`您的余额是${b}`)
+        //         }
+        //         else {
+        //             window.alert(`输入错误`)
+        //         }
+        //     } else if (!(isNaN(a)) && a == 2) {
+        //         var c = +prompt('取钱数额')
+        //         if (!(isNaN(c))) {
+        //             if (c > b) {
+        //                 window.alert(`您的余额不足`)
+        //             }
+        //             else {
+        //                 b -= c;
+        //                 window.alert(`已取出${c}您的余额是${b}`)
+        //             }
+        //         }
+        //         else {
+        //             window.alert(`输入错误`)
+        //         }
+        //     } else if (!(isNaN(a)) && a == 3) {
+        //         window.alert(`您的余额是${b}`)
+        //     } else if (!(isNaN(a)) && a == 4) {
+        //          window.alert(`退出登录`)
+        //         break
+        //     } else {
+        //         window.alert(`输入错误`)
+        //     }
+        // }
+
+        // 15:简易计算器
+        // 题目描述：用户在弹出的输入框中选择要做的运算
+        // 用户选择后弹出两个输入框，让用户输入数据
+        // 根据用户选择的操作和输入的数据，计算出最后结果并弹出提示框显示结果
+
+
+        for (; ;) {
+            var a = +prompt('请输入您要的操作\n1.加法运算\n2.减法运算\n3.乘法运算\n4.除法运算\n5.退出'), b, c, d;
+            if (!(isNaN(a)) && a == 1) {
+                var c = +prompt('请输入第一个数')
+                var d = +prompt('请输入第二个数')
+                if (!(isNaN(c)) && !(isNaN(d))) {
+                    window.alert(`${c}+${d}=${c + d}`)
+                }
+                else {
+                    window.alert(`输入错误`)
+                }
+            } else if (!(isNaN(a)) && a == 2) {
+                var c = +prompt('请输入第一个数')
+                var d = +prompt('请输入第二个数')
+                if (!(isNaN(c)) && !(isNaN(d))) {
+                    window.alert(`${c}-${d}=${c - d}`)
+                }
+                else {
+                    window.alert(`输入错误`)
+                }
+            } else if (!(isNaN(a)) && a == 3) {
+                var c = +prompt('请输入第一个数')
+                var d = +prompt('请输入第二个数')
+                if (!(isNaN(c)) && !(isNaN(d))) {
+                    window.alert(`${c}*${d}=${c * d}`)
+                }
+                else {
+                    window.alert(`输入错误`)
+                }
+            } else if (!(isNaN(a)) && a == 5) {
+                window.alert(`退出登录`)
+                break
+            } else if (!(isNaN(a)) && a == 4) {
+                var c = +prompt('请输入第一个数')
+                var d = +prompt('请输入第二个数')
+                if (!(isNaN(c)) && !(isNaN(d))) {
+                    window.alert(`${c}/${d}=${c / d}`)
+                }
+                else {
+                    window.alert(`输入错误`)
+                }
+            }
+            else {
+                window.alert(`输入错误`)
+
+            }
+        }
+
+
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

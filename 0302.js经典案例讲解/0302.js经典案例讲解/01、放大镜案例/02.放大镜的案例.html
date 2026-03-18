@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>放大镜案例</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      /* 小图 */
+      .camera {
+        width: 300px;
+        height: 300px;
+        position: relative;
+        border: 1px solid black;
+        margin-left: 100px;
+        margin-top: 100px;
+      }
+
+      .cameraImg img {
+        width: 300px;
+        height: 300px;
+      }
+      /* 遮罩层 */
+      .zoom {
+        width: 100px;
+        height: 100px;
+        background-color: #ccc;
+        opacity: 0.8;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        display: none;
+      }
+      /* 大图 */
+
+      .bDiv {
+        width: 500px;
+        height: 500px;
+        background-color: bisque;
+        position: absolute;
+        left: 350px;
+        top: 0;
+        overflow: hidden;
+        display: none;
+      }
+      .bImg {
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="camera">
+      <!-- 小图 -->
+      <div class="cameraImg">
+        <img src="./img0.jpg" alt="" />
+      </div>
+      <!-- 放大镜 -->
+      <div class="zoom"></div>
+      <!-- 大图 -->
+      <div class="bDiv">
+        <img src="./img1.jpg" alt="" class="bImg" />
+      </div>
+    </div>
+    <!-- 引入js -->
+    <script src="./放大镜.js"></script>
+  </body>
+</html>

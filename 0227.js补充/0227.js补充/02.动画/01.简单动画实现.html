@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>01.简单动画实现</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      div {
+        width: 100px;
+        height: 100px;
+        background-color: #bfa;
+        position: relative;
+        left: 0;
+      }
+      span {
+        background-color: red;
+        position: relative;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div>box1</div>
+    <!-- <span>ssss</span><br /> -->
+    <button id="btn">点击移动1</button>
+    <button id="btn1">点击移动2</button>
+
+    <!-- 需求：小盒子从左向右移动，移动到500px的地方，停下 -->
+    <!-- 
+      思路：
+      - 获得盒子当前位置、
+      - 让盒子在当前位置上加上1个移动距离、
+      - 利用定时器不断重复这个操作、
+      - 加一个结束定时器的条件
+      - 需要给元素加定位，利用left值变化改变元素的位置
+     -->
+    <script>
+      console.log(Math.ceil(-40.5));
+      console.log(Math.floor(-40.5));
+
+      var box = document.querySelector("div");
+
+      document.getElementById("btn").addEventListener("click", () => {
+        animation(box, 800, () => {
+          // 动画结束后，增加的逻辑处理
+          alert("动画执行完毕");
+        });
+      });
+      document.getElementById("btn1").addEventListener("click", () => {
+        animation(box, 500);
+      });
+
+      function animation(obj, target, callback) {
+        // 开定时器前，关闭上一个定时器
+        clearInterval(obj.timer);
+        // 开定时器
+        obj.timer = setInterval(() => {
+          // 计算速度
+          let step = (target - obj.offsetLeft) / 10;
+          // 保证step是整数
+          step = step > 0 ? Math.ceil(step) : Math.floor(step);
+
+          if (obj.offsetLeft == target) {
+            clearInterval(obj.timer);
+            // 执行传入的回调
+            // if(callback){
+            //   callback()
+            // }
+            callback && callback();
+            return;
+          }
+          obj.style.left = obj.offsetLeft + step + "px";
+        }, 30);
+      }
+    </script>
+  </body>
+</html>

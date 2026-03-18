@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <style type="text/css">
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .box1 {
+        height: 300px;
+        width: 300px;
+        padding: 30px;
+        border: 10px red double;
+        margin: 0 auto;
+        /*需求1：改变背景颜色延伸范围
+        background-clip: ;
+        可选值
+          border-box  默认值，背景色充满整个盒子，包括内容区，内边距，边框
+          padding-box 背景色填充内容区，内边距
+          content-box 背景色填充内容区
+       */
+        background-color: #bfa;
+        /* background-clip: content-box; */
+        background-image: url(./img/小图.webp);
+        background-repeat: no-repeat;
+        background-position: 0px 0px;
+        /* 需求2、设置背景图片的偏移量计算的原点
+         background-origin:;
+          可选值：
+            border-box 从边框开始偏移
+            padding-box  默认值 从内边距开始偏移
+            content-box 从内容区开始偏移
+        
+        */
+        background-origin: content-box;
+      }
+      .box2 {
+        width: 100%;
+        height: 100%;
+        /* background-color: blanchedalmond; */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1">
+      <div class="box2"></div>
+    </div>
+  </body>
+</html>

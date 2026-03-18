@@ -1,0 +1,46 @@
+@import url(./z.css);
+
+div {
+    margin: 10px 0 0 50px;
+    width: 220px;
+
+    border: 1px #D8D8D8 solid;
+    border-radius: 5%;
+
+    background-clip: border-box;
+}
+
+ol {
+    list-style-type: none;
+    background: linear-gradient(#BDE6FD, #F3FAFE, #FFFFFF, #FFFFFF, #FFFFFF, #FFFFFF, #FFFFFF);
+
+}
+
+h3 {
+    background: linear-gradient(#55C0FB, #90D5FB, #A0DBFB);
+    color: aliceblue;
+    font: normal normal 700 13px/32px arial;
+
+}
+
+img {
+    vertical-align: middle;
+}
+
+
+li {
+    padding: 4px 0 4px 20px;
+    border-bottom: 1px #A2A2A3 dashed;
+
+    color: #80716B;
+    background: url(../img/dotBg.gif) 0px -10px;
+}
+
+
+a {
+    color: #72685D;
+}
+
+a:hover {
+    color: red;
+}

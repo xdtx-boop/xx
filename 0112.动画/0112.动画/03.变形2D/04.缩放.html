@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 需求1:鼠标移入，box1缓慢扩大两倍 */
+      /* 需求2：模拟图片放大效果 */
+
+      .box {
+        border: 10px solid red;
+        margin-top: 100px;
+      }
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: #bfa;
+        margin: 0px auto;
+        /* 开启过渡 */
+        transition: all 2s;
+      }
+      /* .box1:hover {
+        width: 200px;
+        height: 200px;
+      } */
+      .box1:hover {
+        transform: scale(2,0.5);
+      }
+      .img-wrapper {
+        width: 380px;
+        height: 334px;
+        border: 10px solid red;
+        margin: 50px auto;
+        overflow: hidden;
+      }
+      img {
+        transition: 1s linear;
+      }
+      .img-wrapper:hover > img {
+        transform: scale(1.5);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+    <div class="box1"></div>
+
+    <!-- <div class="img-wrapper">
+      <img src="./img/1.jpg" alt="" />
+    </div> -->
+  </body>
+</html>

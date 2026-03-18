@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- 2:设置元素的透明背景
+	opacity [əu'pæsiti] 可以用来设置元素背景的透明，
+		 	它需要一个0-1之间的值
+		 		0 表示完全透明
+		 		1 表示完全不透明
+		 		0-1之间 表示透明度 -->
+    <!-- 面试题：如何设置透明，他们的区别是什么
+    rgba(255, 165, 0, 0) / transparent / opacity: 0;
+    1、rgba/transparent是样式值，必须跟在固定的样式名后，
+    opacity是样式名，可以设置在任意元素的样式
+    2、rgba/transparent没有继承，opacity有继承性
+    -->
+    <style>
+      .box {
+        width: 200px;
+        height: 200px;
+        background-color: red;
+      }
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: orange;
+        /* background-color: rgba(255, 165, 0, 0); */
+        /* background-color: transparent; */
+        /* opacity: 0.5; */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- <div class="box">
+      <div class="box1"></div>
+    </div> -->
+    <!-- 用opacity设置透明度 -->
+    <p style="background-color: red; opacity: 0.6">
+      （3）这是一个p标签，颜色red，opacity值为0.6
+      <span style="background-color: green"> 这是一个span标签，颜色green，opacity未设置 </span>
+    </p>
+    <!-- 用rgba设置透明度 -->
+    <p style="background-color: rgba(255, 0, 0, 0.6)">
+      3）这是一个p标签，颜色red，透明度为0.6
+      <span style="background-color: green">（这是一个span标签，颜色green，透明度未设置）</span>
+    </p>
+  </body>
+</html>

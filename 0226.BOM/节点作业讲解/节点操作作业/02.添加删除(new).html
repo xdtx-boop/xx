@@ -1,0 +1,187 @@
+<!doctype html>
+<html>
+  <head>
+    <title>添加删除记录练习</title>
+    <link rel="stylesheet" type="text/css" href="./css/ex02.css" />
+    <script type="text/javascript">
+      window.onload = function () {
+        // es5：看到什么功能，就写什么功能，亲自操作dom
+        // es6: 类的思想：总==>分区块写==》数据驱动（不亲自去操控dom节点）
+        /*
+      需求1:点击删除按钮，将内容删除，删除之前提示是否确认删除
+      */
+        /* 需求2：添加员工的功能  -点击按钮以后，
+      将员工的信息添加到表格中 */
+        class EmployeeTable {
+          // 静态属性
+          employeeTable = document.getElementById("employeeTable");
+          addEmpButton = document.getElementById("addEmpButton");
+
+          // 动态初始化
+          constructor(tableList) {
+            this.tableList = tableList;
+            this.gender();
+            this.addEvent();
+          }
+          // 功能函数
+          //   事件监听函数
+          addEvent() {
+            this.addEmpButton.addEventListener(
+              "click",
+              this.addEmpButtonFun.bind(this),
+            );
+            this.employeeTable.addEventListener(
+              "click",
+              this.employeeTableFun.bind(this),
+            );
+          }
+          //  删除函数
+          employeeTableFun(e) {
+            if (e.target.className == "del") {
+              //删除的第一种写法
+              //   // 点击的那条数据
+              //   let id = e.target.id;
+              //   this.tableList = this.tableList.filter((item) => {
+              //     // 把不相同的那条数据过滤出来
+              //     return item.id != id;
+              //   });
+              //   // 重新渲染
+              //   this.gender();
+              //   删除的第二种写法
+              let index = e.target.dataset.index;
+              this.tableList.splice(index, 1);
+              this.gender();
+            }
+          }
+          //   添加函数:给table数据添加一条数据
+          addEmpButtonFun() {
+            // 获取用户输入
+            let empName = document.getElementById("empName").value;
+            let email = document.getElementById("email").value;
+            let salary = document.getElementById("salary").value;
+            if (empName == "" || email == "" || salary == "") {
+              alert("请输入信息");
+              return; //结束函数,不给往下走了
+            }
+            let obj = {
+              id: +new Date(),
+              name: empName,
+              email: email,
+              salary: salary,
+            };
+            this.tableList.push(obj);
+            this.gender();
+            // 清空输入框
+            document.getElementById("empName").value = "";
+            document.getElementById("email").value = "";
+            document.getElementById("salary").value = "";
+          }
+          //  渲染结构
+          gender() {
+            let str = `
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Salary</th>
+                <th>&nbsp;</th>
+            </tr>
+            `;
+            this.tableList.map((item, index) => {
+              str += `
+                 <tr>
+                    <td>${item.name}</td>
+                    <td>${item.email}</td>
+                    <td>${item.salary}</td>
+                    <td><a href="javascript:;" class="del" id=${item.id} data-index=${index}>Delete</a></td>
+                </tr>
+                `;
+            });
+            this.employeeTable.innerHTML = str;
+          }
+        }
+        // 数据
+        const tableList = [
+          {
+            id: 1,
+            name: "Tom",
+            email: "tom@tom.com",
+            salary: 5000,
+          },
+          {
+            id: 2,
+            name: "Jerry",
+            email: "Jerry@Jerry.com",
+            salary: 8000,
+          },
+          {
+            id: 3,
+            name: "Bob",
+            email: "Bob@Bob.com",
+            salary: 10000,
+          },
+        ];
+        // 调用EmployeeTable并传参
+        new EmployeeTable(tableList);
+      };
+    </script>
+  </head>
+  <body>
+    <table id="employeeTable">
+      <!-- <tbody></tbody> -->
+      <!-- <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Salary</th>
+        <th>&nbsp;</th>
+      </tr>
+       <tr>
+        <td>Tom</td>
+        <td>tom@tom.com</td>
+        <td>5000</td>
+        <td><a href="javascript:;" class="del">Delete</a></td>
+      </tr>
+      <tr>
+        <td>Jerry</td>
+        <td>jerry@sohu.com</td>
+        <td>8000</td>
+        <td><a href="javascript:;" class="del">Delete</a></td>
+      </tr>
+      <tr>
+        <td>Bob</td>
+        <td>bob@tom.com</td>
+        <td>10000</td>
+        <td><a href="javascript:;" class="del">Delete</a></td>
+      </tr> -->
+    </table>
+
+    <div id="formDiv">
+      <h4>添加新员工</h4>
+
+      <table>
+        <tr>
+          <td class="word">name:</td>
+          <td class="inp">
+            <input type="text" name="empName" id="empName" />
+          </td>
+        </tr>
+        <tr>
+          <td class="word">email:</td>
+          <td class="inp">
+            <input type="text" name="email" id="email" />
+          </td>
+        </tr>
+        <tr>
+          <td class="word">salary:</td>
+          <td class="inp">
+            <input type="text" name="salary" id="salary" />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center">
+            <button id="addEmpButton" value="abc">Submit</button>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>

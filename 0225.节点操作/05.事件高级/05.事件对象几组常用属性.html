@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>05.事件对象几组常用属性</title>
+    <style>
+      .box {
+        width: 200px;
+        height: 200px;
+        background-color: #bfa;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+      }
+    </style>
+    <!-- e.target跟this的区别
+            e.target 返回触发事件的对象，你点击的哪个返回哪个
+            this 返回的是绑定事件的对象（元素），也就是事件源，哪个元素绑定的事件就返回哪个 -->
+  </head>
+  <body>
+    <div class="box">
+      <div class="box1"></div>
+      <a href="https://www.baidu.com/">百度</a>
+    </div>
+    <script>
+      var boxs = document.querySelectorAll("div");
+      var a = document.querySelector("a");
+      boxs[0].addEventListener("click", function (e) {
+        console.log(e, "e");
+        //e.target
+        console.log(e.target, "e.target");
+        console.log(this, "this");
+        //e.type
+        console.log(e.type, "e.type");
+      });
+      a.onclick = function (e) {
+        // 阻止默认行为
+        e.preventDefault();
+        // 阻止默认行为
+        //  return false;
+        // 阻止冒泡
+        e.stopPropagation();
+      };
+    </script>
+  </body>
+</html>

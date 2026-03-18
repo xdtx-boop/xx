@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      // 1、！非运算  对一个布尔值进行取反操作
+      // var a = true;
+      // a = !a; //
+      // console.log("a=",a)//结果：
+
+      // var b = 10;
+      // b = !b; //
+      // b = !!b; //
+      // console.log("b=" + b);
+      // console.log(typeof b);
+      // let s1 ='123a';
+      // isNaN(s1),会将变量转成number类型，再进行检测
+      // let res = !isNaN(s1);// 检测s1是数值类型,非数值为false
+      // console.log(res);
+
+      // 2、 &&  ‘逻辑与’简称‘与’（像爱情）找false
+      // let res1 = true;
+      // let res2 = false;
+      // let res1 = 0;
+      // let res2 = "123";
+      // // 短路与，一旦查到false，就不往下继续找了，一定程度提高代码的效率
+      // let res = res1 && res2;
+      // console.log(res);
+
+      // 3、 || 逻辑或，简称‘或’（像亲情）找true
+      // let res1 = false;
+      // let res2 = false;
+      // let res1 = "";
+      // let res2 = undefined;
+      // // 短路或，找true，一旦找到true就不往下执行，一定程度，提高代码效率
+      // let res = res1 || res2;
+      // res = res1 || alert("你看我出不出来");
+      // console.log(res);
+
+      // var result = 1 && 2;
+      // result = 0 && 2; //
+
+      // result = NaN && 0; //
+
+      // result = 1 || 2; //
+      // result = 2 || NaN; //
+      // result = NaN || 1; //
+
+      // result = "" || "hello";
+      // result = -1 || "你好";
+
+      // console.log("result=" + result);
+
+      // var num = 7;
+      // var str = "我爱你~中国~";
+
+      // console.log(num > 5 && str.length >= num);
+      // console.log(num < 5 && str.length >= num);
+      // console.log(!(num < 10));
+      // console.log(!(num < 10 || str.length == num));
+
+      // var num = 0;
+      // console.log(123 || num++);
+      // console.log(num);
+
+      var num = 0;
+      console.log(num++ && 123);
+      console.log(num);
+    </script>
+  </head>
+  <body></body>
+</html>

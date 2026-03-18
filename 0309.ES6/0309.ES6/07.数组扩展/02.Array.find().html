@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //   举例1：数组
+      let arr1 = [1, "hello", 3, "hello"];
+      let res = arr1.find((item) => {
+        return item == "hello";
+      });
+      console.log(res);
+
+      //   举例2：对象
+      let person = [
+        { name: "张三", age: 16 },
+        { name: "李四", age: 17 },
+        { name: "王五", age: 18 },
+      ];
+    </script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+const fs = require('fs')
+const path = require('path')
+const data = require('./data')
+const writePath = path.resolve(__dirname, './make.json')
+fs.writeFileSync(writePath, JSON.stringify(data))

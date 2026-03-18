@@ -1,0 +1,2 @@
+@echooff
+ren *.png *.jpg

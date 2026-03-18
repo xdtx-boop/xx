@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        /* 开启box1的绝对定位 */
+        position: absolute;
+      }
+    </style>
+    <script>
+      window.onload = function (event) {
+        var box1 = document.querySelector(".box1");
+        document.addEventListener("mousemove", function (e) {
+          const mouseX = e.pageX;
+          const mouseY = e.pageY;
+          const boxX = mouseX - box1.offsetWidth / 2;
+          const boxY = mouseY - box1.offsetHeight / 2;
+          box1.style.left = boxX + "px";
+          box1.style.top = boxY + "px";
+        });
+      };
+    </script>
+  </head>
+
+  <body style="height: 1000px">
+    <div class="box1"></div>
+  </body>
+</html>

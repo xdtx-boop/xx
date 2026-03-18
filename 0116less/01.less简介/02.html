@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <style type="text/less">
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      #wrap {
+        position: relative;
+        width: 300px;
+        height: 300px;
+        border: 1px solid;
+        margin: 0 auto;
+        #inner {
+          width: 100px;
+          height: 100px;
+          background: pink;
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 0;
+          bottom: 0;
+          margin: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="wrap">
+      <div id="inner"></div>
+    </div>
+  </body>
+  <!-- 第三种引入方法 -->
+  <!--运行时编译 这种方式不推荐，会影响编译网页的速度-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/less.js/3.11.1/less.min.js"></script>
+  <!-- vscode 插件 Easy LESS 插件 -->
+  <!-- HBuilderX 安装插件  https://blog.csdn.net/weixin_54607027/article/details/121302710?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1.pc_relevant_antiscanv2&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1.pc_relevant_antiscanv2&utm_relevant_index=2 -->
+
+  </html>

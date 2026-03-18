@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //成绩等级的判定   不及格，及格，良好，优秀
+        var scores=prompt("请输入分数（0-100）：");
+        if(scores<0||scores>100||isNaN(scores)){
+            alert("请输入合法数字");
+        }else{
+            if(scores>=90){
+                alert("优秀如你");
+            }else if(scores>=70){
+                alert("良好，有进步空间");
+            }else if(scores>=60){
+                alert("及格，你很危险");
+            }else{
+                alert("不及格，叫家长");
+            }
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,10 @@
+@import url(../css/z/15.z.css);
+img{
+    transition: all 3s;
+}                         
+img:hover{
+    transform: rotate(360deg) scale(1.2);
+}
+
+
+

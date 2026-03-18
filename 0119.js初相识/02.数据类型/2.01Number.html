@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>数字型知识点</title>
+    <script>
+      //1、 定义数值类型
+      // let num1 = 10; //整数
+      // let num2 = 1.1; //浮点数
+      // console.log(num1,num2);
+      //2、 数值的范围
+      // let maxNum = Number.MAX_VALUE;
+      // let minNum = Number.MIN_VALUE;
+      // console.log(maxNum);
+      // console.log(minNum);
+      // 3、监测数据类型   typeof  变量,返回这个变量的数据类型
+      // let tf = typeof minNum; //tf变量我们叫typeof的返回值
+      // 4、几个特殊的number值
+      // 4.1 Infinity 表示无限值
+      // tf = typeof Infinity; //监测Infinity数据类型，结果重复赋值给tf
+      // 4.2、NaN  表示not  a number  非数值
+      // tf = typeof NaN; //监测NaN数据类型，结果重复赋值给tf
+      // console.log(tf);
+      // isNaN(变量) 监测变量是否是NaN，如果是，返回true，否则返回false
+      // let num3 = NaN;
+      // let res = isNaN(num3);
+      // console.log(res);
+      // 5、数值运算
+      // 5.1、整数运算
+      // let num4 = 1120;
+      // let num5 = 112;
+      // console.log(num4 + num5);
+
+      // let res = num4 + num5;
+      // console.log(res);
+      // 5.2、浮点运算，可能会得到一个不精确的结果，尽量不要进行浮点数的运算
+      // let a = 1.1;
+      // let b = 0.2;
+      // console.log(a + b);
+
+      // 6、补充
+      let num1 = 1;
+      let tf = typeof num1;//拿到num1的数据类型
+      let res = typeof tf; //再次检测tf的数据类型，结果是string
+      let res1 = typeof typeof num1;
+      console.log(tf);
+      console.log(res); //string
+      console.log(res1); //string
+
+      /* 
+      1、数字进制
+        十进制       
+        十六进制的数字 0x
+        八进制数字 0
+        二进制 ob
+      2、
+         最大值 Number.MAX_VALUE
+         最小值 Number.MIN_VALUE
+      3、NaN （not a number） 非数值
+      4、数字型计算，注意浮点元素计算
+      5、isNaN() 判断是否是NaN，是返回true，否则返回false
+      6、typeof检查数据类型 
+        语法：typeof 变量
+      */
+    </script>
+  </head>
+
+  <body></body>
+</html>

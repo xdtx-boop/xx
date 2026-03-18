@@ -1,0 +1,78 @@
+@import url(./css/8.css);
+
+main>div {
+    margin: 50px 0 0 50px;
+    width: 800px;
+}
+
+h3 {
+    line-height: 50px;
+    margin: 0 0 5px 10px;
+}
+
+h3>span {
+    border-bottom: 2px blue solid;
+    padding: 0 10px 5px 10px;
+    font: normal normal 700 20px/2em arial;
+    color: blue;
+}
+
+h3>span+span {
+    border: none;
+    color: black;
+}
+
+li {
+    list-style-type: none;
+    white-space: nowrap;
+    padding: 5px 10px 5px 10px;
+    margin: 0 5px 15px 10px
+    
+}
+
+img {
+    display: inline-block;
+    width: 200px;
+    height: 124px;
+    white-space:initial;
+    vertical-align: bottom;
+
+}
+
+li>div {
+    display: inline-block;
+    width: 800px;
+    white-space: initial;
+}
+
+div>span {
+    display: inline-block;
+    width: 500px;
+    white-space: initial;
+    margin: 0 0 10px 15px;
+    
+}
+.s2{
+    color: gray;
+    text-indent: 40px;
+    margin-bottom: 0px;
+    line-height: 1.1em;
+    display: -webkit-box;
+     -webkit-line-clamp: 3;
+    /* autoprefixer: off */
+    -webkit-box-orient: vertical;
+    /* autoprefixer: on */
+    overflow: hidden;
+    text-overflow: ellipsis;
+width: 500px;
+
+}
+.s2::after{
+    content: '[详情]';
+    color: orange;
+}
+.s1{
+    font: normal normal 600 20px/1em arial;
+    margin: 0 0 15px 15px;
+    color:orange;
+}

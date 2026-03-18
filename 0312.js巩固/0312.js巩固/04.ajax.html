@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 拿到请求实例对象
+      let xhr = new XMLHttpRequest();
+      //   设置请求方式，请求路径
+      xhr.open("get", "http://localhost:3001/list");
+      //   发送
+      xhr.send();
+      //   监听变化，处理回调
+      xhr.onreadystatechange = function () {
+        // 当服务数据都回来了
+        if (xhr.readyState === 4) {
+          // 当得到成功的结果
+          if (xhr.status >= 200 && xhr.status < 300) {
+            // 处理结果
+            console.log(xhr.response);
+            
+          }
+        }
+      };
+    </script>
+  </body>
+</html>

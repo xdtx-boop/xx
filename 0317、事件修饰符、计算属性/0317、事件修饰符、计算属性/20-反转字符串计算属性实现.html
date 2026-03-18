@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>反转字符串计算属性实现</title>
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <h1>{{msg}}</h1>
+      <h2>输入的信息：<input type="text" v-model="info" /></h2>
+      <hr />
+      <!-- 插值语法实现：不符合vue风格指南：{{内尽量简洁}} -->
+      <!-- <h2>反转信息：{{info.split('').reverse().join('')}}</h2> -->
+      <!-- 调用方式，拿到结果，但效率不高 -->
+      <!-- <h2>反转信息：{{RInfo()}}</h2> -->
+      <!-- 计算属性实现反转字符串 -->
+      <h2>反转信息：{{Rinfo}}</h2>
+      <h2>反转信息：<input type="text" v-model="Rinfo" /></h2>
+      <!-- 注意：多次调用计算属性，只会执行一次，效率高 -->
+      <!-- 注意：多次调用方法，每次都是执行，效率低 -->
+    </div>
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "计算属性-反转字符串案例",
+            info: "",
+          };
+        },
+        methods: {
+          // 定义函数，专门用来处理逻辑
+          // RInfo() {
+          //   console.log("执行了");
+          //   return this.info.split("").reverse().join("");
+          // },
+        },
+        computed: {
+          // 计算属性写法一：对象形式
+          // 对象内有2个方法，getter，setter
+          Rinfo: {
+            // getter必须有返回值，返回值就是Rinfo的值
+            // 初始化时调用，当你依赖的数据发生变化，会重新调用
+            get() {
+              return this.info.split("").reverse().join("");
+            },
+            // 当你修改计算属性时调用
+            set(val) {
+              // 不能直接在set中修改计算属性的值，否则会递归，内存溢出报错
+              // this.Rinfo = val;
+
+              // 修改计算属性，实际上修改的应该是你所依赖的数据,不修改计算属性本身
+              this.info = val.split("").reverse().join("");
+            },
+          },
+          // 计算属性写法二：函数形式
+          // 必须有返回值，返回值就是计算属性Rinfo的值
+          // Rinfo() {
+          //   return this.info.split("").reverse().join("");
+          // },
+          // 总结：当你不需要修改计算属性时，直接用函数式写法，当你需要修改时，用对象写法
+        },
+      });
+    </script>
+  </body>
+</html>

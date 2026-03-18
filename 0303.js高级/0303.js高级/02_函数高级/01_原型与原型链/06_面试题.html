@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>06_面试题</title>
+  </head>
+  <body>
+    <script type="text/javascript">
+      /*
+  测试题1
+   */
+      var A = function () {};
+      A.prototype.n = 1;
+
+      var b = new A();
+
+      A.prototype = {
+        n: 2,
+        m: 3,
+      };
+
+      var c = new A();
+      console.log(b.__proto__, c.__proto__); //{n:1},{n:2,m:3}
+      console.log(A.prototype); //{n:2,m:3}
+      console.log(b.n, b.m, c.n, c.m);
+      // 1/undefined/2/3
+    </script>
+  </body>
+</html>

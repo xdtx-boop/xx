@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #x {
+        height: 27px;
+        width: 27px;
+        background-color: transparent;
+        position: relative;
+        bottom: -54px;
+        right: -528px;
+      }
+    </style>
+   
+  </head>
+  <body>
+    <div id="x"></div>
+    <img id='xx' src="./03.点击关闭广告.png" alt="" />
+     <script>
+      let a = document.getElementById("x");
+      let b=document.getElementById('xx')
+      a.addEventListener("click", fun);
+      function fun() {
+        b.style.display='none'
+        
+      }
+    </script>
+  </body>
+</html>

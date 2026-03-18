@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <style type="text/css">
+      /* 
+      外边距：margin
+        控制的是元素与元素之间的距离，并不影响整个盒子的大小
+       设置外边距
+        margin: ;
+            4个  上 右 下 左
+            3个  上 左右 下
+            2个  上下  左右
+            1个  上下左右
+
+       设置某一边的外边距
+          margin-top
+              上外边距，设置一个正值，元素会向下移动,负值，元素向上移动
+          margin-right
+            块元素，默认情况下设置margin-right不会产生任何效果
+          margin-bottom
+              下外边距，设置一个正值，其下边的元素会向下移动，挤别人，负值，其下边的元素会向上移动
+          margin-left
+              左外边剧，设置一个正值，元素会向右移动，负值，元素向左移动
+      */
+      .box1 {
+        width: 200px;
+        height: 200px;
+        background-color: #bfa;
+        border: 10px solid red;
+        /* margin:10px 20px 40px 50px; */
+        margin-top: -50px;
+        /* margin-left: 50px;
+        margin-bottom: 50px;
+        margin-right: 50px; */
+      }
+
+      .box2 {
+        width: 200px;
+        height: 200px;
+        background-color: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1"></div>
+    <div class="box2"></div>
+  </body>
+</html>

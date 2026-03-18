@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>04.创建节点的另外两种方式</title>
+  </head>
+  <body>
+    <!-- 
+    需求:在ul里添加《水浒传》到页面中
+         innerHTML、document.write()      
+    -->
+    <button>添加</button>
+    <ul>
+      <li>《红楼梦》</li>
+      <!-- <li>《水浒传》</li> -->
+    </ul>
+    <script>
+      var btn = document.querySelector("button");
+      var ul = document.querySelector("ul");
+
+      btn.onclick = function () {
+        // 第一种写法
+        // const liEle = document.createElement("li");
+        // const li = document.createTextNode("《水浒传》");
+        // liEle.appendChild(li);
+        // ul.appendChild(liEle);
+
+        //   第二种写法
+        // const liEle = document.createElement("li");
+        // // liEle.innerText = "《水浒传》";
+        // liEle.innerHTML = "《水浒传》";
+        // ul.appendChild(liEle);
+
+        // 第三种写法
+        // 重绘
+        // ul.innerHTML = " <li>《红楼梦》</li><li>《水浒传》</li>";
+        // document.write(
+        //   " <button>添加</button><ul><li>《红楼梦》</li><li>《水浒传》</li></ul>",
+        // );
+        // 第四种写法  father.insertAdjacentHTML(位置,节点字符串)
+        var li = `<li>《水浒传》</li>`;
+        ul.insertAdjacentHTML('beforeend',li)
+      };
+    </script>
+  </body>
+</html>

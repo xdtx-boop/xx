@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //声明两个promise对象
+      const p1 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+          //   resolve("商品数据 - 1");
+          reject("出错啦!");
+        }, 1000);
+      });
+
+      const p2 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+          //   resolve("商品数据 - 2");
+          reject("出错啦!");
+        }, 1000);
+      });
+
+      //调用 allsettled 方法，返回的结果始终是成功的，返回的是promise结果值
+      Promise.allSettled([p1, p2])
+        .then(() => {
+          console.log("成功");
+        })
+        .catch(() => {
+          console.log("失败");
+        });
+    </script>
+  </body>
+</html>

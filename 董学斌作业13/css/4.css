@@ -1,0 +1,78 @@
+@import url(./z.css);
+
+.tou {
+    margin: 50px 0 0 50px;
+    width: 400px;
+    border: 1px black solid;
+}
+
+img {
+    margin-left: 10px;
+}
+
+.tou span {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 16px;
+    margin-left: 10px;
+    line-height: 1.6em;
+}
+
+.pian {
+
+    margin: 10px 0 0 50px;
+}
+
+.z {
+    width: 400px;
+    margin: 30px 0 0 50px;
+}
+
+.z p span {
+    display: inline-block;
+        color: gray;
+    line-height: 1.6em;
+
+}
+
+.z p {
+    width: 400px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.pian::after {
+    content: " ";
+    display: block;
+    height: 1px;
+    clear: both;
+}
+
+.pian img {
+    margin: 0;
+    padding: 1px;
+    border: 1px black solid;
+    float: left;
+}
+
+.pianzi {
+    height: 128px;
+    width: 280px;
+    float: left;
+
+}
+
+
+
+.pianzi p:first-of-type {
+    margin-top: 10px;
+    color: black;
+    font-weight: 700;
+}
+
+.pianzi p {
+    margin-left: 10px;
+            color: gray;
+    line-height: 1.6em;
+}

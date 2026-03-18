@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script type="text/javascript">
+      /*
+  测试题1: 先预处理变量, 后预处理函数
+  */
+      //   function a() {}
+      //   var a;
+      //   console.log(typeof a);
+
+      /*
+  测试题2: 变量预处理, in操作符
+  if语句中的var b 进行变量提升，所以b在window内，
+  所以if判断中为false，不执行赋值语句，所以b为undefined
+   */
+      // var b;
+
+      //   if (!(b in window)) {
+      //     // var b=1
+      //     let b = 1;
+      //   }
+      //   console.log(b);
+
+      /*
+  测试题3: 预处理, 顺序执行
+   */
+      var c = 1;
+      function c(c) {
+        console.log(c);
+      }
+      c(2);
+
+      //   执行顺序
+    //   var c;
+    //   function c(c) {
+    //     console.log(c);
+    //   }
+    //   c=1
+    //   c(2)
+    </script>
+  </body>
+</html>

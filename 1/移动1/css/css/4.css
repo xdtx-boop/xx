@@ -1,0 +1,450 @@
+html {
+  font-size: 39px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  text-decoration: none;
+  border: none;
+  box-sizing: border-box;
+  color: black;
+}
+a:visited {
+  color: black;
+}
+a:visited:active {
+  color: black;
+}
+img {
+  vertical-align: middle;
+}
+.daohanglan {
+  position: fixed;
+  width: 100vw;
+  /* 关键：改用视口宽度，适配所有手机 */
+  max-width: 10rem;
+  /* 限制最大宽度为390px */
+  height: 1.8974rem;
+  overflow: hidden;
+  bottom: 0;
+  background-color: #fff;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #40668f;
+  border-top: 0.0154rem solid #40668f;
+  /* 解决上下滚轮：限制纵向溢出 */
+}
+.daohanglan .daohang {
+  width: 8.5385rem;
+  height: 1.1282rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.daohanglan .daohang a img {
+  width: 0.5385rem;
+  height: 0.5385rem;
+  vertical-align: middle;
+}
+.daohanglan .daohang a p {
+  /** 文本1 */
+  font-size: 0.2821rem;
+  font-weight: 300;
+  color: #40668f;
+  text-align: center;
+}
+.daohanglan .daohang .dq img {
+  width: 1.0572rem;
+  height: 1.0441rem;
+  vertical-align: middle;
+}
+.daohanglan .dhbj {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 0;
+  width: 10rem;
+}
+.daohanglan .dhbj img {
+  width: 0.5128rem;
+  height: 0.5128rem;
+}
+.zzzzz {
+  width: 100vw;
+  max-width: 10rem;
+  height: 1.8974rem;
+}
+.kj2 {
+  width: 10rem;
+  height: 21.641rem;
+}
+.bj2 {
+  background-color: #f4f4f4;
+  width: 10rem;
+  height: 21.641rem;
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.bj2::-webkit-scrollbar {
+  display: none;
+}
+.bj2 .zw1 {
+  width: 10rem;
+  height: 2.7949rem;
+}
+.bj2 .db3 {
+  background: linear-gradient(90deg, #134857 0%, #3b818c 100%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 10rem;
+  height: 2.7949rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bj2 .db3 .zw {
+  width: 10rem;
+  height: 1.4103rem;
+}
+.bj2 .db3 .dbss {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 9.4872rem;
+  height: 1.2821rem;
+}
+.bj2 .db3 .dbss > img {
+  margin-left: 0.2308rem;
+  width: 0.5641rem;
+  height: 0.5641rem;
+  color: #fff;
+}
+.bj2 .db3 .dbss .daohh {
+  display: flex;
+  justify-content: space-between;
+  width: 3.2051rem;
+  align-items: center;
+}
+.bj2 .db3 .dbss .daohh > span {
+  display: inline-block;
+  font-size: 0.4615rem;
+  font-weight: 400;
+  color: #ffffff;
+}
+.bj2 .db3 .dbss .daohh div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 1.2821rem;
+}
+.bj2 .db3 .dbss .daohh div > span {
+  /** 文本1 */
+  display: inline-block;
+  height: 0.7179rem;
+  font-size: 0.6667rem;
+  font-weight: 400;
+  color: #f9f4dc;
+}
+.bj2 .db3 .dbss .daohh div img {
+  width: 0.5897rem;
+  height: 0.3333rem;
+}
+.bj2 .cccccc {
+  margin-top: 10px;
+  height: 7.1026rem;
+  width: 10rem;
+  overflow-y: hidden;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.bj2 .cccccc::-webkit-scrollbar {
+  display: none;
+}
+.bj2 .cccccc .changhuodong {
+  height: 7.1026rem;
+  width: 14.1026rem;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: nowrap;
+}
+.bj2 .cccccc .changhuodong .remenhuodong {
+  width: 6.7692rem;
+  height: 6.4872rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.5128rem;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .hdtb {
+  width: 6.7692rem;
+  height: 1.4615rem;
+  display: flex;
+  justify-content: center;
+  background-color: #126e82;
+  align-items: center;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .hdtb > div {
+  width: 6.5128rem;
+  height: 1.4615rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .hdtb > div > div {
+  width: 2.359rem;
+  height: 0.6154rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .hdtb > div > div img {
+  width: 0.4103rem;
+  height: 0.4103rem;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .hdtb > div > div > span {
+  /** 文本1 */
+  font-size: 0.4615rem;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 0.5982rem;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .hdtb > div > span {
+  display: inline-block;
+  width: 1.7949rem;
+  height: 0.5897rem;
+  background-color: #fff;
+  border-radius: 1.5385rem;
+  font-size: 0.2821rem;
+  font-weight: 400;
+  line-height: 0.5897rem;
+  text-align: center;
+  color: #406791;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .rmhdnrkj {
+  width: 264px;
+  height: 196px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .rmhdnrkj .rmhdnr {
+  width: 244px;
+  height: 170px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .rmhdnrkj .rmhdnr .rm {
+  height: 50px;
+  width: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .rmhdnrkj .rmhdnr .rm img {
+  width: 50px;
+  height: 50px;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .rmhdnrkj .rmhdnr .rm .rmwz {
+  height: 50px;
+  width: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .rmhdnrkj .rmhdnr .rm .rmwz span {
+  display: inline-block;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .rmhdnrkj .rmhdnr .rm .rmwz span:nth-child(1) {
+  /** 文本1 */
+  color: #383838;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 19px;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .rmhdnrkj .rmhdnr .rm .rmwz span:nth-child(2) {
+  /** 文本1 */
+  font-size: 10px;
+  font-weight: 400;
+  color: #a6a6a6;
+  line-height: 14px;
+}
+.bj2 .cccccc .changhuodong .remenhuodong .rmhdnrkj .rmhdnr .rm .rmwz span:nth-child(3) {
+  /** 文本1 */
+  font-size: 10px;
+  font-weight: 400;
+  color: #808080;
+  line-height: 14px;
+}
+.bj2 .wdcz {
+  width: 10rem;
+  height: 27.9487rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+.bj2 .wdcz .xxlb {
+  width: 10rem;
+  height: 27.3846rem;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+.bj2 .wdcz .xxlb .xxlb1 {
+  width: 9.4872rem;
+  height: 2.7436rem;
+  border-bottom: 0.0128rem gray solid;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.bj2 .wdcz .xxlb .xxlb1 .xx1 {
+  width: 6.1282rem;
+  height: 2.1795rem;
+}
+.bj2 .wdcz .xxlb .xxlb1 .xx1 p:first-child {
+  font-size: 0.4103rem;
+  font-weight: 400;
+  line-height: 0.7692rem;
+  color: #504249;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb .xxlb1 .xx1 p:last-child {
+  /** 文本1 */
+  font-size: 0.3077rem;
+  font-weight: 400;
+  line-height: 0.3605rem;
+  color: #808080;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb .xxlb1 img {
+  width: 3.1795rem;
+  height: 2.1538rem;
+}
+.bj2 .wdcz .xxlb2 {
+  width: 9.4872rem;
+  height: 5.2308rem;
+  border-bottom: 0.0128rem gray solid;
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+}
+.bj2 .wdcz .xxlb2 p:first-child {
+  font-size: 0.4103rem;
+  font-weight: 400;
+  line-height: 0.7692rem;
+  color: #504249;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb2 p:last-child {
+  /** 文本1 */
+  font-size: 0.3077rem;
+  font-weight: 400;
+  line-height: 0.3605rem;
+  color: #808080;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb2 .tp2 {
+  display: flex;
+}
+.bj2 .wdcz .xxlb2 .tp2 img {
+  width: 3.0769rem;
+  height: 2.1538rem;
+}
+.bj2 .wdcz .xxlb3 {
+  width: 9.4872rem;
+  height: 7.4872rem;
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+}
+.bj2 .wdcz .xxlb3 p:first-child {
+  font-size: 0.4103rem;
+  font-weight: 400;
+  line-height: 0.7692rem;
+  color: #504249;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb3 p:last-child {
+  /** 文本1 */
+  font-size: 0.3077rem;
+  font-weight: 400;
+  line-height: 0.3605rem;
+  color: #808080;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb3 .tp3 {
+  display: flex;
+}
+.bj2 .wdcz .xxlb3 .tp3 img {
+  width: 9.5128rem;
+  height: 4.4615rem;
+}
+.bj2 .wdcz .xxlb4 {
+  width: 9.4872rem;
+  height: 1.6154rem;
+  border-bottom: 0.0256rem black solid;
+  border-top: 0.0256rem black solid;
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+}
+.bj2 .wdcz .xxlb4 p:first-child {
+  font-size: 0.4103rem;
+  font-weight: 400;
+  line-height: 0.7692rem;
+  color: #504249;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb4 p:last-child {
+  /** 文本1 */
+  font-size: 0.3077rem;
+  font-weight: 400;
+  line-height: 0.3605rem;
+  color: #808080;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb5 {
+  width: 9.4872rem;
+  border-bottom: 0.0128rem gray solid;
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+}
+.bj2 .wdcz .xxlb5 p:first-child {
+  font-size: 0.4103rem;
+  font-weight: 400;
+  line-height: 0.7692rem;
+  color: #504249;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb5 p:last-child {
+  /** 文本1 */
+  font-size: 0.3077rem;
+  font-weight: 400;
+  line-height: 0.3605rem;
+  color: #808080;
+  margin: 0.1282rem 0 0.1282rem 0;
+}
+.bj2 .wdcz .xxlb5 .tp5 {
+  display: flex;
+  flex-flow: row wrap;
+}
+.bj2 .wdcz .xxlb5 .tp5 img {
+  width: 3.0769rem;
+  height: 2.1538rem;
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>setTimeout()</title>
+  </head>
+  <body>
+    <button id="btn">按钮</button>
+    <script>
+      var num = 0;
+      let timer = setTimeout(function () {
+        num++;
+        console.log(num);
+      }, 2000);
+
+      document.getElementById("btn").addEventListener("click", () => {
+        //使用clearTimeout()来关闭一个延时调用
+        clearTimeout(timer);
+      });
+    </script>
+  </body>
+</html>

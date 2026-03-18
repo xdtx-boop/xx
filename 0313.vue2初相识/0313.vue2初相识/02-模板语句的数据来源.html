@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>模板语句的数据来源</title>
+    <!-- 第一步、引入Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+  <body>
+    <!-- 需求1、页面显示‘我叫XXX，我今年XX岁了，我的爱好是：运动、学习、睡觉’ 
+         需求2、动态显示
+    -->
+    <!-- 第二步、指定挂载位置 -->
+    <div id="app"></div>
+
+    <!-- 第三步、vue程序 -->
+    <script>
+      // Vue：通过数据驱动视图改动
+      new Vue({
+        // 模板
+        template:
+          // 模板语句:模板语法：插值语法{{}}，指令语法
+          // 在模板语句中，写vue的语法，vue会帮你解析，解析完后交给浏览器
+          `
+          <h1>我叫{{name}}，我今年{{age}}岁了，我的爱好是：{{hobby[2]}}
+            c:{{a.b.c}}
+            </h1>
+          `,
+        // 数据
+        // 1、data对象写法
+        // data: {
+        //   name: "jack",
+        //   age: 18,
+        // },
+        //2 data函数写法
+        // data: function () {
+        //   return {
+        //     name: "tom",
+        //     age: 8,
+        //   };
+        // },
+        //data函数简写
+
+        data() {
+          return {
+            name: "tom",
+            age: 9,
+            a: {
+              b: {
+                c: 666,
+              },
+            },
+            hobby: ["唱歌", "跳舞", "敲代码"],
+          };
+        },
+      }).$mount("#app");
+    </script>
+  </body>
+</html>

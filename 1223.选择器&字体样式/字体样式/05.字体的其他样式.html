@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <!-- 
+		设置文字斜体
+		设置文字的加粗
+		font简写
+		 -->
+    <style>
+      .p1 {
+        font-size: 30px;
+        font-family: "Courier New", Courier, monospace;
+        /* 设置文字斜体 
+		font-style: ;
+			可选值：
+				normal 正常显示，默认值
+				italic  斜体
+				oblique 斜体
+		
+		*/
+        font-style: normal;
+        /* 设置文字的加粗
+			font-weight: ; 
+				可选值：
+					normal 正常显示，默认值
+					bold/bolder  	加粗
+					100-900数值	100表示最细 900表示最粗
+
+		 */
+        font-weight: normal;
+      }
+      em {
+        font-style: normal;
+      }
+      strong {
+        font-weight: normal;
+      }
+
+      .p2 {
+        color: orangered;
+        font-size: 30px;
+        font-weight: bold;
+        font-style: italic;
+        font-family: monospace;
+      }
+      .p3 {
+        color: orangered;
+        font: italic bold 30px monospace;
+		/* 
+		font简写，可以同时设置是否斜体，加粗，大小，字体类型
+			要求1:必须要设置大小，字体类型
+			要求2:字体大小必须在倒数第二位，字体类型必须放在倒数第一位
+		*/
+      }
+    </style>
+  </head>
+  <body>
+    <strong>的明打其，将承自老。</strong>
+    <em>惊乐负就君赐光，程。</em>
+    <p class="p1">我是一段文字我是一段文字我是一段文字，ABCDEFGabcdefg</p>
+
+    <p class="p2">我是一段文字，ABCDEFGabcdefg</p>
+    <p class="p3">我是一段文字，ABCDEFGabcdefg</p>
+  </body>
+</html>

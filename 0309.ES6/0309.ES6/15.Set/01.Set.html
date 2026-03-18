@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>集合</title>
+  </head>
+  <body>
+    <script>
+      //声明一个 set
+      // let s = new Set();
+      // console.log(s);
+
+      let s2 = new Set(["张三", "李四", "王五", "赵六"]);
+      // console.log(s2);
+
+      //元素个数
+      // console.log(s2.size);
+
+      //添加新的元素
+      s2.add("老七");
+      // console.log(s2);
+      //删除元素
+      s2.delete("张三");
+
+      //检测
+      console.log(s2.has("老七"));
+
+      //清空
+      s2.clear()
+      console.log(s2);
+      
+
+      // Set.keys()：返回键名的遍历器
+      // Set.values()：返回键值的遍历器
+      // Set.entries()：返回键值对的遍历器
+      // Set.forEach()：遍历每个成员
+
+      // let arr = new Set(["red", "green", "blue"]);
+      // 返回键名
+
+      // 返回键值
+
+      // set 键名=键值
+      // 返回键值对
+
+      // set也有forEach()方法
+
+      //遍历元素 for (let v of s2) {}
+    </script>
+  </body>
+</html>

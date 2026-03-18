@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 11、将数组['孙悟空','猪八戒','沙和尚','唐僧']转换为字符串，并用||符号隔开，输出'孙悟空||猪八戒||沙和尚||唐僧'
+      var strArr = ["孙悟空", "猪八戒", "沙和尚", "唐僧"];
+      //  console.log( strArr.join('||'));
+
+      //   function handleArr(strArr) {
+      //     var str = "";
+      //     for (var i = 0; i < strArr.length - 1; i++) {
+      //       str = str + strArr[i] + "||";
+      //     }
+      //     str = str + strArr[strArr.length-1];
+      //     return str;
+      //   }
+      //   var res = handleArr(strArr);
+      //   console.log(res);
+      //12、 新建一个数组，里面存放1-10个整数。（核心原理：使用循环来追加数组）
+      // var num = +prompt("输入要获取的整数个数");
+      // function saveNum(num) {
+      //   var newArr = [];
+      //   for (var i = 1; i <= num; i++) {
+      //     newArr.push(i);
+      //   }
+      //   return newArr;
+      // }
+      // var res = saveNum(num);
+      // console.log(res);
+      // 13、将数组中[1,2,3,2,8,9,3,2,7]中的2去掉，形成一个没有2的新数组
+      // var arr = [1, 2, 3, 2, 8, 9, 3, 2, 7];
+      // function notTwo(arr) {
+      //   newarr = arr.filter(function (item) {
+      //     return item != 2;
+      //   });
+      //   return newarr;
+      // }
+      // console.log(notTwo(arr));
+      /*
+            14：对数组进行随机排序。
+                var arr = ["张三","李四","王五","赵六","小帅","小红","大壮","小明","王芳"]；
+            */
+      // var arr = [
+      //   "张三",
+      //   "李四",
+      //   "王五",
+      //   "赵六",
+      //   "小帅",
+      //   "小红",
+      //   "大壮",
+      //   "小明",
+      //   "王芳",
+      // ];
+      // arr.sort(function () {
+      //   return Math.random() - 0.5;
+      // });
+      // console.log(arr);
+      /*
+            15：把下面数组的首尾两个元素互换
+        ​   var arr = ["鹿晗","王俊凯","蔡徐坤","彭于晏","周杰伦","刘德华","赵本山"]；
+            */
+      // var arr = [
+      //   "鹿晗",
+      //   "王俊凯",
+      //   "蔡徐坤",
+      //   "彭于晏",
+      //   "周杰伦",
+      //   "刘德华",
+      //   "赵本山",
+      // ];
+      // function exchange(arr) {
+      //   var temp;
+      //   temp = arr[0];
+      //   arr[0] = arr[arr.length - 1];
+      //   arr[arr.length - 1] = temp;
+
+      //   return arr;
+      // }
+      // var res = exchange(arr);
+      // console.log(res);
+      /*
+        16、随机选学员
+    ​ 从以下学员名单中随机选出4个学员：
+    ​ var arr = ["鹿晗","王俊凯","蔡徐坤","彭于晏","周杰伦","刘德华","赵本山"]；
+​     注意：不要有重复的学员
+        */
+      // var arr = [
+      //   "鹿晗",
+      //   "王俊凯",
+      //   "蔡徐坤",
+      //   "彭于晏",
+      //   "周杰伦",
+      //   "刘德华",
+      //   "赵本山",
+      // ];
+
+      // var numArr = []; //获取4个不同的数值（0-arr.length之间）
+      // while (numArr.length != 4) {
+      //   // 获取0-6之间的随机索引
+      //   var num = parseInt(Math.random() * arr.length);
+      //   if (numArr.indexOf(num) == -1) {
+      //     numArr.push(num);
+      //   }
+      // }
+      // function getStr(numArr) {
+      //   var newStr = [];
+      //   for (var i = 0; i < numArr.length; i++) {
+      //     newStr.push(arr[numArr[i]]);
+      //   }
+      //   return newStr;
+      // }
+      // var res = getStr(numArr);
+      // console.log(res);
+
+      // var arr = [
+      //   "鹿晗",
+      //   "王俊凯",
+      //   "蔡徐坤",
+      //   "彭于晏",
+      //   "周杰伦",
+      //   "刘德华",
+      //   "赵本山",
+      // ];
+      // var strArr = [];
+      // while (strArr.length != 4) {
+      //   // 取出一个随机数（0-数组长度）
+      //   num = parseInt(Math.random() * arr.length);
+      //   // 取到随机索引对应的值，放到新数组中
+      //   strArr.push(arr[num]);
+      //   // 随机在原数组中删除刚添加的元素，下一次循环，就没有这个元素了，也就不会重复了
+      //   arr.splice(num, 1);
+      // }
+      // console.log(strArr);
+      /* 
+    17：封装一个函数，判断某个值是否存在某个数组里面。
+    */
+      // var arr = [1, 2, 4, 1, 2, 5, 7];
+      // var num = 2;
+      // function checke(arr, num) {
+      //   var flag = true; //某个数在数组中
+      //   if (arr.indexOf(num) == -1) {
+      //     flag = false;
+      //   }
+      //   return flag;
+      // }
+      // var res = checke(arr, num);
+      // console.log(res);
+    </script>
+  </body>
+</html>

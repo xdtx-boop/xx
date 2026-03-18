@@ -1,0 +1,202 @@
+.printarea {
+  width: 95%;
+  margin: 0 auto;
+}
+body {
+  background-color: #F0F2F5;
+}
+header {
+  position: fixed;
+  width: 100%;
+  z-index: 1;
+  border-bottom: solid 0.005rem rgba(0, 0, 0, 0.5);
+  padding: 0.15rem 0;
+  background-color: white;
+  font-size: 0.3rem;
+}
+header nav {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav img {
+  height: 0.6rem;
+  vertical-align: middle;
+}
+header nav div:nth-child(2) {
+  align-items: center;
+  justify-content: center;
+  height: 0.6rem;
+  width: 70%;
+  display: flex;
+}
+header nav div:nth-child(2) img {
+  height: 100%;
+}
+.sum {
+  background-color: white;
+  font-size: 0.3rem;
+}
+.sum div {
+  width: 95%;
+  margin: 0 auto;
+  padding: 0.4rem 0;
+  text-align: end;
+}
+.sum div span:last-child {
+  font-size: 0.41rem;
+  color: red;
+}
+main {
+  padding: 0.9rem 0rem 1.2rem;
+}
+main > ol > li .store {
+  margin-top: 0.2rem;
+  padding: 0.2rem 0;
+  font-size: 0.25rem;
+  background-color: #F8F8F8;
+}
+main > ol > li .store > div {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main > ol > li .store > div .left {
+  display: flex;
+}
+main > ol > li .store > div .left div:first-child {
+  height: 0.4rem;
+  width: 0.4rem;
+}
+main > ol > li .store > div .left div:first-child img {
+  height: 100%;
+  vertical-align: middle;
+}
+main > ol > li .store > div .left div:last-child {
+  display: flex;
+  align-items: center;
+  margin-left: 0.2rem;
+}
+main > ol > li .store > div .left div:last-child img {
+  height: 0.4rem;
+  margin-right: 0.1rem;
+}
+main > ol > li .product li {
+  background-color: white;
+  margin-bottom: 0.1rem;
+  padding-bottom: 0.1rem;
+}
+main > ol > li .product li .inner {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main > ol > li .product li .inner > div:first-child {
+  flex-shrink: 0;
+  height: 0.4rem;
+  width: 0.4rem;
+}
+main > ol > li .product li .inner > div:first-child img {
+  height: 100%;
+}
+main > ol > li .product li .inner > div:nth-child(2) {
+  margin: 0 0.2rem;
+  width: 40%;
+}
+main > ol > li .product li .inner > div:nth-child(2) img {
+  vertical-align: middle;
+  width: 100%;
+}
+main > ol > li .product li .inner > div:last-child {
+  word-break: break-all;
+}
+main > ol > li .product li .inner > div:last-child h2 {
+  font-size: 0.28rem;
+}
+main > ol > li .product li .inner > div:last-child p {
+  color: rgba(0, 0, 0, 0.5);
+  margin: 0.15rem 0;
+  font-size: 0.25rem;
+}
+main > ol > li .product li .inner > div:last-child p span:nth-child(2) {
+  margin: 0rem 0.1rem;
+}
+main > ol > li .product li .inner > div:last-child div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.28rem;
+}
+main > ol > li .product li .inner > div:last-child div > span:first-child {
+  color: red;
+  font-weight: bold;
+}
+main > ol > li .product li .inner > div:last-child div > span:last-child span {
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  line-height: 0.5rem;
+  text-align: center;
+  border: solid 0.01rem rgba(0, 0, 0, 0.5);
+}
+main > ol > li .product li .inner > div:last-child div > span:last-child span:nth-child(2) {
+  border-left: none;
+  border-right: none;
+}
+main > ol > li .product li .inner > div:last-child div > span:last-child input {
+  width: 0.5rem;
+  height: 0.5rem;
+  text-align: center;
+  border: solid 0.01rem rgba(0, 0, 0, 0.5);
+  border-left: none;
+  border-right: none;
+  outline: none;
+}
+main .settle .settle-inner {
+  border-top: solid 0.005rem rgba(0, 0, 0, 0.5);
+  background-color: white;
+  position: relative;
+}
+main .settle .settle-inner .a {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  padding: 0.4rem 0;
+}
+main .settle .settle-inner .a span:nth-child(2) {
+  margin: 0 0.2rem;
+  font-size: 0.25rem;
+}
+main .settle .settle-inner .a span:nth-child(3) {
+  font-size: 0.3rem;
+  color: #DD4F4D;
+  font-weight: bold;
+}
+main .settle .settle-inner .a div {
+  flex-shrink: 0;
+  height: 0.4rem;
+  width: 0.4rem;
+}
+main .settle .settle-inner .a div img {
+  height: 100%;
+}
+main .settle .settle-inner .b {
+  position: absolute;
+  height: 100%;
+  background-color: #FE5E53;
+  color: white;
+  font-size: 0.3rem;
+  right: 0;
+  top: 0;
+  width: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

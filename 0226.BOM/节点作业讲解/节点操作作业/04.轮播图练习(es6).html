@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <style type="text/css">
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      #outer {
+        width: 500px;
+        margin: 50px auto;
+        padding: 10px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="outer">
+      <p id="info">111</p>
+      <img src="img/1.jpg" alt="冰棍" />
+      <button id="prev">上一张</button>
+      <button id="next">下一张</button>
+    </div>
+    <script>
+      var that;
+      class Swiper {
+        constructor() {
+          // 保存this
+          that = this;
+          this.prev = document.querySelector("#prev");
+          this.next = document.querySelector("#next");
+          this.pText = document.getElementById("info");
+          this.img = document.querySelector("img");
+          this.imgArr = ["img/1.jpg", "img/2.jpg", "img/3.jpg", "img/4.jpg"];
+          (this.num = 0), //用来标识图片的索引
+            this.addevent();
+          this.showPText();
+        }
+        addevent() {
+          this.next.addEventListener("click", that.nextFun);
+          this.prev.addEventListener("click", that.prevFun);
+        }
+        // 点击上一张
+        prevFun() {
+          if (that.num <= 0) {
+            that.num = that.imgArr.length - 1;
+          } else {
+            that.num--;
+          }
+          that.img.src = that.imgArr[that.num];
+          that.showPText();
+          // console.log("prev");
+        }
+        // 点击下一张
+        nextFun() {
+          if (that.num >= that.imgArr.length - 1) {
+            that.num = 0;
+          } else {
+            that.num++;
+          }
+          that.img.src = that.imgArr[that.num];
+          that.showPText();
+          // console.log("next");
+        }
+        // 显示文字内容
+        showPText() {
+          that.pText.innerHTML = `一共有${that.imgArr.length}张图片，当前${that.num + 1}张`;
+        }
+      }
+      var swiper = new Swiper();
+    </script>
+  </body>
+</html>

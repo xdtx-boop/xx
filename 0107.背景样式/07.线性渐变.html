@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      .box1 {
+        width: 200px;
+        height: 200px;
+        background-color: #000;
+        margin: 50px auto;
+        /* background-image:linear-gradient(0.5turn,red 0%,#fff 30%) ; */
+        border: 1px solid black;
+        background-image: repeating-linear-gradient(red 0%,yellow 70%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1"></div>
+  </body>
+</html>
+<!-- 
+渐变：通过渐变可以设置一些复杂的背景颜色，可以从实现一个颜色向其他颜色过渡的效果
+  渐变是图片，通过 background-image设置
+    可选值
+      1：linear-gradient(方位,颜色1,颜色2)  ['ɡreidiənt]
+        线性渐变，颜色沿着一条直线发生变化  
+            参数1:表示方位，（可选值，不写默认是to bottom）
+                    (1)to left，to right, to bottom, to top
+                    (2)xxxdeg 表示角度，度数，会更灵活,0-360deg
+                    (3)turn 表示圈  .5turn=180deg   1turn=360deg
+            参数2:颜色1
+            参数3:颜色2
+            注意：
+                可以写多个颜色，默认情况下，颜色是均分占比的
+                  也可以手动的指定渐变的分布情况
+                background-image:linear-gradient(red 50px,yellow) ;
+                百分比表示指定颜色的标准中心线位置，百分比之间是过渡色,那么 0% 表示起点，100% 表示终点
+                例如：
+                background-image: linear-gradient(to right,red 10%,green 50%,blue 75%);;
+                表示含义：
+                10% 表示 red 的颜色中心线在线性渐变方向的 10% 的位置。
+                50% 表示 green 的颜色中心线在线性渐变方向的 50% 的位置。
+                75% 表示 blue 的颜色中心线在线性渐变方向的 75% 的位置。
+
+                10% 到 50% 是 red-green 的过渡色，50%-75% 是 green-blue 的过渡色。
+
+
+
+      2:repeating-linear-gradient()
+        可以平铺的线性渐变
+        background-image: repeating-linear-gradient(yellow 0px, red 50px);
+          参数跟linear-gradient是一样的
+-->

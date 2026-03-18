@@ -1,0 +1,139 @@
+@import url(./z/z.css);
+
+.he {
+
+    transform-style: preserve-3d;
+    position: relative;
+    margin: 100px auto;
+
+    animation: t 30s infinite linear;
+    width: 500px;
+    height: 500px;
+    transform-origin: 50% 50%;
+    transition: all 2s;
+}
+
+.he>div {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transition: all 2s;
+}
+
+.he>div:nth-of-type(-n+6) {
+    width: 100px;
+    height: 100px;
+}
+
+.he>div:nth-of-type(-n+6) img {
+    width: 100px;
+    height: 100px;
+    vertical-align: middle;
+    opacity: 0.5;
+}
+
+.he>div:nth-last-of-type(-n+6) {
+    width: 500px;
+    height: 500px;
+    opacity: 0;
+}
+
+.he>div:nth-last-of-type(-n+6) img {
+    width: 500px;
+    height: 500px;
+    vertical-align: middle;
+
+}
+
+
+
+.n1 {
+    transform: translate(-50%, -50%) translateZ(50px);
+}
+
+.n2 {
+    transform: translate(-50%, -50%) rotateY(180deg) translateZ(50px);
+}
+
+.n3 {
+    transform: translate(-50%, -50%) rotateX(90deg) translateZ(50px);
+}
+
+.n4 {
+    transform: translate(-50%, -50%) rotateX(-90deg) translateZ(50px);
+}
+
+.n5 {
+    transform: translate(-50%, -50%) rotateY(90deg) translateZ(50px);
+}
+
+.n6 {
+    transform: translate(-50%, -50%) rotateY(-90deg) translateZ(50px);
+}
+
+
+
+
+.m1 {
+    transform: translate(-50%, -50%) translateZ(50px) scale(0.2);
+}
+
+.m2 {
+    transform: translate(-50%, -50%) rotateY(180deg) translateZ(50px) scale(0.2);
+}
+
+.m3 {
+    transform: translate(-50%, -50%) rotateX(90deg) translateZ(50px) scale(0.2);
+}
+
+.m4 {
+    transform: translate(-50%, -50%) rotateX(-90deg) translateZ(50px) scale(0.2);
+}
+
+.m5 {
+    transform: translate(-50%, -50%) rotateY(90deg) translateZ(50px) scale(0.2);
+}
+
+.m6 {
+    transform: translate(-50%, -50%) rotateY(-90deg) translateZ(50px) scale(0.2);
+}
+
+.he:hover .m1 {
+    transform: translate(-50%, -50%) translateZ(250px) scale(0.8);
+    opacity: 0.5;
+}
+
+.he:hover .m2 {
+    transform: translate(-50%, -50%) rotateY(180deg) translateZ(250px) scale(0.8);
+    opacity: 0.5;
+}
+
+.he:hover .m3 {
+    transform: translate(-50%, -50%) rotateX(90deg) translateZ(250px) scale(0.8);
+    opacity: 0.5;
+}
+
+.he:hover .m4 {
+    transform: translate(-50%, -50%) rotateX(-90deg) translateZ(250px) scale(0.8);
+    opacity: 0.5;
+}
+
+.he:hover .m5 {
+    transform: translate(-50%, -50%) rotateY(90deg) translateZ(250px) scale(0.8);
+    opacity: 0.5;
+}
+
+.he:hover .m6 {
+    transform: translate(-50%, -50%) rotateY(-90deg) translateZ(250px) scale(0.8);
+    opacity: 0.5;
+}
+
+@keyframes t {
+    0% {
+        transform: rotateX(0) rotateY(0) rotateZ(0);
+    }
+
+    100% {
+        transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+    }
+}

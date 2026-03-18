@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 1、流程控制
+      定义
+      分类
+      2、代码块
+      {} 为语句进行分组
+       es5的情况下js中的代码块，只具有分组的作用，没有其他的用途，
+          代码块内容的内容，在外部是完全可见的
+       es6的情况下，代码块是有作用域的，只在当前作用域内有效，外部不可见   
+      */
+      {
+        var a = 1; //es5的写法
+        let c=222;//es6写法
+        console.log(c);
+        
+      }
+      console.log(c);
+      
+      {
+        var b = 2;
+        console.log(a);
+        
+      }
+      console.log(a);
+    </script>
+  </head>
+  <body></body>
+</html>

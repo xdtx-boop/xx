@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      /* 需求一：让文章的首字母一直为字体为24px */
+      /* p::first-letter {
+        font-size: 24px;
+      } */
+      /* 需求二：让文章的第一行添加背景色黄色 */
+      /* p::first-line {
+        background-color: yellowgreen;
+      } */
+      /* 需求三：让选中的内容，字体为红色 */
+      /* p::selection {
+        color: red;
+      } */
+      /* 需求四：在元素开始的位置前+'abc' */
+      p::before {
+        /* 必须结合content样式使用，表示要添加的内容 */
+        content: "abc";
+        /*默认设置宽高是不生效，需要结合标签类型转换 */
+        width: 100px;
+        height: 100px;
+        color: white;
+        font-size: 50px;
+        background-color: red;
+      }
+      p::after{
+        content: '你好';
+      }
+      /* 伪元素，表示页面中一些特殊的并不真实存在的元素（元素的位置）
+          ::first-letter  表示第一个字母
+          ::first-line  表示第一行
+          ::selection  选中的内容
+        以下伪元素选择器可以在css中修改html结构  
+          ::before  元素的开始位置
+          ::after   元素的结束位置
+               before和after必须要结合content使用 */
+    </style>
+  </head>
+  <body>
+    <!-- <div>厄徒骂烦谷，作关娘厄反把六同临尤天命一杂郭是无饮，币害妄竟。</div> -->
+    <!-- <q>hello</q> -->
+    <p>
+      <!-- abc -->
+      consectetur adipisicing elit. Porro fugiat maiores sit ex expedita beatae, sint quisquam amet quod cupiditate, tempora omnis impedit deleniti, iure fuga illo quibusdam. Alias, soluta?
+    </p>
+  </body>
+</html>

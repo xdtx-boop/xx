@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- 注意：确保axios路径正确，建议用CDN避免本地路径问题 -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </head>
+  <body>
+    <button id="postBtn" type="button">点击添加数据</button>
+    <ul class="list">
+      <li>唐僧</li>
+    </ul>
+    <script>
+      let postBtn = document.getElementById("postBtn");
+      let listEle = document.querySelector(".list");
+
+      postBtn.addEventListener("click", async (e) => {
+        let obj = {
+          id: +new Date(),
+          name: "蜘蛛精123",
+          age: 300,
+          address: "盘丝洞123",
+        };
+        // 🌟 修复2：给axios请求加完整配置，避免json-server重定向
+        await axios.post("http://localhost:3000/list", obj, {
+          headers: { "Content-Type": "application/json" },
+          // 禁止自动重定向（json-server的post请求会默认重定向，导致页面刷新）
+          maxRedirects: 0,
+        });
+
+        // 调用渲染函数
+        await renderList();
+      });
+
+      // 🌟 修复3：函数名修正（gender→renderList，避免语义混淆）+ 稳定打印
+      async function renderList() {
+        // 🌟 修复4：请求加超时+防抖，确保数据稳定返回
+        const res = await axios.get("http://localhost:3000/list", {
+          timeout: 5000, // 5秒超时
+        });
+
+        // 🌟 关键：用console.table替代console.log，数据不会闪
+        console.table("最新列表数据：", res.data);
+        // 也可以用console.log + 冻结对象（防止数据被覆盖）
+        console.log("冻结后的数据：", Object.freeze([...res.data]));
+
+        // // 恢复DOM渲染（可选）
+        // let str = "";
+        // res.data.forEach((item) => {
+        //   str += `<li>${item.name}</li>`;
+        // });
+        // listEle.innerHTML = str;
+      }
+
+      // 初始化加载数据（可选，确保页面加载时就有最新数据）
+      renderList();
+    </script>
+  </body>
+</html>

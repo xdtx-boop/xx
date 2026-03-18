@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /*
+      一、参数
+      1、形参
+      2、实参
+      需求：定义一个用来求两个数和的函数
+      3、形参与实参的匹配注意 
+        - 如果形参和实参的个数一致，则正常输出结果
+        - 如果实参的个数多于形参的个数，会取形参的个数
+        - 如果实参的个数小于形参的个数，多余的形参默认定义为undefined，结果为NaN
+        - 调用函数时，解析器不会检查实参的类型，所以要注意，是否有可能会接收到非法的参数，函数的实参可以是任意的数据类型
+        建议形参和实参个数一致
+      4、实参可以是任何类型   
+      需求：封装一个函数，将对象传入，可以输出不同的对象信息
+      */
+      // let str = "hello";
+      // console.log(str.length);
+      // console.log(123.length);
+
+      function fun(a) {
+        //形参:参数名,自定义,要求符号标识符的规范,多个形参以','分隔
+        // 相当于定义一个变量名为a,顶一个变量名为b
+
+        // 类型守卫
+        if (typeof a == "string") {
+          console.log(a.length);
+        } else {
+          console.log(a);
+        }
+      }
+      fun("hello"); //实参,跟形参一一对应,给a,b赋值
+      fun(123);
+      // 求10-30之间的和
+      // function getSum(minNum,maxNum) {
+      //   let sum = 0;
+      //   for (let i = minNum; i < maxNum; i++) {
+      //     sum += i;
+      //   }
+      //   console.log(sum);
+      // }
+      // getSum(10,31);
+      // getSum(5,131);
+
+      // getSum(1001);
+    </script>
+  </head>
+  <body></body>
+</html>

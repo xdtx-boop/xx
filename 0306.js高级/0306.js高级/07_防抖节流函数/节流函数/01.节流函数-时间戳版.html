@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>时间戳版</title>
+  </head>
+  <body>
+    <!-- 需求：在快速点击的过程中，降低日志打印的频率，1s中执行一次 -->
+
+    <button>点我试试</button>
+    <script>
+      var btn = document.querySelector("button");
+      var fn = function () {
+        console.log("发送请求");
+      };
+      // 问题：快速点击按钮，只要点了一次，日志就打印一次
+      // btn.addEventListener("click", fn);
+      // 添加节流函数，在2s内，多次点击，只执行一次
+      btn.addEventListener("click", throttle(fn, 2000));
+
+
+      //参数：  fn 真正执行的函数，interval 多久执行一次
+      function throttle(fn, interval) {
+        // 1、记录上一次的开始时间
+        var lastTime = 0;
+        // 2、事件触发时，真正执行的函数
+        var _throttle = function () {
+          // 2.1获取当前事件触发时的时间
+          var nowTime = new Date().getTime();
+          // 2.2使用规定好的时间间隔减去当前时间和上一次触发时间的时间间隔，得到多少时间再次触发
+          var remainTime = interval - (nowTime - lastTime);
+          if (remainTime <= 0) {
+            // 2.3触发真正函数
+            fn();
+            // 2.4 保留上次触发的时间
+            lastTime = nowTime;
+          }
+        };
+        return _throttle;
+      }
+    </script>
+  </body>
+</html>

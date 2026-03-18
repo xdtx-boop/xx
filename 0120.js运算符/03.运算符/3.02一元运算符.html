@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>一元运算符</title>
+    <script>
+      /*  
+    +   正号  
+        -正号不会对数字产生任何影响
+        - 对一个其他的数据类型使用+，来将其转换为Number 
+     -  负号   
+        -负号可以对数字进行负号的取反
+        -对非Number类型的值，会先转换为Number，然后再运算 */
+      var a = 123;
+      a = +a; //结果：123
+      a = -a; //结果：-123
+      var result = 1 + "2" + 3; //结果：123
+      result = 1 + +"2" + 3; //结果：6
+      result = 1 + +true; //结果：2
+
+      console.log(typeof +true); //number
+      // console.log("result=" + result); //
+    </script>
+  </head>
+
+  <body></body>
+</html>

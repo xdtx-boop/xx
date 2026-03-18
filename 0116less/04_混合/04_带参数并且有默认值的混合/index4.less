@@ -1,0 +1,18 @@
+//带参数的混合 
+// 行参
+.base(@w:100px,@h:100px,@color:yellow){
+    width: @w;
+    height: @h;
+    background-color: @color;
+    margin-bottom: 10px
+}
+// 以下传入实参，参数是一一对应的，不能不写
+#box1{
+    .base(100px,100px,red);
+}
+#box2{
+    .base(200px,200px,pink);
+}
+#box3{
+    .base;
+}

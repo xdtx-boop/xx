@@ -1,0 +1,18 @@
+// 定义混合
+.box {
+    //公共的样式
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+#box1 {
+    // 使用混合
+    .box;
+    background-color: red;
+}
+
+#box2 {
+    .box;
+    background-color: pink;
+}

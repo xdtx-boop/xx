@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>斗罗大陆</title>
+    <style>
+      .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: left;
+      }
+      .tab {
+        width: 159px;
+        height: 594px;
+        background: url(./images/tab.png);
+      }
+      .wh_box {
+        width: 592px;
+        height: 564px;
+        background: url(./images/wh-bg.png) no-repeat center/cover;
+        position: relative;
+      }
+      .wh_img {
+        width: 700px;
+        position: absolute;
+        left: 200px;
+        top: 80px;
+      }
+      .wh {
+        list-style: none;
+        width: 110px;
+        font-size: 22px;
+        line-height: 50px;
+        text-align: right;
+        margin-right: 30px;
+      }
+      .ac {
+        color: red;
+      }
+    </style>
+    <script>
+      window.onload = () => {
+        const a = document.querySelectorAll(".wh"),
+          b = [
+            "images/wh1.png",
+            "images/wh2.png",
+            "images/wh3.png",
+            "images/wh4.png",
+            "images/wh5.png",
+            "images/wh6.png",
+            "images/wh7.png",
+            "images/wh8.png",
+          ],
+          d = document.querySelector(".wh_img");
+        var h = 0;
+        for (let c = 0; c < a.length; c++) {
+          a[c].addEventListener("click", () => {
+            a[c].style.color = "red";
+            a[h].style.color = "black";
+            h = c;
+            d.src = b[c];
+          });
+        }
+      };
+    </script>
+  </head>
+
+  <body>
+    <div class="wrap">
+      <ul>
+        <li class="wh ac"><span>昊天锤</span></li>
+        <li class="wh"><span>柔骨兔</span></li>
+        <li class="wh"><span>蓝银草</span></li>
+        <li class="wh"><span>白虎</span></li>
+        <li class="wh"><span>七宝琉璃塔</span></li>
+        <li class="wh"><span>火凤凰</span></li>
+        <li class="wh"><span>罗三炮</span></li>
+        <li class="wh"><span>大力金刚熊</span></li>
+      </ul>
+      <div class="tab"></div>
+      <div class="wh_box">
+        <img class="wh_img" src="images/wh1.png" alt="" />
+        <!-- <img class="wh_img wh_img1" src="images/wh2.png" alt="" />
+        <img class="wh_img wh_img2" src="images/wh3.png" alt="" />
+        <img class="wh_img wh_img3" src="images/wh4.png" alt="" />
+        <img class="wh_img wh_img4" src="images/wh5.png" alt="" />
+        <img class="wh_img wh_img5" src="images/wh6.png" alt="" />
+        <img class="wh_img wh_img6" src="images/wh7.png" alt="" />
+        <img class="wh_img wh_img7" src="images/wh8.png" alt="" />  -->
+      </div>
+    </div>
+    <script></script>
+  </body>
+</html>

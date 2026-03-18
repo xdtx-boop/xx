@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 
+      标签之间的关系：
+        父子关系、祖先后代关系、兄弟关系
+      */
+      /* 需求一：为div的子元素span设置一个字体颜色红色 */
+      /* 
+      1、子选择器：
+        语法：父元素>子元素{}
+        作用：通过父元素选中子元素
+        注意：
+          原则上，结构可以一层层限制，但嵌套不易太深，
+              一则：可读性比较差
+              二则：修改、维护也不方便
+      
+      */
+      /* #cs > p > span >strong> .s1>.s2 {
+        color: red;
+      } */
+      /* 需求二：div里的span元素字体都变为30px */
+      /* 2、后代选择器
+      语法：祖先元素 后代元素{}
+      作用：通过祖先元素选中所有的后代元素{}
+      注意：1、祖先关系包括父子关系
+           2、能用子选择器不用后代选择器，子选择器的效率比后代要高
+      */
+      /* #cs > span{
+        font-size: 30px;
+      } */
+      /* #cs span {
+        font-size: 30px;
+      } */
+      /* 需求三:选择下一个兄弟(仅挨着我的)*/
+      /* 
+      3、下一个兄弟选择器
+      语法：兄+弟{}
+      作用：选中紧跟其后的1个弟弟
+      */
+      /* #cs > p + .s2 {
+        background-color: red;
+      } */
+      /* 五:选择下面所有的兄弟(前面的不选)
+        语法：兄~弟{}
+      作用：选中紧跟其后的所有弟弟
+      
+      */
+      #cs > p + span {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="cs">
+      我是超市<br />
+      <span>我是零食区</span>
+      <p>
+        我是生鲜区
+        <span>肉类 </span>
+      </p>
+      <br />
+      <br />
+      <!-- 背景色变红 -->
+      <span class="s2">我是鞋包区</span><br />
+      <strong>言揽使上便措，白千。</strong>
+      <span>订瞠训，挟的感，国。</span>
+      <em>不文见，几一家，一。</em>
+      <span class="s2">我是洗护区</span>
+    </div>
+    <br />
+    <span class="s2">我是超市外的小卖部</span>
+  </body>
+</html>

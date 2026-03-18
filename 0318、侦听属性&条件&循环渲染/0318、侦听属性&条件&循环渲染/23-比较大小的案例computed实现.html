@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>比较大小的案例computed实现</title>
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <h1>{{msg}}</h1>
+      数值1：<input type="number" v-model="num1" /><br />
+      数值2：<input type="number" v-model="num2" /><br />
+      比较大小：{{res}}
+    </div>
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "比较大小的案例",
+            num1: 0,
+            num2: 0,
+          };
+        },
+        computed: {
+          res() {
+            // setTimeout(() => {
+            if (this.num1 > this.num2) {
+              return `${this.num1}>${this.num2}`;
+            } else if (this.num1 == this.num2) {
+              return `${this.num1}=${this.num2}`;
+            } else {
+              return `${this.num1}<${this.num2}`;
+            }
+            // }, 2000);
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

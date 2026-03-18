@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Class绑定之字符串形式</title>
+    <script src="./js/vue.js"></script>
+    <style>
+      .static {
+        border: 1px solid black;
+        background-color: aquamarine;
+      }
+
+      .big {
+        width: 200px;
+        height: 200px;
+      }
+
+      .small {
+        width: 100px;
+        height: 100px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- 需求：div有静态样式：static，大小是动态的 ，点击按钮，更换应用不同的样式-->
+    <div id="app">
+      <h1>{{msg}}</h1>
+      <!-- 静态写法 有基本样式，有大小 -->
+      <div class="small static">{{msg}}</div>
+      <hr />
+      <!-- 动态写法：动静都有  static是静态样式，大小是指定的-->
+      <div class="static" :class="c1">{{msg}}</div>
+      <button @click="c1='big'">变大</button>
+      <button @click="c1='small'">变小</button>
+      <!-- 适用场景：如果确定动态绑定的样式个数只有1个，但是名字不确定。 -->
+    </div>
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "Class绑定之字符串形式",
+            c1: "small",
+          };
+        },
+      });
+    </script>
+  </body>
+</html>

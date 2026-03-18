@@ -1,0 +1,106 @@
+{
+    "cartList": [
+        {
+            "ischecked": true,
+            "id": 1773294852431,
+            "store": "艾畅旗舰店",
+            "productList": [
+                {
+                    "id": 1,
+                    "ischecked": true,
+                    "src": "../img/pd/sf-11.jpg",
+                    "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+                    "color": "标配版",
+                    "version": "5.7英寸",
+                    "weight": 3.3,
+                    "price": 100,
+                    "sum": 1
+                },
+                {
+                    "id": 2,
+                    "ischecked": true,
+                    "src": "../img/pd/sf-12.jpg",
+                    "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+                    "color": "标配版",
+                    "version": "5.7英寸",
+                    "weight": 3.3,
+                    "price": 100,
+                    "sum": 1
+                }
+            ]
+        },
+        {
+            "ischecked": true,
+            "id": 1773294852432,
+            "store": "伊利纯生旗舰店",
+            "productList": [
+                {
+                    "id": 3,
+                    "ischecked": true,
+                    "src": "../img/pd/sf-11.jpg",
+                    "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+                    "color": "标配版",
+                    "version": "5.7英寸",
+                    "weight": 3.3,
+                    "price": 100,
+                    "sum": 1
+                },
+                {
+                    "id": 4,
+                    "ischecked": true,
+                    "src": "../img/pd/sf-12.jpg",
+                    "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+                    "color": "标配版",
+                    "version": "5.7英寸",
+                    "weight": 3.3,
+                    "price": 100,
+                    "sum": 1
+                },
+                {
+                    "id": 5,
+                    "ischecked": true,
+                    "src": "../img/pd/sf-13.jpg",
+                    "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+                    "color": "标配版",
+                    "version": "5.7英寸",
+                    "weight": 3.3,
+                    "price": 100,
+                    "sum": 1
+                },
+                {
+                    "id": 6,
+                    "ischecked": true,
+                    "src": "../img/pd/sf-14.jpg",
+                    "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+                    "color": "标配版",
+                    "version": "5.7英寸",
+                    "weight": 3.3,
+                    "price": 100,
+                    "sum": 1
+                },
+                {
+                    "id": 7,
+                    "ischecked": true,
+                    "src": "../img/pd/sf-15.jpg",
+                    "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+                    "color": "标配版",
+                    "version": "5.7英寸",
+                    "weight": 3.3,
+                    "price": 100,
+                    "sum": 1
+                },
+                {
+                    "id": 8,
+                    "ischecked": true,
+                    "src": "../img/pd/sf-16.jpg",
+                    "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+                    "color": "标配版",
+                    "version": "5.7英寸",
+                    "weight": 3.3,
+                    "price": 100,
+                    "sum": 1
+                }
+            ]
+        }
+    ]
+}

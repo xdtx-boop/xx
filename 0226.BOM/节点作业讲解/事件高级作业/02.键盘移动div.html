@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        position: absolute;
+      }
+    </style>
+    <script>
+      window.onload = function () {
+        var box1 = document.querySelector(".box1");
+        //为document绑定一个按键按下的事件
+        document.onkeydown = function (event) {
+          /*keyCode中 37左，38上，39右，40下 */
+          // console.log(event.keyCode);
+          var speed = 10;
+          switch (event.keyCode) {
+            case 37:
+              box1.style.left = box1.offsetLeft - speed + "px";
+              break;
+            case 38:
+              box1.style.top = box1.offsetTop - speed + "px";
+              break;
+            case 39:
+              box1.style.left = box1.offsetLeft + speed + "px";
+              break;
+            case 40:
+              box1.style.top = box1.offsetTop + speed + "px";
+              break;
+          }
+        };
+      };
+    </script>
+  </head>
+
+  <body>
+    <div class="box1"></div>
+  </body>
+</html>

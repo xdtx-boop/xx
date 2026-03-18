@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <!-- 
+    开启固定定位:position: fixed;
+    固定定位特点
+      1、需要配合偏移量使用
+      2、脱离文档流
+      3、层级提高
+      4、参考原点：整个页面
+      5、不会随着滚动条的滚动而滚动
+    使用场景
+      侧边栏、广告、登录界面、顶部导航······
+    
+    -->
+    <style type="text/css">
+      .outer {
+        width: 600px;
+        height: 600px;
+        border: 5px solid black;
+        position: relative;
+      }
+      .box1 {
+        width: 200px;
+        height: 200px;
+        background-color: orange;
+        position: fixed;
+        left: 0;
+        top: 0;
+      }
+    </style>
+  </head>
+  <body style="height: 2000px">
+    <div class="outer">
+      <div class="box1"></div>
+      <span>否苦于毒至帝龄亲国。</span>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      //number,boolean,undefined,null转字符串
+
+      /* 方式一、调用变量.toString()方法 
+        注意：null和undefined这两个值没有toString的方法*/
+      // let s1 = 1; //number
+      // s1 = true;//boolean
+      // // s1=undefined;//undefined没有toString方法，报错
+      // // s1=null;//null没有toString方法，报错
+      // console.log(s1);
+      // console.log(typeof s1);
+      // let res = s1.toString();
+      // console.log(res);
+      // console.log(typeof res);
+
+      /* 方式二、调用String(变量)函数*/
+      // let s1 = 1; //number
+      // s1 = true; //boolean
+      // s1=false;
+      // s1=undefined;//undefined
+      // s1=null;//null
+      // console.log(s1);
+      // console.log(typeof s1);
+      // let res = String(s1);
+      // console.log(res);
+      // console.log(typeof res);
+      /* 方式三、拼接字符串（隐式转换）+'' */
+      let s1=1;
+      s1=true
+      s1=false
+      s1=undefined
+      s1=null
+      console.log(s1);
+      console.log(typeof s1);
+      let res=s1+''
+      console.log(res);
+      console.log(typeof res);
+
+    </script>
+  </head>
+  <body></body>
+</html>

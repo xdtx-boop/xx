@@ -1,0 +1,14 @@
+// 不会在css中输出输出混合
+.base(){
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px
+}
+#box1{
+    .base;
+    background: pink;
+}
+#box2{
+    .base;
+    background: deeppink;
+}

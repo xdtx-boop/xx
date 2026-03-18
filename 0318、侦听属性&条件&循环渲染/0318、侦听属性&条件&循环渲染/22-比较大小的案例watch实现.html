@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>比较大小的案例watch实现</title>
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <!-- 需求1:实现两个数实时比较大小
+         需求2:实现两个数比较大小，2s后，显示出结果
+    -->
+    <div id="app">
+      <h1>{{msg}}</h1>
+      数值1：<input type="number" v-model="num1" /><br />
+      数值2：<input type="number" v-model="num2" /><br />
+      比较大小: {{res}}
+    </div>
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "比较大小的案例",
+            num1: 0,
+            num2: 0,
+            res: "",
+          };
+        },
+        watch: {
+          // 监视num1
+          num1: {
+            handler() {
+              setTimeout(() => {
+                if (this.num1 > this.num2) {
+                  this.res = `${this.num1}>${this.num2}`;
+                } else if (this.num1 == this.num2) {
+                  this.res = `${this.num1}=${this.num2}`;
+                } else {
+                  this.res = `${this.num1}<${this.num2}`;
+                }
+              }, 2000);
+            },
+            immediate: true,
+          },
+          // 监视num2
+          num2: {
+            handler() {
+              setTimeout(() => {
+                if (this.num1 > this.num2) {
+                  this.res = `${this.num1}>${this.num2}`;
+                } else if (this.num1 == this.num2) {
+                  this.res = `${this.num1}=${this.num2}`;
+                } else {
+                  this.res = `${this.num1}<${this.num2}`;
+                }
+              }, 2000);
+            },
+            immediate: true,
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

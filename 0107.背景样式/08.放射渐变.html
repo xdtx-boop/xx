@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Document</title>
+  <style>
+    .box1 {
+      width: 200px;
+      height: 300px;
+      /* background-color: aqua; */
+      /* background-image: radial-gradient( red 0%,yellow 50%); */
+      background-image: repeating-radial-gradient(ellipse,red 0%, yellow 50%);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box1"></div>
+</body>
+
+</html>
+<!-- 
+       1:radial-gradient()   ['reidiəl] ['ɡreidiənt]
+                 经向渐变（放射性的效果）
+                    默认情况下，圆心是根据元素的形状来计算的
+                               正方形  圆形
+                               长方形  椭圆型
+                    参数1:圆心的形状
+                          （1）circle圆形，ellipse椭圆，
+                          （2）设置的大小 at 位置==>像素1 像素2 at 0px  0px
+            background-image: radial-gradient(100px 100px at 100px 0px,red,yellow);           
+                    参数2:颜色1
+                    参数3:颜色2
+                    ······
+ -->

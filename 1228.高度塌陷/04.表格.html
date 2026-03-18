@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>表格</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      .touter {
+        width: 50%;
+        height: 300px;
+        border: 1px solid red;
+        /* 去除边框之间的间距，两条线成1条线 */
+        /* border-spacing:0px ; */
+        /* 合并边框线 */
+        border-collapse: collapse;
+        margin: 50px auto;
+      }
+      td {
+        width: 80px;
+        height: 50px;
+        border: 1px solid blue;
+        /* 单元格水平居中 */
+        text-align: center;
+        /* 单元格垂直对齐方式 */
+        vertical-align: bottom;
+      }
+      tr:nth-child(2n) {
+        background-color: pink;
+      }
+      tr:nth-child(2n + 1) {
+        background-color: #ccc;
+      }
+      tr:hover {
+        background-color: aqua;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 
+    自带的属性：设置样式
+    css设置样式
+    -->
+    <table class="touter">
+      <tr>
+        <td>序号</td>
+        <td>姓名</td>
+        <td>年龄</td>
+        <td>地址</td>
+      </tr>
+      <tr>
+        <td>01</td>
+        <td>唐僧</td>
+        <td>20</td>
+        <td>东土大唐</td>
+      </tr>
+      <tr>
+        <td>02</td>
+        <td>孙悟空</td>
+        <td>500</td>
+        <td>花果山</td>
+      </tr>
+      <tr>
+        <td>03</td>
+        <td>猪八戒</td>
+        <td>300</td>
+        <td>高老庄</td>
+      </tr>
+      <tr>
+        <td>04</td>
+        <td>沙悟净</td>
+        <td>400</td>
+        <td>流沙河</td>
+      </tr>
+      <tr>
+        <td>05</td>
+        <td>白龙马</td>
+        <td>100</td>
+        <td>西海龙宫</td>
+      </tr>
+    </table>
+  </body>
+</html>
+<!-- 
+表格在日常生活中使用的非常的多，比如excel就是专门用来创建表格的工具，
+	表格就是用来表示一些格式化的数据的，比如：课程表、银行对账单
+ 在网页中也可以来创建出不同的表格。
+ 1、在HTML中，使用table标签来创建一个表格
+ 2、在table标签中使用tr来表示表格中的一行，有几行就有几个tr
+ 3、 在tr中需要使用td来创建一个单元格，有几个单元格就有几个td
+ 4、border="1" width="400px" align="center"
+ 5、rowspan用来设置纵向的合并单元格
+ 6、colspan横向的合并单元格
+ -->

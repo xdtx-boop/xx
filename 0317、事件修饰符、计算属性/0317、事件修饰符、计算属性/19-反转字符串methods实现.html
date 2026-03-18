@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>反转字符串methods实现</title>
+  <script src="./js/vue.js"></script>
+</head>
+
+<body>
+  <!--  需求：methods方式实现反转，字符串展示在页面中 -->
+  <div id="app">
+    <h1>{{msg}}</h1>
+    <h2>输入的信息：<input type="text" v-model="info" /></h2>
+    <hr />
+    <!-- 注意：在插值语法中可以调用方法，小括号不能省略 -->
+    <h2>反转的信息：????? </h2>
+    <!-- 缺点：效率有问题 会重复调用 -->
+  </div>
+  <script>
+    const vm = new Vue({
+      el: "#app",
+      data() {
+        return {
+          msg: "methods实现-反转字符串案例",
+          info: "",
+        }
+      },
+    });
+  </script>
+</body>
+
+</html>

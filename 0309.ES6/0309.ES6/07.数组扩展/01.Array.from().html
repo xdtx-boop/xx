@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Array.from()</title>
+  </head>
+  <body>
+    <div>1</div>
+    <div>2</div>
+    <div>3</div>
+    <script>
+      //举例1："12345"
+
+      //举例2：{key:key值}
+      // let arr1 = {
+      //   1: "a",
+      //   2: "b",
+      //   length: 3,
+      // };
+      // console.log(Array.from(arr1)); // [undefined, 'a', 'b']
+
+      //举例3：arguments
+
+      function fun() {
+        console.log(Array.from(arguments));
+      }
+      fun(1, 2, 3, 4);
+
+      //举例4:选择器
+    </script>
+  </body>
+</html>

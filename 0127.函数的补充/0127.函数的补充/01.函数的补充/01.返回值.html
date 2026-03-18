@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 需求：创建一个函数，用来计算二个数的和sum，
+       可以拿到sum值进行其他运算 
+       */
+      // function getSum(a, b) {
+      //   let sum = a + b;
+      //   let ave=(a+b)/2
+      //   // console.log(sum);
+      //   // alert(sum)
+      //   // 将函数执行的结果返回出去，当在函数体外部调用式，拿到这个结果
+      //   // return sum;
+      //   // 没有return，默认返回的是undefined
+      //   // return undefined
+      //   // 返回多个值，默认返回最后一个值，
+      //   // 如果必须要返回多个值，可以将多个值放在一起（放在一个集合中）
+      //   return {sum,ave}
+      //   // return [sum,ave]
+      // }
+      // let res = getSum(1, 2); //控制台输出
+      // console.log(res);
+
+      // getSum(2, 2); //警告框输出
+
+      /* 返回值
+       1、语法：
+       function 函数名（）{
+          return  需要返回的结果
+        }
+       2、return注意点
+        - 函数只是实现某种功能，最终的结果需要返回给函数的调用者
+        （谁调用函数，函数实现结果功能反馈给谁），
+        函数名()=return后面的结果，通过return实现的；可以定义一个变量，让return来接受该结果
+        - 在函数中，return之后的语句就都不会执行，有终止函数的作用
+        - return只能返回一个值，多个值，返回的是最后一个值。如果有需求返回多个值，可以将多个值放入数组或者对象里
+        - return后可以跟任意类型的值
+        - 如果return后不跟任何值，就相当于返回一个undefined
+        - 如果函数中不写return，则也会返回undefined
+
+       */
+      function fun() {
+        // return function () {
+        //   console.log("hello");
+        // };
+        console.log(1);
+        return;
+        console.log(2);
+      }
+      fun();
+    </script>
+  </head>
+  <body></body>
+</html>

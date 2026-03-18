@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+      a {
+        color: rgb(51, 51, 51);
+      }
+      ul {
+        width: 190px;
+        height: 480px;
+        background-color: azure;
+        line-height: 2;
+        margin: 0 auto;
+      }
+      li {
+        padding-left: 10px;
+      }
+      /* li:hover {
+        background-color: rgb(217, 217, 217);
+      }
+      a:hover{
+        color: red;
+      } */
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li><a href="#">家用电器</a></li>
+      <li>
+        <a href="#">手机</a>/ <a href="#">运营商</a>/
+        <a href="#">数码</a>
+      </li>
+      <li>
+        <a href="#">电脑</a>/ <a href="#">办公</a>/
+        <a href="#">文具用品</a>
+      </li>
+      <li>
+        <a href="#">家居</a>/ <a href="#">家具</a>/ <a href="#">家装</a>/
+        <a href="#">厨具</a>
+      </li>
+      <li>
+        <a href="#">家居</a>/ <a href="#">家具</a>/ <a href="#">家装</a>/
+        <a href="#">厨具</a>
+      </li>
+    </ul>
+    <script>
+      var lis = document.querySelectorAll("li");
+      var ul = document.querySelector("ul");
+      var as = document.querySelectorAll("a");
+      //给每个li绑定鼠标移入事件
+      for (var i = 0; i < lis.length; i++) {
+        lis[i].onmouseover = function () {
+          // 排他思想
+          for (var j = 0; j < lis.length; j++) {
+            lis[j].style.backgroundColor = "";
+          }
+          this.style.backgroundColor = "rgb(217, 217, 217)";
+        };
+      }
+      //   给每个a绑定鼠标移入
+      for (var i = 0; i < as.length; i++) {
+        as[i].onmouseover = function () {
+          // 排他思想
+          for (var j = 0; j < as.length; j++) {
+            as[j].style.color = "";
+          }
+          this.style.color = "red";
+        };
+      }
+    </script>
+  </body>
+</html>

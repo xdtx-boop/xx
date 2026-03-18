@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>迭代器</title>
+  </head>
+  <body>
+    <script>
+      //声明一个数组
+      const xiyou = ["唐僧", "孙悟空", "猪八戒", "沙僧"];
+
+      //使用 for...of 遍历数组  遍历的是v值
+
+      //使用 for...in 遍历数组  遍历的是i索引
+  
+      /* 数组对象中有个Symbol.iterator 属性，对应值是个函数 */
+
+      console.log(xiyou[Symbol.iterator]); 
+      let iterator = xiyou[Symbol.iterator]();//返回一个对象
+
+      //调用对象的next方法
+      console.log(iterator.next());//{value: '唐僧', done: false}
+      console.log(iterator.next());//{value: '孙悟空', done: false}
+      console.log(iterator.next());//{value: '猪八戒', done: false}
+      console.log(iterator.next());//{value: '沙僧', done: false}
+      console.log(iterator.next());//{value: undefined, done: true}
+    </script>
+  </body>
+</html>

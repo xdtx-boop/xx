@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 自定义对象
+      // 1、亲自new Object()
+      let obj1 = new Object();
+      obj1.name = "jack";
+      // 2、字面量{} ,底层会帮我们new Object()
+      let obj2 = {
+        name: "jack",
+      };
+      obj2.age = 18;
+      // 3、工厂方式，创建多个对象
+      function createObj(name) {
+        let obj = new Object();
+        obj.name = name;
+        return obj;
+      }
+      let obj3 = createObj("jack");
+      //   4、构造函数的方式
+      function CreateObj(name) {
+        this.name = name;
+        
+      }
+      CreateObj.prototype.fun = function () {
+        console.log("1122");
+      };
+      let obj4 = new CreateObj("jack");
+      //   5、es6创建类的方式
+      class CreatePer {
+        constructor(name, age) {
+          this.name = name;
+          this.age = age;
+        }
+        say() {
+          console.log("hi");
+        }
+      }
+      let obj5 = new CreateObj("jack", 18);
+    </script>
+  </body>
+</html>

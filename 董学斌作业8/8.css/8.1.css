@@ -1,0 +1,79 @@
+@import url(./css/8.css);
+
+div {
+
+    height: 400px;
+    width: 350px;
+    margin: 50px 0 0 80px;
+}
+
+h3 {
+    font: normal normal 700 16px/1em arial;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0px 5px 0px;
+    margin: 0 20px 0 15px;
+    border-bottom: 2px #D8D8D8 solid;
+}
+h3>a{
+    font: normal normal 400 12px/1em arial;
+    color: red;
+}
+li {
+    list-style-type: none;
+    padding: 10px 0px 10px 0px;
+    margin: 0 20px 0 15px;
+    border-bottom: 1px #D8D8D8 solid;
+}
+.s1{
+    display: inline-block;
+    border: 1px red solid;
+    background-color: red;
+    color: aliceblue;
+    font-size: 10px;
+    height: 10px;
+    width: 10px;
+    text-align: center;
+    vertical-align: middle;
+    font-family: arial;
+}
+.s2 {
+    display: inline-block;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: 250px;
+    vertical-align: middle;
+}
+
+.s3 {
+    display: block;
+    padding: 5px 0 0 15px;
+    width: 260px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    font-size: 12px;
+    color: #666;
+}
+li:hover .s2,li:hover .s3{
+    width: 150px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+#s4{
+    display: block;
+    font-size: 12px;
+    text-align: center;
+    margin: -24px 0 0 2600px;
+    border: 1px red solid;
+    color: aliceblue;
+    background-color: red;
+    width: 33px;
+    padding: 6px 0px 6px 0px;
+}
+li:hover #s4{
+        margin: -24px 0 0 260px;
+}

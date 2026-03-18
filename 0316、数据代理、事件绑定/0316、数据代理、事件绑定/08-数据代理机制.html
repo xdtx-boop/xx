@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>数据代理机制</title>
+    <script src="./js/vue.js"></script>
+  </head>
+  <body>
+    <!-- 需求：通过代理对象proxy去读取，求改target对象的name属性 -->
+    <script>
+      // 不直接去操作(读，修改)目标对象，而是通过代理对象去操作（读，修改）
+      // 目标对象
+      let target = {
+        name: "zhangsan2",
+      };
+
+      // 代理对象
+      let proxy = {};
+      // 如果要实现数据代理机制的话，就需要给proxy新增一个name属性。
+      Object.defineProperty(proxy, "name", {
+        get() {
+          return target.name;
+        },
+        set(val) {
+          target.name = val;
+        },
+      });
+
+      // console.log(proxy.name);
+    </script>
+  </body>
+</html>

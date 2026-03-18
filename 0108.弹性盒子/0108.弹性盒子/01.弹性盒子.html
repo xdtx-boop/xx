@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <!-- 布局方式：
+     元素本身在文档流中特点
+     盒模型
+     table布局
+     浮动：副作用高度塌陷
+     定位：注意参考原点
+     弹性盒子：用来代替浮动的
+     响应式布局
+     网格布局
+     ·····
+
+     
+    -->
+    <!-- 
+    弹性盒子概念：
+      是一种布局方式，通过父元素去控制子元素，先给父元素开启弹性盒子，
+      这样就有很多预定义好的样式名和样式值可以控制子元素了
+    开启弹性盒子：
+     块元素： display：flex；
+     行内元素： display：inline-flex；
+        父元素==》弹性容器：谁开了弹性盒子，谁就是
+        子元素==》弹性元素:弹性容器的直接子元素
+    预定义样式
+      弹性容器:6个
+      弹性元素：6个
+    -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      ul {
+        width: 500px;
+        height: 500px;
+        border: 10px red solid;
+        /* 开启弹性盒子 */
+        display: flex;
+        /* 
+        1、flex-direction: ; 控制主轴的方向
+            可选值：
+              row  默认值 主轴是水平方向，起点在左，侧轴是垂直方向，起点在上
+              row-reverse  主轴是水平方向，起点在右，侧轴是垂直方向，起点在下
+              column  主轴是垂直方向，起点在上，侧轴是水平方向，起点在左
+              column-reverse  主轴是垂直方向，起点在下，侧轴是水平方向，起点在上
+        */
+        /* flex-direction: row; */
+        /* 
+        justify-content: ;控制主轴方向，弹性元素的布局
+          可选值：
+            flex-start  弹性元素主轴起点开始布局
+            flex-end   弹性元素主轴终点开始布局
+            center   弹性元素主轴居中布局
+            space-between  弹性元素主轴两端对齐布局
+            space-around  空白间距两端小，中间大布局
+            space-evenly  空白间距平均在弹性元素两侧
+        */
+        /* justify-content: flex-start; */
+        /* 3、align-items: ;控制单行侧轴的对齐方式
+            可选值：
+              flex-start  弹性元素侧轴起点开始布局
+              flex-end   弹性元素侧轴终点开始布局
+              center   弹性元素侧轴居中布局
+        */
+        /* align-items: flex-start; */
+
+        /* 4、 flex-wrap: ; 控制是否换行
+          可选值：
+            nowrap  默认值，不换行
+            wrap 换行
+            wrap-reverse  换行且反转
+        
+        */
+        /* flex-wrap: wrap; */
+        /* 5、align-content: ; 控制侧轴多行的对齐方式
+             可选值：
+              flex-start  弹性元素侧轴起点开始布局
+              flex-end   弹性元素侧轴终点开始布局
+              center   弹性元素侧轴居中布局
+              space-between  弹性元素侧轴两端对齐布局
+              space-around  空白间距两端小，中间大布局
+              space-evenly  空白间距平均在弹性元素两侧
+        
+        */
+        /* align-content: space-evenly; */
+        /* 6、flex-flow:主轴侧方向 是否换行; */
+        flex-flow: column wrap;
+      }
+      li {
+        width: 100px;
+        height: 100px;
+        background-color: #bfa;
+        font-size: 50px;
+        line-height: 100px;
+        text-align: center;
+        /* float: left; */
+        /* display: inline-block; */
+      }
+      li:nth-child(2n) {
+        background-color: pink;
+      }
+      li:nth-child(2n + 1) {
+        background-color: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li>1</li>
+      <li>2</li>
+      <li>3</li>
+      <li>4</li>
+      <li>5</li>
+      <li>6</li>
+      <li>7</li>
+      <li>8</li>
+      <li>9</li>
+    </ul>
+  </body>
+</html>
+<!-- 
+flex(弹性盒子，伸缩盒)
+    -是css中的又一种布局手段，它主要用来代替浮动来完成页面的布局
+    -flex可以使元素具有弹性，让元素可以根据页面的大小的改变而改变
+    -弹性容器
+      -要使用弹性盒，必须先将一个元素设置为弹性容器
+      -通过display来设置弹性容器
+          display:flex  设置块级弹性容器
+          display:inline-flex 设置为行内的弹性容器
+    -弹性元素
+      -弹性容器的直接子元素是弹性元素（弹性项）
+    注意：一个元素可以同时是弹性容器和弹性元素
+一:弹性容器的属性
+    1:flex-direction    2:flex-wrap 
+    3:flex-flow        4:justify-content
+    5:align-items     6:align-content
+
+1:flex-direction: ; 指定容器中弹性元素的排列方式
+    可选值：
+      row  默认值，弹性元素在容器中水平排列（左向右）
+          主轴-自左向右
+      row-reverse  弹性元素在容器中反向水平排列（右向左）
+          主轴-自右向左
+      column  弹性元素纵向排列（自上向下）
+          主轴-自上向下
+      column-reverse 弹性元素纵向排列（自下向上）
+          主轴-自下向上
+  
+    主轴：弹性元素的排列方向称为主轴
+    侧轴：与主轴垂直方向的称为侧轴
+ -->

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      h1 {
+        width: 300px;
+        height: 100px;
+        border: 1px solid red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="res"></h1>
+    <script>
+      // 提前定义好，数据处理函数，用于处理script请求回来的数据
+      function handle(data) {
+        const res = document.getElementById("res");
+        res.innerHTML = data.name;
+      }
+    </script>
+
+    <!--1、 script的正常使用，引入外部资源-->
+    <!-- <script src="./js/app.js"></script> -->
+    <!--2、 script跨域请求数据 -->
+    <script src="http://127.0.0.1:8000/jsonp-server"></script>
+  </body>
+</html>

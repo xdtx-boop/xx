@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function fun() {}
+      // // 检查prototype属性是否是fun的属性
+      // console.log( 'prototype' in fun);
+      // console.log(fun.prototype); //prototype属性值为一个空对象，这个对象我们就叫原型对象
+      // fun.prototype.a = 1;
+      // fun.prototype.say = function () {
+      //   console.log("hi");
+      // };
+      // console.log(fun.prototype);
+      // fun.prototype.say()
+
+      // 对于普通函数来说，原型对象没有特殊作用
+
+      // function Fun() {}
+      // // 在构造函数Fun的原型对象上添加的属性和方法，
+      // Fun.prototype.a = 1;
+      // Fun.prototype.say = function () {
+      //   console.log("hi");
+      // };
+      // // new Fun出来的实例对象fun1，可以直接使用Fun原型对象上的属性和方法
+      // let fun1 = new Fun();
+
+      // console.log(fun1.a);
+      // fun1.say();
+
+      // Fun.prototype.say();
+
+      /* 需求：创建一个Person类，在原型对象上添加属性a，以及添加一个sayHello方法 */
+      function Person(name, age) {
+        this.name = name;
+        this.age = age;
+      }
+      Person.prototype.a = 1;
+      // 此时这个sayHello方法，就没有放在全局了，而是放在Person构造函数的原型对象上
+      Person.prototype.sayHello = function () {
+        console.log("hello");
+      };
+      // 实例对象，都可以使用构造函数原型对象上的属性和方法
+      let per1 = new Person("jack", 18);
+      let per2 = new Person("jack", 18);
+
+      console.log(per1.a);
+      per1.sayHello();
+
+      /*
+      1、原型对象定义
+         我们所创建的每一个函数，解析器都会向函数中添加一个属性prototepe,
+           这个属性对应着一个对象，这个对象就是我们所谓的原型对象
+          (prototype是属性名，它的值是一个对象，这个对象叫原型对象)
+        如果我们的函数作为普通函数调用，prototype没有任何作用
+
+      2、原型对象作用
+        原型对象就相当于一个公共的区域，所有同一个类的实例都可以访问到这个原型对象
+           我们可以将对象中共有的内容，统一设置到原型对象中，就不会影响到全局作用域，
+           可以使每个对象都具有这样的属性和方法了
+        */
+    </script>
+  </head>
+  <body></body>
+</html>

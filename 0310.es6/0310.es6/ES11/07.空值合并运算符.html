@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>空值合并运算符</title>
+  </head>
+  <body>
+    <script>
+      let obj = {
+        name: "张三",
+        age: 18,
+      };
+      // ||或运算符  像亲情，找true   &&与运算符 像爱情，找false
+      // console.log(obj.age || "年龄不详");
+      // console.log(obj.age && "年龄不详");
+
+      // ??  如果左侧为null/undefined，就返回右侧，否则返回左侧
+      // console.log(obj.age ?? "19");
+      // console.log(obj.age1 ?? "19");
+
+      //  || 或运算符无法区分false、0、空字符串和null/undefined
+      //  ??无法识别null/undefined
+
+      // console.log(false ||'你好');
+      // console.log(false ??'你好');
+
+      //   console.log(''||'hello');
+      //   console.log(''??'hello');
+
+      // console.log(0 || "你好");
+      // console.log(0 ?? "hello");
+
+      // console.log(null || "你好1");
+      // console.log(null ?? "hello1");
+
+      // console.log(undefined || "你好2");
+      // console.log(undefined ?? "hello2");
+    </script>
+  </body>
+</html>

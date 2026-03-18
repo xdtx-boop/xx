@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // - 数字-->布尔 : 除了0跟NaN是false，其他的都是true
+      // - 字符串-->布尔: 除了空串是false，其余都是true
+      // - null和undefined都会转换为false
+      // - 对象也会转换为true
+
+      // 面试题：转为布尔值为false的六种情况
+      // 0，NaN，'',undefined,null,false
+
+      // number,string,undefined,null
+      // 方式一、 Boolean(变量)函数转布尔值
+      // let s1 = 1;
+      // s1=2
+      // s1=0
+      // s1=-2
+      // s1=NaN
+      // s1='hello'
+      // s1='0'
+      // s1='      '
+      // s1=''
+      // s1=undefined
+      // s1=null
+      // s1={}
+      // s1=[]
+      // s1=function(){}
+      // s1=false
+      // console.log("原值:", s1);
+      // console.log("原值类型:", typeof s1);
+      // let res = Boolean(s1);
+      // console.log("转换之后值:", res);
+      // console.log("转换之后值类型:", typeof res);
+      // 方式二:两次取反  双非 !!  隐式转换
+      let s1 = "";
+      s1 = "abc";
+      s1 = undefined;
+      s1 = null;
+      s1 = 123;
+      s1 = 0;
+      console.log("原值:", s1);
+      console.log("原值类型:", typeof s1);
+      let res = !!s1;
+      console.log("转换之后值:", res);
+      console.log("转换之后值类型:", typeof res);
+    </script>
+  </body>
+</html>

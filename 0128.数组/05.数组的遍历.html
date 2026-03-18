@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <script>
+      //创建一个数组
+      var arr = ["red", "orange", "yellow", "green", "black"];
+
+      // 遍历数组的第一种方式
+      //所谓的遍历数组，就是将数组中的所有的元素都取出来
+      // for (let i = 0; i < arr.length; i++) {
+      //   console.log(arr[i]);
+      // }
+
+      // 遍历数组的第二种方式  优化版for循环
+      // let num = arr.length;
+      // for (let i = 0, num = arr.length; i < num; i++) {
+      //   console.log(arr[i]);
+      // }
+      /* 
+        使用临时变量，将长度缓存起来，避免重复获取数组长度，当数组较大时，优化效果会比较明显
+        */
+      // 遍历数组的第三种方式  for···in···
+      // for(let i in arr){
+      //   console.log(arr[i]);
+      // }
+
+      // 遍历数组的第四种方式  for···of···
+      // for (let v of arr) {
+      //   console.log(v);
+      // }
+
+      // 遍历数组的第五种方式  forEach()
+      // arr.forEach(function (item, index) {
+      //   console.log(item);
+      //   console.log(index);
+      // });
+      // arr.forEach((item, index) => {
+      //   console.log(item);
+      // });
+
+      // 遍历数组的第六种方式  map()
+      let arr1 = arr.map((item, index, arr) => {
+        return (item += "!");
+      });
+      console.log(arr);
+      console.log(arr1);
+
+      /*  
+      forEach()方法需要一个函数作为参数
+            -这个方法只支持IE8以上的浏览器，所以还是建议使用for循环来遍历
+            -像这种函数，由我们创建，但是不由我们调用的，我们称为回调函数
+            -数组中有几个元素函数就执行几次,每次执行时，浏览器会将遍历到的元素，
+               以实参的形式传递进来，我们可以来定义行参，来读取这些内容
+            -浏览器会在浏览器中传递了三个参数;
+              第一个参数：就是当前正在遍历的元素
+              第二个参数：就是当前正在遍历的元素的索引
+              第三个参数：就是当前正在遍历的数组 */
+
+      //    ·········
+    </script>
+  </head>
+  <body></body>
+</html>

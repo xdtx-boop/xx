@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>第一个Vue程序</title>
+    <!-- 第一步：引入Vue.js -->
+    <script src="./js/vue.js"></script>
+  </head>
+  <body>
+    <!-- 第二步：指定挂载位置 -->
+    <div id="app"></div>
+
+    <!-- 第三步：使用Vue -->
+    <script>
+      // 程序员写js代码，交给浏览器解析
+      let a=1
+      console.log(a);
+      // 程序员按照vue的语法，写代码，交给vue解析，vue解析完后，再交给浏览器解析
+      
+      // 3.1创建Vue实例
+      // console.log(Vue);
+      // options:是一个对象，配置项对象，里面有很多定义好的属性，需要你配置
+      // 这些配置属性，属性名是固定,属性值的类型也是类型
+      const vm = new Vue({
+        // template模板："模板语句，写在模板语句中的叫模板语法，交给Vue解析，Vue解析完后交给浏览器"
+        template: "<h1>123</h1>",
+      });
+
+      // 3.2 将Vue实例挂载到指定位置
+      vm.$mount('#app')
+
+      // vue基础语法：配置项有哪些，模板语句中能写哪些语法
+    </script>
+  </body>
+</html>

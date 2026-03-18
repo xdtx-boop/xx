@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <!-- 1、行高（line height）,文字占有的实际高度 
+            行高=上间距+文字大小+下间距，
+     作用：
+       （1）、由于上间距=下间距，设置高度跟行高一致，可以实现文本的垂直居中
+       （2）、使用行高来控制第一行文本与第二行文本之间的距离
+     line-height: ; 设置行高
+        可选值：
+          xxx长度单位  例如：30px
+          数值  例如：2，3，1.5，是当前字体大小的倍数，当前没有就继承祖先元素
+    font中也可以指定行高
+          -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .p1 {
+        line-height: 1;
+      }
+      .p2 {
+        color: orange;
+        /* line-height: 2; */
+        font: italic bold 30px/2 serif;
+      }
+      li{
+        height: 80px;
+        line-height:80px ;
+        background-color: #ccc;
+      }
+    </style>
+  </head>
+
+  <body>
+    <p class="p1">一株是枣树，还有一株也是枣树。 一株是枣树，还有一株也是枣树。 一株是枣树，还有一株也是枣树。 一株是枣树，还有一株也是枣树。 一株是枣树，还有一株也是枣树。</p>
+    <p class="p2">在我的后园，可以看见墙外有两株树，一株是枣树，</p>
+    <!-- <div class="box">
+      <a href="#">我是一个超链接</a>
+    </div> -->
+    <ul>
+      <li>的的就词回见是落太己你是，平都德才，极。</li>
+    </ul>
+  </body>
+</html>

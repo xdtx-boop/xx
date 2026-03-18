@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <!-- 1.1、引入css文件 -->
+    <link rel="stylesheet" href="./swiper1/swiper-bundle.min.css" />
+    <!-- 1.2、引入js文件 -->
+    <script src="./swiper1/swiper-bundle.min.js"></script>
+    <style>
+      /*  3、设置轮播图的大小，默认是整个页面大小 */
+      .swiper {
+        width: 600px;
+        height: 300px;
+        border: 10px solid red;
+      }
+      .swiper img {
+        width: 100%;
+        height: 100%;
+      }
+      .swiper-button-next, .swiper-button-prev{
+        color: #000;
+        background-color: red;
+      }
+      .swiper-button-next:after, .swiper-button-prev:after{
+        font-size: 30px;
+      }
+      .swiper-pagination-bullet{
+        width: 15px;
+        height: 15px;
+        background-color: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 2、引入swiper轮播图的html结构 -->
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./img/1.jpg" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./img/2.jpg" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./img/3.jpg" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./img/4.jpg" alt="" />
+        </div>
+      </div>
+      <!-- 如果需要分页器 -->
+      <div class="swiper-pagination"></div>
+
+      <!-- 如果需要导航按钮 -->
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+
+    <!-- 4、初始化swiper，启动js，注意，js需要放到结构的下方 -->
+    <script>
+      var mySwiper = new Swiper(".swiper", {
+        // 属性：属性值，属性：属性值，
+        // direction: "horizontal", // 垂直切换选项
+        loop: true, // 循环模式选项
+        // autoplay: true,//自动播放
+        autoplay: {
+          delay: 3000,
+          stopOnLastSlide: false,
+          disableOnInteraction: true,
+        },
+        // effect: "cards", //设置切换动画
+        // 如果需要分页器
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,//点击分页器，控制切换
+        },
+
+        // 如果需要前进后退按钮
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <script src="../js/axios.js"></script>
+    <style>
+      #warp {
+        width: 400px;
+        margin: 50px auto;
+      }
+      .showUser {
+        width: 400px;
+        margin: 10px auto;
+        height: 260px;
+        border: 1px solid red;
+      }
+      li {
+        line-height: 2;
+        background-color: pink;
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="warp">
+      <button onclick="putInfo()">put请求</button>
+    </div>
+    <script>
+      function putInfo() {
+        // axios.put("http://localhost:3000/list/1", {
+        //   name: "唐僧456",
+        // });
+        axios({
+          method: "put",
+          url: "http://localhost:3000/list/1",
+          data: {
+            name: "唐僧567",
+          },
+        });
+      }
+    </script>
+  </body>
+</html>

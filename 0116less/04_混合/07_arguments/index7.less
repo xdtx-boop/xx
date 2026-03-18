@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.border(@w,@style,@c){
+    border: @arguments;// 等价于  border: @w @style @c;
+}
+#wrap{
+    width: 200px;
+    height: 200px;
+    background: pink;
+    .border(10px,solid,red);
+}
+
+

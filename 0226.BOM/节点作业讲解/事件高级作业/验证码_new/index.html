@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+      }
+      .v_code {
+        width: 300px;
+        height: 200px;
+        border: 1px solid red;
+        margin: 100px auto;
+      }
+
+      .code {
+        /*设置验证码*/
+        font-style: italic; /*设置字体样式为斜体*/
+        background-color: #f5f5f5; /*背景颜色*/
+        color: blue; /*文字颜色*/
+        font-size: 30px;
+        letter-spacing: 3px; /*字符间距*/
+        font-weight: bold;
+        /* float:left; */
+        cursor: pointer; /*手指样式*/
+        padding: 0 5px;
+        text-align: center;
+      }
+      a {
+        text-decoration: none;
+        font-size: 12px;
+        color: #288bc4;
+        cursor: pointer;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      #inputCode {
+        /*设置文本框的宽高*/
+        width: 100px;
+        height: 30px;
+      }
+      .v_code > input {
+        /*文本框设置*/
+        width: 60px;
+        height: 36px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="v_code">
+      <div class="code_show">
+        <span class="code" id="checkCode"></span>
+        <!--通过js随机动态改变的-->
+        <a id="linkbt">看不清换一张</a>
+      </div>
+      <div class="input_code">
+        <label for="inputCode">验证码：</label>
+        <input type="text" id="inputCode" />
+      </div>
+      <input id="Button1" type="button" value="确定" />
+    </div>
+    <script>
+      //1.生成验证码
+      //2、点击看不清验证码，重新生成
+      //3.进行验证 点击按钮时，进行对对比
+
+      window.onload = function () {
+        var res = getCode(); //拿到值  赋值
+        function getCode() {
+          //定义一个数组
+          var arr = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "a", "b", "c", "d", "e", "f"];
+          //定义一个空的字符串
+          var str = "";
+          //for遍历  遍历6次，随机出来六个数
+          for (var i = 0; i < 6; i++) {
+            //利用随机数 范围就是 乘以大数减去小数加上小数 这样随机也会有很多小数 所以我们要做一件事 就是取整
+            var num = Math.round(Math.random() * 15);
+            // console.log(num);
+            //讲数组当中随机出来的数存入到字符串当中
+            str += arr[num];
+            // console.log(str)
+          }
+          return str;
+        }
+        //加载的时候调用 赋值
+        document.getElementById("checkCode").innerText = res;
+
+        //点击事件
+        document.getElementById("linkbt").onclick = function () {
+          document.getElementById("checkCode").innerText = getCode();
+        };
+
+        //提交时进行对比
+        document.getElementById("Button1").onclick = function () {
+          var code = document.getElementById("checkCode").innerText;
+          var inputCode = document.getElementById("inputCode").value;
+          if (code != inputCode) {
+            alert("您输入的验证码不正确");
+            document.getElementById("inputCode").value = "";
+            return false;
+          } else {
+            alert("您输入的验证码正确");
+            document.getElementById("inputCode").value = "";
+          }
+        };
+      };
+    </script>
+  </body>
+</html>

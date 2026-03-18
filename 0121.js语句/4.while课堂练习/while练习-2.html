@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      //while循环，让用户重新填入正确的分数
+      while (true) {
+        var a = prompt("请输入小明的期末成绩（百分制）:");
+        if (a <= 100 && a >= 0) {
+          break; //当输入正确的数字的时候，就停止循环
+        }
+        alert("请输入有效的分数");
+      }
+      //判断数值是否合法
+      if (a > 100 || a < 0 || isNaN(a)) {
+        alert("请重新输入");
+      } else {
+        //根据a的值来决定给小明什么奖励
+        if (a == 100) {
+          alert("优秀");
+        } else if (a >= 80) {
+          alert("不错");
+        } else if (a >= 60) {
+          alert("加油");
+        } else {
+          alert("你得继续努力～");
+        }
+      }
+    </script>
+  </head>
+  <body></body>
+</html>

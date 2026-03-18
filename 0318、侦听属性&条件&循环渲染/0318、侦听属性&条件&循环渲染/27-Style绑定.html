@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Style绑定</title>
+    <script src="./js/vue.js"></script>
+    <style>
+      .static {
+        border: 1px solid black;
+        width: 100px;
+        height: 100px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!--需求： 动态添加背景色 -->
+    <div id="app">
+      <h1>{{msg}}</h1>
+      <!-- 静态写法  -->
+      <div class="static" style="background-color: green">静态写法</div>
+      <br />
+      <!-- 动态写法：字符串形式 -->
+      <div class="static" :style="c1">动态写法：字符串形式</div>
+      <br />
+      <!-- 动态写法：对象形式 -->
+      <div class="static" :style="{backgroundColor:'green',color:'#fff'}">
+        动态写法1：对象形式
+      </div>
+      <br />
+      <div class="static" :style="styleObj">动态写法2：对象形式</div>
+      <br />
+      <!-- 动态写法：数组形式 -->
+      <div class="static" :style='[{ backgroundColor: "green"},{color: "#fff" },{fontSize:"30px"}]'>动态写法：数组形式</div>
+    </div>
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "Style绑定",
+            c1: "background-color: green",
+            styleObj: { backgroundColor: "green", color: "#fff" },
+          };
+        },
+      });
+    </script>
+  </body>
+</html>

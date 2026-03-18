@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>01.创建添加节点</title>
+  </head>
+  <body>
+    <!-- 
+       需求1：在段落p的后面添加一个span标签，添加span的文本内容‘我是一个span’
+       需求2：在段落p的前面添加一个h1标签，添加h1的文本内容，‘我是一个h1’
+     -->
+    <div id="box">
+      <!-- <h1>我是一个h1</h1> -->
+      <p>段落</p>
+      <!-- <span>我是一个span</span> -->
+    </div>
+    <button>添加span</button>
+    <button>添加h1</button>
+    <script>
+      var btns = document.querySelectorAll("button");
+      var p = document.querySelector("p");
+      var box = document.getElementById("box");
+      //需求1
+      btns[0].onclick = function () {
+        // 1.1 创建一个节点
+        const spanEle = document.createElement("span");
+        spanEle.textContent
+        // 1.2 创建文本节点
+        const text = document.createTextNode("我是一个span");
+        // 1.3 将文本节点放到元素节点内
+        spanEle.appendChild(text);
+        // 1.4 将准备好节点放到父元素最后面
+        box.appendChild(spanEle);
+        // console.log(spanEle);
+      };
+      //需求2
+      btns[1].onclick = function () {
+        //2.1 创建节点
+        const h1Ele = document.createElement("h1");
+        //2.2创建h1文本内容
+        const text = document.createTextNode("我是一个h1");
+        //2.3 将h1Test放入到节点内
+        h1Ele.appendChild(text);
+        //2.4 添加节点
+        box.insertBefore(h1Ele, p);
+      };
+    </script>
+  </body>
+</html>

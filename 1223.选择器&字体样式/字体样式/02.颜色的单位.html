@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <!-- 
+  颜色单位：
+	1:在CSS可以直接使用颜色的单词来表示不同的颜色
+    red,black,yellow,white,orange,green,blue,pink等等
+    这种颜色单位，开发过程中，用的很少，
+      记忆单词有限、一般纯色为主、有些颜色也不好描述、
+  2:使用RGB值来表示不同的颜色
+    rgb(red,green,blue)
+      rgb参数值：0-255之间
+    用取色器（直接来到截屏模式），将箭头对准你要的色号，按它的提示复制色号，注意给你的颜色的形式，可能
+    是rgb的，也可能是十六进制的  
+	3:RGBA
+    rgba(red, green, blue, alpha)
+    alpha:透明度，取值范围：0-1，0表示透明，1表示不透明，0-1之间表示透明度
+	4:使用十六进制的rgb值来表示颜色，原理和上边RGB原理一样
+     也是用红，绿，蓝，0-255之间的值，勾兑一个颜色，只不过用16进制的方式表示0-255之间的数字
+     #红色绿色蓝色透明度
+     0123456789abcdef表示数字
+
+     如果十六进制颜色，如#ff0000，数值两两重复，可以省略1位
+     常用的十六进制颜色：#f00,#00f,#0f0,#f60,#eee,#ccc,#333,#000,#fff
+
+	5:HSL值  HSLA值(了解)
+	-->
+    <style>
+      .box {
+        width: 200px;
+        height: 200px;
+        /* background-color: rgb(255,0,0); */
+        /* background-color: #ff0000; */
+        background-color: hsl(0, 0%, 80%);
+        /* background-color:#0f0; */
+      }
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: rgba(0, 255, 0, 0.2);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <div class="box1"></div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>scroll</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      .box {
+        width: 200px;
+        height: 200px;
+        background-color: #bfa;
+        border: 10px solid red;
+        padding: 20px;
+        overflow: auto;
+      }
+      p {
+        width: 400px;
+        height: 400px;
+        background-color: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <p>其那了，种法苟反作。</p>
+    </div>
+    <script>
+      var box = document.querySelector(".box");
+      // 1、返回自身实际的宽度（实际内容的宽度），不含边框，返回数值不带单位
+      console.log("scrollWidth", box.scrollWidth);
+      console.log("clientWidth", box.clientWidth);
+      // 2、返回自身实际的高度（实际内容的宽度），不含边框，返回数值不带单位
+      console.log("scrollHeight", box.scrollHeight);
+      console.log("clientHeight", box.clientHeight);
+      // 3、返回被卷去的上侧距离，返回数值不带单位
+      console.log("scrollTop", box.scrollTop);
+      // 4、返回被卷去的左侧距离，返回数值不带单位
+      console.log("scrollLeft", box.scrollLeft);
+
+      // 滚动事件触发时，打印被卷去的距离
+      box.addEventListener("scroll", function () {
+        console.log("scrollTop", box.scrollTop);
+        console.log("scrollLeft", box.scrollLeft);
+      });
+    </script>
+  </body>
+</html>

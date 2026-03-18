@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- flexible.js 是淘宝团队开发出来，功能是
+          监测屏幕大小的变化，帮你动态的更改rem的值
+    -->
+    <!-- <script src="http://g.tbcdn.cn/mtb/lib-flexible/0.3.4/??flexible_css.js,flexible.js"></script> -->
+    <script src="./flexible/index.js"></script>
+    <title>Document</title>
+    <!-- 
+    适配：在不同的屏幕大小下，每个标签显示刚合适的大小
+     
+    相对单位：
+      %，相对于父元素的内容区大小
+      em,相对于当前字体大小，如果当前没有，则继承祖先元素
+      以下2个相对单位的参考标准是唯一
+      rem,相对于根标签
+      vw,相对于当前设备视口宽度
+    -->
+    <!-- 
+    第一种适配方案：flexible.js+rem
+      1、项目中引入flexible.js文件
+      2、确定设计稿开发尺寸（设计师会给你设计稿/你自己找的网上，从开始到结束，必须用同一个尺寸）
+      3、根据设计稿大小去更改root font size： 设计稿/10，例如750设计稿/10=75   375设计稿/10=37.5
+      4、根据设计稿内元素尺寸大小去开发
+      -->
+    <style>
+      html {
+        font-size: 25px;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      h2 {
+        height: 0.5333rem;
+        line-height: 0.5333rem;
+        background-color: #333;
+        color: white;
+        text-align: center;
+        font-size: 0.4rem;
+      }
+      ul {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+      }
+      ul > li {
+        border: 1px solid red;
+        width: 1.3333rem;
+        height: 1.3333rem;
+        background-color: orange;
+        margin: 0.2667rem;
+      }
+      img {
+        width: 1.6267rem;
+        height: 1.28rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h2>首页</h2>
+      <ul>
+        <li></li>
+      </ul>
+    </div>
+  </body>
+</html>

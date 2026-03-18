@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      #root {
+        width: 200px;
+        margin: 50px auto;
+        line-height: 40px;
+        overflow: hidden;
+      }
+      .mybao {
+        background-color: #ccc;
+      }
+      .mylist {
+        height: 0px;
+        border: 1px solid #eee;
+      }
+      /* #root:hover > .mylist {
+        height: 80px;
+      } */
+    </style>
+    <script>
+      window.onload = () => {
+        const a = document.getElementById("root"),
+          b = document.getElementsByClassName("mylist")[0];
+        a.addEventListener("mouseover", () => {
+          b.style.height = "80px";
+        });
+        a.addEventListener("mouseleave", () => {
+          b.style.height = "0";
+        });
+      };
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <p class="mybao">我的淘宝</p>
+      <div class="mylist">
+        <p>已买宝贝</p>
+        <p>我的足迹</p>
+      </div>
+    </div>
+  </body>
+</html>

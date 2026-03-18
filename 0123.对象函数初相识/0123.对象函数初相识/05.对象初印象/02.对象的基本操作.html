@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 
+        1:创建对象
+            使用new关键字调用的构造函数，创建对象obj
+            使用typeof检查
+        2:向对象添加属性
+          语法：对象.属性名=属性值;  
+          需求：在对象obj中添加name，gender，age属性
+       3: 读取对象中的属性
+           语法：对象.属性名
+           如果读取对象中没有的属性，不会报错，而会返回undefined
+           需求：输出对象obj的name属性
+       4: 修改对象的属性值
+           语法:对象.属性名=新值
+           需求：修改对象的name属性为‘jack’ 
+       5: 删除对象的属性
+          语法：delete 对象.属性名
+          需求：删除对象obj的年龄属性
+        */
+      //  创建对象，利用js底层的Object对象，创建一个空对象
+      let per = new Object();alert
+      // console.log(typeof obj);
+      // console.log(Object.prototype.toString.call(obj));----------------------------------------------------
+      // 向对象添加属性
+      // 添加属性方式一：对象.属性名=属性值
+      per.age = 18;
+      per.name = "jack";
+      per.height = 180;
+      // 添加属性方式二：对象['属性名']=属性值
+      // per["money"] = 10000;
+      // per["work"] = "程序员";
+      // 不得不用[]的情况一：属性名特殊字符开始
+      per["@123"] = 123;
+      // 不得不用[]的情况二：属性名是变量
+      // let proty = prompt("你想给per增加什么属性名");
+      // let val = prompt("你想给per增加什么属性值");
+      // per[proty] = val;
+
+      // 读取对象中的属性
+      // console.log(per.age);
+      // console.log(per.sex); //读取对象没有的属性，并不会报错，返回undefined
+      // console.log(per['@123']);
+
+      // 修改对象的属性值;
+      // 如果修改的是对象有的属性，就是修改，修改的是对象没有的属性，就是新增
+      // per.age = 20; //修改
+      // per.sex = "男"; //新增
+      // per["@123"] = 456;
+      // 删除对象的属性
+      // delete per.sex;
+      // delete per.age
+      delete per["@123"];
+
+      console.log(per);
+
+      // let age = 18;
+      // age = 20;
+      // let name = "jack";
+      // let height = 180;
+
+      // console.log(age+2);
+      // console.log(sex);
+    </script>
+  </head>
+
+  <body></body>
+</html>

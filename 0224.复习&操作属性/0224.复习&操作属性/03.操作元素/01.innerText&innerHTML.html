@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>innerText innerHTML</title>
+    <style>
+      div {
+        width: 200px;
+        height: 100px;
+        background-color: #bfa;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 需求：点击button，切换内容  天气炎热==》天气凉爽-->
+    <button id="btn">点我切换内容</button>
+    <div class="box">
+      <!-- <a href="#">天气炎热</a> -->
+      天气炎热
+    </div>
+    <script>
+      // 1、获取元素
+      // 2、绑定事件
+      //3、事件处理函数
+      let flag = true; //初始化标识
+      document.getElementById("btn").addEventListener("click", function () {
+        let boxEle = document.querySelector(".box");
+        // if (flag) {
+        //   // console.log(boxEle.innerText);
+        //   boxEle.innerText = "天气凉爽";
+        //   // console.log(boxEle.innerHTML);
+        //   // boxEle.innerHTML='<h1>天气凉爽</h1>'
+        //   flag = false;
+        // } else {
+        //   boxEle.innerText = "天气炎热";
+        //   flag = true;
+        // }
+        // boxEle.textContent='天气凉爽'
+        // console.log(boxEle.textContent);
+        console.log(boxEle.nodeValue);
+      });
+    </script>
+  </body>
+</html>

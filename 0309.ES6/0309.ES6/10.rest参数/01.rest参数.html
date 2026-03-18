@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rest参数</title>
+  </head>
+  <body>
+    <script>
+      // ES6 引入 rest 参数，用于获取函数的实参，用来代替 arguments
+      // ES5 获取实参的方式
+      // rest 参数
+      function fun(...args) {
+        // console.log(a);
+        // console.log(b);
+        console.log(Array.isArray(args));
+      }
+      fun(1, 2, 3, 4);
+
+      // rest 参数必须要放到参数最后
+    </script>
+  </body>
+</html>

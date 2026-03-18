@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./reset.css" />
+    <title>背景精灵</title>
+    <style>
+      .zcqj {
+        width: 241px;
+        height: 191px;
+        margin: 20px 20px;
+      }
+      h4 {
+        font-size: 18px;
+        margin: 17px auto 10px 20px;
+        color: #555555;
+        text-align: center;
+      }
+
+      .zcqj ul li {
+        float: left;
+        padding: 12px 12px 7px;
+      }
+      .zcqj ul li:hover {
+        background-color: #f8f8f8;
+      }
+
+      .zcqj ul li a div {
+        width: 24px;
+        height: 26px;
+        margin-bottom: 10px;
+        margin-left: 1em;
+      }
+
+      .zcqj ul li a p {
+        font-size: 14px;
+        color: #aaaaaa;
+      }
+      .zcqj ul li:hover a p {
+        color: #ff552e;
+      }
+      /* .zcqj ul li a .qiuzhi{
+            background-image: url(./ToolsIcon.png)
+            background-position: ;
+            
+        } */
+      /* .zcqj ul li a .hangye{
+            background-image: url(./ToolsIcon.png);
+            background-position: 0 -70px;
+        }
+        .zcqj ul li a .jianli{
+            background-image: url(./ToolsIcon.png);
+            background-position: 0 -140px;
+
+        }
+        .zcqj ul li a .jiuye{
+            background-image: url(./ToolsIcon.png);
+            background-position: 0 -210px;
+        }
+        .zcqj ul li a .shixi{
+            background-image: url(./ToolsIcon.png);
+            background-position: 0 -280px;
+        }
+       
+        .zcqj ul li a .goutong{
+            background-image: url(./ToolsIcon.png);
+            background-position: 0 -350px;
+        } */
+    </style>
+  </head>
+
+  <body>
+    <div class="zcqj">
+      <h4>职场取经</h4>
+      <ul class="zcqj-1">
+        <li>
+          <a href="javascript:;">
+            <div class="qiuzhi"></div>
+            <p>求职技巧</p>
+          </a>
+        </li>
+        <li>
+          <a href="javascript:;">
+            <div class="hangye"></div>
+            <p>行业薪资</p>
+          </a>
+        </li>
+        <li>
+          <a href="javascript:;">
+            <div class="jianli"></div>
+            <p>求职技巧</p>
+          </a>
+        </li>
+      </ul>
+      <ul class="zcqj-2">
+        <li>
+          <a href="javascript:;">
+            <div class="jiuye"></div>
+            <p>就业指导</p>
+          </a>
+        </li>
+        <li>
+          <a href="javascript:;">
+            <div class="shixi"></div>
+            <p>实习兼职</p>
+          </a>
+        </li>
+        <li>
+          <a href="javascript:;">
+            <div class="goutong"></div>
+            <p>沟通技巧</p>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </body>
+  <script>
+    let a = document.querySelectorAll("a div"),b=0
+    a=[...a]
+    for (let i of a){
+        console.log(i);
+       i.style.backgroundImage='url(./ToolsIcon.png)'
+       i.style.backgroundPosition=`0 ${b}px`
+       b+=70
+    }
+   
+  </script>
+</html>

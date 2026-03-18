@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      // 字面量:固定值，写什么就是什么
+      // console.log("1");
+      // console.log("hello");
+      // 变量：可变化的值
+      // 声明变量方式一：es5的写法
+      // var a; //声明变量
+      // a = 1; //变量赋值
+      // a = 2; //可重新赋值
+      // // console.log(a); //输出变量
+
+      // var b = 3; //声明变量同时赋值
+      // var b = 5;
+      // // b = 4;
+      // console.log(b);
+      // console.log(3);
+      // 声明变量方式二：es6的写法
+      // let c = 1; //声明变量并赋值
+      // c = 2;
+      // console.log(b);
+      // 声明变量方式三：es6的写法
+      // const n = 123; //const定义的变量，不能被修改
+      // n=234
+      // console.log(n);
+
+      // let m;
+      // m=456
+      // console.log(m);
+      // const f;//const 定义的变量必须要初始赋值
+
+      // console.log(x);
+      // var x = 1;
+      // // 一输出变量，就理解为你在使用这个变量
+      // console.log(x);
+      // console.log(window.x);
+
+      // console.log(y);
+      // let y = 2;
+      // console.log(window.y);
+
+      /* 
+        一、字面量 
+        二、变量 
+          1、声明变量
+          2、变量赋值
+          3、更新变量
+          4、声明特殊
+              声明多个变量
+              只声明不赋值
+              输出未声明变量
+              不用var声明
+        */
+      //  同时声明多个变量
+      //  let a=1,b=2;
+      //  console.log(a);
+      //  console.log(b);
+      // let m;//只声明不赋值，拿到的就是undfined
+      // console.log(m);
+      // console.log(x);
+      f = 1; //如果未声明，直接赋值，默认是使用var声明
+      console.log(window.f);
+    </script>
+  </head>
+
+  <body></body>
+</html>

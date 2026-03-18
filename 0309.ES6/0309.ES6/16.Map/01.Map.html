@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Map</title>
+  </head>
+  <body>
+    <script>
+      /* map升级后的对象，键名可以是对象 */
+      //声明 Map
+      let m = new Map();
+
+      //添加元素 set('键名','字符串')
+      m.set("name", "jack");
+      //添加元素 set('键名',函数)
+      // m.set('sayHi',function(){console.log('hi');
+      // })
+      //添加元素 set('键名',数组)
+      let key = {
+        school: "北京大学",
+      };
+      m.set(key,'hello')
+
+      console.log(m);
+
+      //console.log(m.keys()); //获得所有的键 MapIterator {'name', 'change', {…}}
+      //console.log(m.values()); //获得所有的值 MapIterator {'bdqn', ƒ, Array(3)}
+      //console.log(m.size); //获得键的数量   3
+
+      //size  m.size
+
+      //删除  m.delete('name')
+
+      //获取  m.get('change')
+
+      //清空  m.clear();
+
+      //遍历  for(let v of m){}
+    </script>
+  </body>
+</html>

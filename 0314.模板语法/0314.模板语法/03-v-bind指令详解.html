@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>v-bind指令详解</title>
+    <!-- 安装Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <!-- vue框架：尽量减少程序员亲自操控dom -->
+    <!-- 准备一个容器 -->
+    <div id="app">
+      <!-- 注意：原则上v-bind指令后面的这个参数名可以随便写。 -->
+      <!-- 参数名尽量写成HTML标签支持的属性名 -->
+      <!--1、 v-bind完整写法 -->
+      <!-- 普通的图片 -->
+      <!-- <img src="./img/1.png" alt="" /> -->
+      <!-- 引入动态的图片 -->
+      <!-- <img v-bind:src="imgPath" alt="" /> -->
+
+      <!-- 普通的超链接 -->
+      <!-- <a href="https://www.baidu.com">跳转</a> -->
+      <!-- 动态的超链接 -->
+      <!-- <a v-bind:href="url">跳转</a> -->
+
+      <!-- <h1 index1="msg">num</h1> -->
+      <!-- <h1 v-bind:index1="msg">num</h1> -->
+      <!-- <input type="checkbox" checked="false" />
+      <input type="checkbox" v-bind:checked="false" />
+      <input type="text" v-bind:value="num.toFixed(2)" /> -->
+
+      <!--2、 v-bind简写形式 -->
+
+      <!-- 动态文本框，value数据变成动态的 -->
+      <!-- <input type="text" v-bind:value="msg" />
+      <input type="text" :value="msg" /> -->
+      <!-- <img v-bind:src="imgPath" alt="" /> -->
+      <img :src="imgPath" alt="" />
+
+      <!--3、不能采用以下写法，会报错-->
+      <!-- <a href="{{url}}">百度3</a>  -->
+    </div>
+    <!-- vue程序 -->
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "v-bind的使用",
+            imgPath: "./img/1.png",
+            username: "章三",
+            url: "https://www.baidu.com",
+            num: 123,
+          };
+        },
+      });
+    </script>
+  </body>
+</html>

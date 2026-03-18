@@ -1,0 +1,1381 @@
+{
+  "curatedShowcase": {
+    "titleImage": {
+      "src": "../img/icon/i-i1.png",
+      "alt": "精选专场"
+    },
+    "items": [
+      {
+        "src": "../img/ad/tou-6.jpg",
+        "alt": "户外运动"
+      },
+      {
+        "src": "../img/ad/tou-5.jpg",
+        "alt": "精选好书"
+      },
+      {
+        "src": "../img/ad/tou-4.jpg",
+        "alt": "潮流数码"
+      },
+      {
+        "src": "../img/ad/tou-3.jpg",
+        "alt": "母婴专场"
+      },
+      {
+        "src": "../img/ad/tou-2.jpg",
+        "alt": "品质家电"
+      },
+      {
+        "src": "../img/ad/tou-1.jpg",
+        "alt": "食品节日"
+      }
+    ]
+  },
+  "productShowcases": [
+    {
+      "titleImage": {
+        "src": "../img/icon/i-i2.png",
+        "alt": "家电专场"
+      },
+      "bannerImage": {
+        "src": "../img/pd/cf-4.jpg",
+        "alt": "家电大促销"
+      },
+      "items": [
+        {
+          "src": "../img/pd/pd-zf-6.jpg",
+          "title": "自动滚筒洗衣机变频 碳晶银 蒸蒸蒸蒸",
+          "priceCurrent": 4999,
+          "priceOriginal": 5699
+        },
+        {
+          "src": "../img/pd/pd-zf-7.jpg",
+          "title": "科克兰 盐焗烘烤开心果1.36千克",
+          "priceCurrent": 99,
+          "priceOriginal": 198
+        },
+        {
+          "src": "../img/pd/pd-zf-8.jpg",
+          "title": "榙榙 咸鸭蛋黄饼干 80克/袋",
+          "priceCurrent": 12.9,
+          "priceOriginal": 49
+        },
+        {
+          "src": "../img/pd/pd-zf-9.jpg",
+          "title": "唯他可可 椰汁饮料 330毫升",
+          "priceCurrent": 189,
+          "priceOriginal": 299
+        }
+      ],
+      "id": "3bd2"
+    },
+    {
+      "titleImage": {
+        "src": "../img/icon/i-i3.png",
+        "alt": "美妆护肤"
+      },
+      "bannerImage": {
+        "src": "../img/pd/cf-5.jpg",
+        "alt": "大腕化妆品套餐"
+      },
+      "items": [
+        {
+          "src": "../img/pd/sf-31.jpg",
+          "title": "Whoo 后 秘贴焕然新生精华液护护护护",
+          "priceCurrent": 349,
+          "priceOriginal": 499
+        },
+        {
+          "src": "../img/pd/sf-32.jpg",
+          "title": "Sulwhasoo 雪花秀 润燥精华60000",
+          "priceCurrent": 99,
+          "priceOriginal": 198
+        },
+        {
+          "src": "../img/pd/sf-17.jpg",
+          "title": "雅诗兰黛 红石榴护肤三件套 红红红红",
+          "priceCurrent": 399,
+          "priceOriginal": 999
+        },
+        {
+          "src": "../img/pd/sf-18.jpg",
+          "title": "Whoo 后 拱水 水妍护肤肤肤肤",
+          "priceCurrent": 189,
+          "priceOriginal": 299
+        }
+      ],
+      "id": "d9c1"
+    },
+    {
+      "titleImage": {
+        "src": "../img/icon/i-i4.png",
+        "alt": "时尚女装"
+      },
+      "bannerImage": {
+        "src": "../img/pd/cf-7.jpg",
+        "alt": "秋冬新款上新"
+      },
+      "items": [
+        {
+          "src": "../img/pd/sf-25.jpg",
+          "title": "LA女士宽松毛衣纯色针织衫外套套套套",
+          "priceCurrent": 249,
+          "priceOriginal": 499
+        },
+        {
+          "src": "../img/pd/sf-26.jpg",
+          "title": "FIRSTMIX秋季新款宽松圆领女式式式式",
+          "priceCurrent": 99,
+          "priceOriginal": 198
+        },
+        {
+          "src": "../img/pd/sf-27.jpg",
+          "title": "maxwin 马威 女式八分袖针织连衣裙",
+          "priceCurrent": 122.9,
+          "priceOriginal": 149
+        },
+        {
+          "src": "../img/pd/sf-28.jpg",
+          "title": "唯他可可 椰汁饮料 330毫升",
+          "priceCurrent": 189,
+          "priceOriginal": 299
+        }
+      ],
+      "id": "12ec"
+    },
+    {
+      "titleImage": {
+        "src": "../img/icon/i-i5.png",
+        "alt": "家具家装"
+      },
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "alt": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/pd/sf-20.jpg",
+          "title": "nissen凹凸纵横弹性沙发套",
+          "priceCurrent": 31149,
+          "priceOriginal": 11499
+        },
+        {
+          "src": "../img/pd/sf-21.jpg",
+          "title": "日本NITORI尼达利三折坐垫 长长长长",
+          "priceCurrent": 1199,
+          "priceOriginal": 1198
+        },
+        {
+          "src": "../img/pd/sf-22.jpg",
+          "title": "商城精选 对伴沙发",
+          "priceCurrent": 2399,
+          "priceOriginal": 9999
+        },
+        {
+          "src": "../img/pd/sf-23.jpg",
+          "title": "商城精选 韵列沙发三人人人人",
+          "priceCurrent": 9189,
+          "priceOriginal": 21499
+        }
+      ],
+      "id": "0814"
+    }
+  ],
+  "productPushData": {
+    "bannerImage": {
+      "src": "../img/pd/cf-6.jpg",
+      "alt": "未来已来"
+    },
+    "itemsFirstRow": [
+      {
+        "src": "../img/pd/sf-20.jpg",
+        "title": "nissen凹凸纵横弹性沙发套",
+        "priceCurrent": 31149,
+        "priceOriginal": 11499
+      },
+      {
+        "src": "../img/pd/sf-21.jpg",
+        "title": "日本NITORI尼达利三折坐垫 长长长长",
+        "priceCurrent": 1199,
+        "priceOriginal": 1198
+      },
+      {
+        "src": "../img/pd/sf-22.jpg",
+        "title": "商城精选 对伴沙发商城精选 对伴沙发",
+        "priceCurrent": 2399,
+        "priceOriginal": 9999
+      },
+      {
+        "src": "../img/pd/sf-23.jpg",
+        "title": "商城精选 韵列沙发三人人人人",
+        "priceCurrent": 9189,
+        "priceOriginal": 21499
+      }
+    ],
+    "itemsSecondRow": [
+      {
+        "src": "../img/pd/sf-19.jpg",
+        "title": "nissen凹凸纵横弹性沙发套",
+        "priceCurrent": 31149,
+        "priceOriginal": 11499
+      },
+      {
+        "src": "../img/pd/sf-18.jpg",
+        "title": "日本NITORI尼达利三折坐垫 长长长长",
+        "priceCurrent": 1199,
+        "priceOriginal": 1198
+      },
+      {
+        "src": "../img/pd/sf-17.jpg",
+        "title": "商城精选 对伴沙发商城精选 对伴沙发",
+        "priceCurrent": 2399,
+        "priceOriginal": 9999
+      },
+      {
+        "src": "../img/pd/sf-16.jpg",
+        "title": "商城精选 韵列沙发三人人人人",
+        "priceCurrent": 9189,
+        "priceOriginal": 21499
+      }
+    ]
+  },
+  "recommendationsList": [
+    {
+      "url": "../img/pd/pd-zf-6.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "9851"
+    },
+    {
+      "url": "../img/pd/pd-zf-7.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "6e4f"
+    },
+    {
+      "url": "../img/pd/pd-zf-8.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "d114"
+    },
+    {
+      "url": "../img/pd/pd-zf-9.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "8e8f"
+    }
+  ],
+  "mightLikeList": [
+    {
+      "url": "../img/pd/sf-15.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "4416"
+    },
+    {
+      "url": "../img/pd/sf-14.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "6395"
+    },
+    {
+      "url": "../img/pd/sf-13.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "4970"
+    },
+    {
+      "url": "../img/pd/sf-12.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "f899"
+    },
+    {
+      "url": "../img/pd/sf-11.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "9797"
+    },
+    {
+      "url": "../img/pd/sf-10.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "537a"
+    },
+    {
+      "url": "../img/pd/sf-9.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "88c9"
+    },
+    {
+      "url": "../img/pd/sf-8.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "5c87"
+    }
+  ],
+  "recommendedGoodsList": [
+    {
+      "url": "../img/pd/sf-15.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "02ac"
+    },
+    {
+      "url": "../img/pd/sf-14.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "9f5d"
+    },
+    {
+      "url": "../img/pd/sf-13.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "f2f1"
+    },
+    {
+      "url": "../img/pd/sf-12.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "91d4"
+    },
+    {
+      "url": "../img/pd/sf-11.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "a96e"
+    },
+    {
+      "url": "../img/pd/sf-10.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "fbea"
+    },
+    {
+      "url": "../img/pd/sf-9.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "c036"
+    },
+    {
+      "url": "../img/pd/sf-8.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "38bc"
+    },
+    {
+      "url": "../img/pd/sf-16.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "9379"
+    },
+    {
+      "url": "../img/pd/sf-17.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "f07a"
+    },
+    {
+      "url": "../img/pd/sf-18.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "ed27"
+    },
+    {
+      "url": "../img/pd/sf-19.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "538a"
+    },
+    {
+      "url": "../img/pd/sf-20.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "6ca7"
+    },
+    {
+      "url": "../img/pd/sf-21.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "45ce"
+    },
+    {
+      "url": "../img/pd/sf-22.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "b486"
+    },
+    {
+      "url": "../img/pd/sf-23.jpg",
+      "desc": "KOBE LETTUCE 秋冬新款 女士日系甜美纯色半高领宽松套头",
+      "currentPrice": 399.99,
+      "originalPrice": 495.65,
+      "comments": 986,
+      "id": "bbbd"
+    }
+  ],
+  "navIconList": [
+    {
+      "src": "../img/tabIcon/icon_sign.png",
+      "title": "每日签到",
+      "id": "70c8"
+    },
+    {
+      "src": "../img/tabIcon/icon-time.png",
+      "title": "限时抢购",
+      "id": "2fa9"
+    },
+    {
+      "src": "../img/tabIcon/icon-vip.png",
+      "title": "会员专享",
+      "id": "b38d"
+    },
+    {
+      "src": "../img/tabIcon/icon-group.png",
+      "title": "好货拼团",
+      "id": "0689"
+    },
+    {
+      "src": "../img/tabIcon/icon-share.png",
+      "title": "分享领券",
+      "id": "8ad1"
+    },
+    {
+      "src": "../img/tabIcon/icon-recharge.png",
+      "title": "手机充值",
+      "id": "4210"
+    },
+    {
+      "src": "../img/tabIcon/icon-finance.png",
+      "title": "金融理财",
+      "id": "e36d"
+    },
+    {
+      "src": "../img/tabIcon/icon-appliance.png",
+      "title": "电器商城",
+      "id": "819c"
+    },
+    {
+      "src": "../img/tabIcon/icon-supermarket.png",
+      "title": "萌宝超市",
+      "id": "e30d"
+    },
+    {
+      "src": "../img/tabIcon/icon-personal.png",
+      "title": "个人中心",
+      "id": "e4f9"
+    }
+  ],
+  "swiperData": [
+    {
+      "src": "../img/banner/news-banner1.jpg",
+      "id": "4358"
+    },
+    {
+      "src": "../img/banner/news-banner2.jpg",
+      "id": "1ae0"
+    },
+    {
+      "src": "../img/banner/news-banner3.jpg",
+      "id": "412c"
+    },
+    {
+      "src": "../img/banner/banner.jpg",
+      "id": "1a01"
+    }
+  ],
+  "navList": [
+    {
+      "title": "热门推荐",
+      "bannerImage": {
+        "src": "../img/pd/cf-4.jpg",
+        "title": "家电大促销"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "be0d"
+    },
+    {
+      "title": "美容彩妆",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "bd6f"
+    },
+    {
+      "title": "母婴专区",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "abb8"
+    },
+    {
+      "title": "箱包配饰",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "e3a8"
+    },
+    {
+      "title": "家具个护",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "7a78"
+    },
+    {
+      "title": "营养保健",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "89dd"
+    },
+    {
+      "title": "服饰鞋饰",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "3642"
+    },
+    {
+      "title": "数码家电",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "61b3"
+    },
+    {
+      "title": "运动户外",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "b7d6"
+    },
+    {
+      "title": "汽车用品",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "1617"
+    },
+    {
+      "title": "生活旅行",
+      "bannerImage": {
+        "src": "../img/pd/cf-8.jpg",
+        "title": "家装狂欢节"
+      },
+      "items": [
+        {
+          "src": "../img/ad/x-sf-1.jpg",
+          "title": "手机数码"
+        },
+        {
+          "src": "../img/ad/x-sf-2.jpg",
+          "title": "笔记本"
+        },
+        {
+          "src": "../img/ad/x-sf-3.jpg",
+          "title": "空调"
+        },
+        {
+          "src": "../img/ad/x-sf-4.jpg",
+          "title": "儿童文学"
+        },
+        {
+          "src": "../img/ad/x-sf-5.jpg",
+          "title": "啤酒"
+        },
+        {
+          "src": "../img/ad/x-sf-6.jpg",
+          "title": "海参"
+        },
+        {
+          "src": "../img/ad/x-sf-7.jpg",
+          "title": "床"
+        },
+        {
+          "src": "../img/ad/x-sf-8.jpg",
+          "title": "衣物清洁"
+        },
+        {
+          "src": "../img/ad/x-sf-9.jpg",
+          "title": "羽绒服"
+        }
+      ],
+      "id": "e539"
+    }
+  ],
+  "cardList": [
+    {
+      "author": {
+        "avatar": "../img/user/user0.png",
+        "name": "时尚优购店铺"
+      },
+      "postTime": "9月10日",
+      "content": {
+        "text": "双11你的购物车我全包了",
+        "imgList": [
+          {
+            "src": "../img/pd/sf-7.jpg"
+          },
+          {
+            "src": "../img/pd/sf-5.jpg"
+          },
+          {
+            "src": "../img/pd/sf-6.jpg"
+          }
+        ]
+      },
+      "id": "98bf"
+    },
+    {
+      "author": {
+        "avatar": "../img/user/user9.png",
+        "name": "艾畅的家族"
+      },
+      "postTime": "9月10日",
+      "content": {
+        "text": "双11你的购物车我全包了",
+        "imgList": [
+          {
+            "src": "../img/pd/pd-zf-6.jpg"
+          },
+          {
+            "src": "../img/pd/pd-zf-7.jpg"
+          },
+          {
+            "src": "../img/pd/pd-zf-8.jpg"
+          }
+        ]
+      },
+      "id": "7138"
+    },
+    {
+      "author": {
+        "avatar": "../img/user/user2.png",
+        "name": "轻量科技"
+      },
+      "postTime": "11月10日",
+      "productList": [
+        {
+          "src": "../img/pd/sf-18.jpg",
+          "title": "时尚女神节 抢5折优惠券转身变女神 你想要的这里都有",
+          "viewCount": "1.1万",
+          "itemNumber": 2390
+        },
+        {
+          "src": "../img/pd/sf-9.jpg",
+          "title": "时尚女神节 抢5折优惠券转身变女神 你想要的这里都有",
+          "viewCount": "1.1万",
+          "itemNumber": 2390
+        },
+        {
+          "src": "../img/pd/sf-22.jpg",
+          "title": "每日坚果750g零食果干无添加混合坚果孕妇食品小",
+          "viewCount": "1.1万",
+          "itemNumber": 2390
+        }
+      ],
+      "id": "77c8"
+    },
+    {
+      "author": {
+        "avatar": "../img/user/user4.png",
+        "name": "艾佳生活"
+      },
+      "postTime": "10月10日",
+      "productList": [
+        {
+          "src": "../img/pd/sf-10.jpg",
+          "title": "席梦思（Simmons）原装进口独立袋弹簧 软硬适中 艾乔安娜承托 灰蓝白 1500*2000*280灰蓝白 1500*2000*280",
+          "viewCount": "1.1万",
+          "itemNumber": 2390
+        }
+      ],
+      "id": "a75f"
+    },
+    {
+      "author": {
+        "avatar": "../img/user/user3.png",
+        "name": "小虾米"
+      },
+      "postTime": "10月10日",
+      "productList": [
+        {
+          "src": "../img/pd/sf-19.jpg",
+          "title": "席梦思（Simmons）原装进口独立袋弹簧 软硬适中 艾乔安娜承托 灰蓝白 1500*2000*280灰蓝白 1500*2000*280",
+          "viewCount": "1.1万",
+          "itemNumber": 2390
+        },
+        {
+          "src": "../img/pd/sf-11.jpg",
+          "title": "ML权力的游戏史塔克家族微章印花短袖T恤1700140 黑色AK权力的游戏史塔克家族微章印花短袖T恤1700140 黑色L",
+          "viewCount": "1.1万",
+          "itemNumber": 2390
+        }
+      ],
+      "id": "589b"
+    },
+    {
+      "author": {
+        "avatar": "../img/user/user2.png",
+        "name": "每天都坚果一下"
+      },
+      "postTime": "10月10日",
+      "productList": [
+        {
+          "src": "../img/pd/sf-8.jpg",
+          "title": "沃隆 每日坚果750g零食果干无添加混合坚果孕妇食品小包装礼盒成人A款=25g*30袋",
+          "viewCount": "1.1万",
+          "itemNumber": 2390
+        }
+      ],
+      "id": "91fb"
+    }
+  ],
+  "orderFunList": [
+    {
+      "src": "../img/tabIcon/icon-wallet.png",
+      "title": "待付款",
+      "id": "4d8b"
+    },
+    {
+      "src": "../img/tabIcon/icon-goods.png",
+      "title": "待发货",
+      "id": "ddfd"
+    },
+    {
+      "src": "../img/tabIcon/icon-receipt.png",
+      "title": "待收货",
+      "id": "7b45"
+    },
+    {
+      "src": "../img/tabIcon/icon-evaluate.png",
+      "title": "待评价",
+      "id": "67e5"
+    },
+    {
+      "src": "../img/tabIcon/icon-refund.png",
+      "title": "退货退款",
+      "id": "263e"
+    }
+  ],
+  "mainFunList": [
+    {
+      "src": "../img/tabIcon/icon-invitation.png",
+      "title": "邀请好友",
+      "id": "fc57"
+    },
+    {
+      "src": "../img/tabIcon/icon-signs.png",
+      "title": "签到领币",
+      "id": "b8c2"
+    },
+    {
+      "src": "../img/tabIcon/icon-coupon.png",
+      "title": "优惠券",
+      "id": "0b34"
+    },
+    {
+      "src": "../img/tabIcon/icon-fight.png",
+      "title": "我的拼团",
+      "id": "48f8"
+    },
+    {
+      "src": "../img/tabIcon/icon-recommend.png",
+      "title": "商品推手",
+      "id": "f17f"
+    },
+    {
+      "src": "../img/tabIcon/icon-recharge.png",
+      "title": "充值中心",
+      "id": "a0b9"
+    },
+    {
+      "src": "../img/tabIcon/icon-help.png",
+      "title": "帮助中心",
+      "id": "26c2"
+    },
+    {
+      "src": "../img/tabIcon/icon-problem.png",
+      "title": "我的问答",
+      "id": "0591"
+    },
+    {
+      "src": "../img/tabIcon/icon-evaluates.png",
+      "title": "我的评价",
+      "id": "ea95"
+    },
+    {
+      "src": "../img/tabIcon/icon-shares.png",
+      "title": "我的分享",
+      "id": "ccb0"
+    }
+  ],
+  "foundswiperData": [
+    {
+      "src": "../img/banner/find-1.jpg",
+      "id": "89b6"
+    },
+    {
+      "src": "../img/banner/find-2.jpg",
+      "id": "b788"
+    },
+    {
+      "src": "../img/banner/find-3.jpg",
+      "id": "8638"
+    }
+  ],
+  "cartList": [
+    {
+      "id": "1",
+      "data": [
+        {
+          "ischecked": true,
+          "id": 1773294852431,
+          "store": "艾畅旗舰店",
+          "productList": [
+            {
+              "id": 1,
+              "ischecked": true,
+              "src": "../img/pd/sf-11.jpg",
+              "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+              "color": "标配版",
+              "version": "5.7英寸",
+              "weight": 3.3,
+              "price": 100,
+              "sum": 6
+            },
+            {
+              "id": 2,
+              "ischecked": true,
+              "src": "../img/pd/sf-12.jpg",
+              "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+              "color": "标配版",
+              "version": "5.7英寸",
+              "weight": 3.3,
+              "price": 100,
+              "sum": 5
+            }
+          ]
+        },
+        {
+          "ischecked": true,
+          "id": 1773294852432,
+          "store": "伊利纯生旗舰店",
+          "productList": [
+            {
+              "id": 3,
+              "ischecked": true,
+              "src": "../img/pd/sf-11.jpg",
+              "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+              "color": "标配版",
+              "version": "5.7英寸",
+              "weight": 3.3,
+              "price": 100,
+              "sum": 1
+            },
+            {
+              "id": 4,
+              "ischecked": false,
+              "src": "../img/pd/sf-12.jpg",
+              "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+              "color": "标配版",
+              "version": "5.7英寸",
+              "weight": 3.3,
+              "price": 100,
+              "sum": 1
+            },
+            {
+              "id": 5,
+              "ischecked": true,
+              "src": "../img/pd/sf-13.jpg",
+              "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+              "color": "标配版",
+              "version": "5.7英寸",
+              "weight": 3.3,
+              "price": 100,
+              "sum": 1
+            },
+            {
+              "id": 6,
+              "ischecked": false,
+              "src": "../img/pd/sf-14.jpg",
+              "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+              "color": "标配版",
+              "version": "5.7英寸",
+              "weight": 3.3,
+              "price": 100,
+              "sum": 8
+            },
+            {
+              "id": 7,
+              "ischecked": true,
+              "src": "../img/pd/sf-15.jpg",
+              "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+              "color": "标配版",
+              "version": "5.7英寸",
+              "weight": 3.3,
+              "price": 100,
+              "sum": "65"
+            },
+            {
+              "id": 8,
+              "ischecked": false,
+              "src": "../img/pd/sf-16.jpg",
+              "title": "【黑卡96折】Apple 苹果 Iphone7(A1660)移动联通电信4G手机 国内行货",
+              "color": "标配版",
+              "version": "5.7英寸",
+              "weight": 3.3,
+              "price": 100,
+              "sum": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

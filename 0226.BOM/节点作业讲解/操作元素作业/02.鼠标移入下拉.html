@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      #root {
+        width: 200px;
+        margin: 50px auto;
+        line-height: 40px;
+        overflow: hidden;
+      }
+      .mybao {
+        background-color: #ccc;
+      }
+      .mylist {
+        height: 0px;
+        /* border: 1px solid #eee; */
+      }
+      /* #root:hover > .mylist {
+        height: 80px;
+      } */
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <p class="mybao">我的淘宝</p>
+      <div class="mylist">
+        <p>已买宝贝</p>
+        <p>我的足迹</p>
+      </div>
+    </div>
+    <script>
+      // 获取元素
+      var root = document.getElementById("root");
+      var mylist = document.getElementsByClassName("mylist")[0];
+      // 鼠标移入
+      root.onmouseover = function () {
+        mylist.style.height = "80px";
+        mylist.style.border = "1px solid #eee";
+      };
+      //   鼠标移出
+      root.onmouseout = function () {
+        mylist.style.height = "0px";
+        mylist.style.border = "";
+      };
+    </script>
+  </body>
+</html>

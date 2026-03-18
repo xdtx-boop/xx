@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>字符串知识点</title>
+    <script>
+      //1、定义字符串
+      // 方式一：''
+      // let str1 = "hello";
+      // console.log(typeof str1);
+      // 方式二：""
+      // let str2 = "hi";
+      // console.log(typeof str2);
+      // 方式三：``  es6写法
+      // let str3 = `你好`;
+      // console.log(typeof str3);
+      // 区别：
+      // 1、``可以换行
+      // 2、拼接变量方式不一样
+      // 我今年xxx岁了
+      //2、字符串拼接变量  例子：我今年18岁了
+      // let age=20
+      // let res1 = "我今年"+age+"岁了";
+      // console.log(res1);
+      // let res2='我今年'+age+'岁了'
+      // console.log(res2);
+      // let res3=`我今年`+age+`岁了`
+      // res3=`我今年${age}岁了`
+      // console.log(res3);
+      // 3、字符串的相互嵌套
+      let str = "孔子曰：'学而时习之'";
+      str = '孔子曰："学而时习之"';
+      str = `孔子曰：'学而时习之'`;
+      //2、转义字符,用在字符串中的
+      str = '孔子曰："学而时习之"';
+      str = "孔子曰:'学而时习之'";
+      //3、length 用于获取字符串的疮毒
+      // console.log(str.length);
+
+      //4、字符串拼接  字符串+任意类型=拼接新字符串
+      let num=1
+      let res=str+num
+      console.log(res);
+      console.log(typeof res);
+      
+      
+    </script>
+  </head>
+
+  <body></body>
+</html>

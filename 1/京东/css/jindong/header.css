@@ -1,0 +1,193 @@
+/* .NavBar1         是头部红色的最外层框架 */
+/* .NavBar2         是头部红色的版心*/
+/* .xgwc            是logo */
+/* .NavBar3         是头部红色的右边图片文字 */
+/* .tj1             头部红色右边的两张图片 */
+/* .tjz             头部红色右边的两份文字 */
+
+/* .ud              下方白色导航栏框架*/
+/* .ud1             白色导航栏版心 */
+/* .u1 .u2          两边导航栏 */
+/* .xld             第一个li */
+/* .xl              第一个li的下拉框 */
+
+
+
+
+.NavBar1 {
+    height: 60px;
+    width: 100%;
+    min-width: 1072px;
+    background-color: #FF3F4B;
+    position: relative;
+}
+
+.NavBar2 {
+    padding: 0 54px;
+    height: 60px;
+
+    width: 1072px;
+
+
+    background: #FF3F4B url(../../img/tou.png) no-repeat center center / 1072px 60px;
+    position: relative;
+
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.xgwc {
+    width: 142px;
+    height: 60px;
+}
+
+.NavBar3 {
+    width: 290px;
+    height: 48px;
+    position: absolute;
+    top: 6px;
+    right: 35px;
+}
+
+.tj1 {
+    width: 48px;
+    height: 48px;
+    border-radius: 6px;
+    mix-blend-mode: multiply;
+    vertical-align: top;
+
+}
+
+.tjz {
+    display: inline-block;
+    width: 91px;
+    padding-left: 8px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    vertical-align: top;
+}
+
+.tjz>div {
+    color: #FF4281;
+    font-family: "PingFang SC";
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 14px;
+    letter-spacing: 1px;
+    padding-top: 8px;
+
+}
+
+.tjz>div+div {
+    color: #FF5319;
+    font-family: "PingFang SC";
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 14px;
+    letter-spacing: 1px;
+    margin-top: 4px;
+
+}
+
+
+
+
+
+
+
+
+.ud {
+    height: 36px;
+    width: 100%;
+    min-width: 1164px;
+    position: relative;
+}
+
+.ud1 {
+    height: 36px;
+    padding: 0 54px;
+    width: 100%;
+    min-width: 1164px;
+    max-width: 1700px;
+    position: relative;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+
+i.iconfont.icon-xiajiantou {
+    font-size: 12px !important;
+    line-height: 36px;
+}
+
+
+.u1,
+.u2 {
+    height: 36px;
+    line-height: 36px;
+    display: flex;
+}
+
+.u1 {
+    width: 450px;
+}
+
+.u2 {
+    width: 600px;
+}
+
+.u1 li,
+.u2 li {
+    font-size: 13px;
+    height: 36px;
+    line-height: 36px;
+    flex: 1;
+}
+
+
+.icon-gouwuchekong {
+    color: red;
+}
+
+.u1 li:hover,
+.u2 li:hover {
+    color: red;
+}
+
+.xl {
+    border: .5px solid rgba(0, 0, 0, .06);
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    background-color: #fff;
+    flex-flow: column;
+    display: none;
+}
+
+input {
+    display: none;
+}
+
+label {
+    width: 90px;
+    display: inline-block;
+    margin: 10px;
+    font: normal normal 400 16px/1.6em arial;
+    text-align: center;
+}
+
+input:checked+label {
+    background-color: #FF3F4B;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.xld:hover .xl {
+    display: flex;
+    position: absolute;
+    z-index: 10;
+}

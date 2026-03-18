@@ -1,0 +1,47 @@
+@import url(./z/15.z.css);
+
+.d {
+    margin: 90px;
+    white-space: nowrap;
+    display: flex;
+}
+
+ul {
+    width: 750px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+ul li {
+    display: inline-block;
+    height: 175px;
+    width: 250px;
+    border: 1px black solid;
+    position: relative;
+}
+
+.d>div {
+    display: inline-block;
+    height: 350px;
+    width: 250px;
+    border: 1px black solid;
+    position: relative;
+}
+
+.d>div>div {
+    position: absolute;
+    bottom: 60%;
+    right: 30%;
+}
+
+ul>li>div {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+}
+
+img {
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+}

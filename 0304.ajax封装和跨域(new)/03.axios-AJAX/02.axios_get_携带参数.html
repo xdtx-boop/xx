@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- 1、导入axios -->
+    <script src="../js/axios.js"></script>
+  </head>
+  <body>
+    <button id="getBtn">get请求</button>
+    <script>
+      let getBtn = document.getElementById("getBtn");
+      // 使用axios()请求
+      //   getBtn.addEventListener("click", async () => {
+      //     try {
+      //       let res = await axios({
+      //         method: "get",
+      //         // 携带方式1：在url中拼接
+      //         // url: "http://localhost:3000/list?id=1",
+      //         url: "http://localhost:3000/list",
+      //         // 携带方式1：get请求中用params对象
+      //         params: {
+      //           id: "1",
+      //         },
+      //       });
+      //       console.log(res.data);
+      //     } catch (error) {
+      //       console.log(error.message);
+      //     }
+      //   });
+      // 使用axios.get()请求
+      getBtn.addEventListener("click", async () => {
+        // 请求结果处理第一种方案
+        // axios.get("http://localhost:3000/list").then(
+        //   // 处理成功
+        //   (res) => {
+        //     console.log(res.data);
+        //   },
+        //   // 处理失败
+        //   (err) => {
+        //     console.log(err.message);
+        //   },
+        // );
+        // 请求结果处理第二种方案
+        // axios
+        //   .get("http://localhost:3000/list")
+        //   // 处理成功
+        //   .then((res) => {
+        //     console.log(res.data);
+        //   })
+        //   .catch((err) => {
+        //     console.log(err);
+        //   });
+        // 请求结果处理第三种方案
+        try {
+          //成功
+          //   let res = await axios.get("http://localhost:3000/list?id=1");
+          let res = await axios.get("http://localhost:3000/list", {
+            params: {
+              id: "2",
+            },
+          });
+
+          console.log(res.data);
+        } catch (error) {
+          //捕获失败
+          console.log(error);
+        }
+      });
+    </script>
+  </body>
+</html>

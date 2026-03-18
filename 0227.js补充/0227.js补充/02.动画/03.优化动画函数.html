@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>03.优化动画函数</title>
+    <style>
+      div {
+        width: 100px;
+        height: 100px;
+        background-color: #bfa;
+        position: relative;
+        left: 0;
+      }
+      span {
+        background-color: pink;
+        position: relative;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div></div>
+    <br />
+    <button>点击按钮，执行动画函数</button><br />
+    <span>丹洋其</span>
+    <!-- 优化1:根据传入的不同对象，将timer作为属性添加给不同的对象，减少开辟的空间 -->
+    <!-- 优化2:保证只有一个定时器在执行 -->
+    <script>
+      function animation(obj, target) {
+        //在开启动画前，先关闭前一个定时器，保证只有一个定时器在执行
+        clearInterval(obj.timer);
+        obj.timer = setInterval(function () {
+          if (obj.offsetLeft >= target) {
+            clearInterval(obj.timer);
+            //优化3:当达到目标值后，再点击也不会执行了
+            // return;
+          }
+          obj.style.left = obj.offsetLeft + 1 + "px";
+        }, 30);
+      }
+      var box = document.querySelector("div");
+      var s1 = document.querySelector("span");
+      var btn = document.querySelector("button");
+
+      btn.addEventListener("click", function () {
+        animation(s1, 300);
+      });
+      animation(box, 500);
+    </script>
+  </body>
+</html>

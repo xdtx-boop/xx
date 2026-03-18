@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      // string boolean undefined null
+
+      /*  1:如果是纯数字的字符串，则直接将其转换为数字     
+          2:如果字符串中有非法的数字的内容，则转换为NaN   
+          3:如果字符串是一个空串，或者全是空格的字符串，则转换为0
+      */
+
+      // 方式一、调用Number(变量)函数
+      // let s1 = "hello"; //字符串类型
+      // s1 = "123";
+      // s1 = "";
+      // s1 = "          ";
+      // s1 = true; //布尔值类型
+      // s1 = false;
+      // s1 = undefined;
+      // s1 = null;
+      // console.log("原值:", s1);
+      // console.log("原值类型:", typeof s1);
+      // let res = Number(s1);
+      // console.log("转换之后值:", res);
+      // console.log("转换之后值类型:", typeof res);
+      /* 方式二 parseInt(变量)  取有效整数*/
+      /* 方式三 parseFloat()  取有效浮点数 */
+      /*  注意：如果对非String使用parseFloat()跟parseInt(),
+    它会先将其转换为String，然后再操作 */
+      // let s1 = "123abc";
+      // s1 = "abc123";
+      // s1 = "123";
+      // s1 = true;
+      // s1 = undefined;
+      // // s1 = "1.23a";
+      // // s1='1a1.2bc'
+      // console.log("原值:", s1);
+      // console.log("原值类型:", typeof s1);
+      // // let res = parseInt(s1);
+      // let res = parseFloat(s1);
+      // console.log("转换之后值:", res);
+      // console.log("转换之后值类型:", typeof res);
+
+      /* 方式四、算术运算 -0  *1  /1 隐式转换  */
+      // let s1 = "123abc";
+      // console.log("原值:", s1);
+      // console.log("原值类型:", typeof s1);
+      // let res = s1 / 1;
+      // console.log("转换之后值:", res);
+      // console.log("转换之后值类型:", typeof res);
+      // 方式五、正号
+      // let s1 = "123";
+      // s1=true
+      // s1=false
+      // s1=undefined
+      // s1=null
+      // console.log("原值:", s1);
+      // console.log("原值类型:", typeof s1);
+      // let res = +s1;
+      // console.log("转换之后值:", res);
+      // console.log("转换之后值类型:", typeof res);
+
+      // 小练习
+      let age = +prompt("请输入你的年龄");
+      // console.log(Number(age) + 1);
+      // console.log(parseInt(age) + 1);
+      // console.log(parseFloat(age) + 1);
+      // console.log(age*1 + 1);
+      console.log(age + 1);
+    </script>
+  </head>
+  <body></body>
+</html>

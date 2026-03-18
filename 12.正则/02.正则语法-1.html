@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /*创建正则 */
+      var reg = /ab/i;
+      console.log(reg.test("abca"));
+
+      // 语法
+      /* 1: 使用｜表示或者的意思*/
+      //需求：创建一个正则表达式，检查一个字符串中是否有a或者b
+      var reg = /a|b|c/i;
+      console.log(reg.test("bcd"));
+
+      //需求：创建一个正则表达式检查一个字符串是否有字母
+      /* 
+        2: []里的内容也是或的关系  [ab]==a|b
+        [a-z] 任意小写字母
+        [A-Z] 任意大写字母
+        [A-z] 任意字母
+        [0-9] 任意数字
+         */
+      //需求：检查一个字符串中是否含有abc或adc或aec
+      reg = /a[bde]c/; //或b或d或e和a c
+      console.log(reg.test("abc"));
+
+      /* 3: [^]  除了 查找任何不在方括号之间的字符   */
+      reg = /[^ab]/; //除了a或b,只要有ab以外的存在
+      console.log(reg.test("abc")); //true
+    </script>
+  </head>
+  <body></body>
+</html>

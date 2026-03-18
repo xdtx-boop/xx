@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Object.prototype.toString.call(1)</title>
+  </head>
+  <body>
+    <script>
+      let arr = [1, 2, 3, 4, 5, 6, 7];
+      let obj = {
+        name: "dawn",
+        age: 21,
+      };
+      let fn = function () {
+        console.log("我是 function 类型");
+      };
+
+      console.log((9).constructor === Number); //true
+      console.log("hello".constructor === String); //true
+      console.log(true.constructor === Boolean); //true
+      console.log(fn.constructor === Function); //true
+      console.log(new Date().constructor === Date); //true
+      console.log(obj.constructor === Object); //true
+      console.log([1, 2, 3].constructor === Array); //true
+    </script>
+  </body>
+</html>

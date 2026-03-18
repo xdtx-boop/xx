@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>模板语法之指令语法 v-???</title>
+    <!-- 安装Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <!-- vue承诺:只要data中的数据发生变化，模板语句中，所有用到该数据的地方
+      我都会帮你重新渲染 
+    -->
+    <!-- 需求：掌握指令的写法及注意点 -->
+    <!-- 准备一个容器 -->
+    <div id="app">
+      <h1>{{msg}}</h1>
+      <!-- v-once 指令:只渲染一次，后期数据变化，不更新-->
+      <h2>num1:{{num}}</h2>
+      <h2 v-once>num2:{{num}}</h2>
+      <!-- v-if 指令 
+      v-if="js表达式" 根据js表达式的结果，为true则显示，为false则隐藏 -->
+      <h2 v-if="flag">flag1</h2>
+      <h2 v-if="!flag">flag2</h2>
+      <!-- v-bind :动态绑定属性
+        v-bind:参数="js表达式" 
+      -->
+       <h2  v-bind:abc="num">{{msg}}</h2>
+    </div>
+    <!-- vue程序 -->
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "指令语法的使用",
+            num: 2,
+            flag: false,
+          };
+        },
+      });
+      console.log(vm.num);
+    </script>
+  </body>
+</html>

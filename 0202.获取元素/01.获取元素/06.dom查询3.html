@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>123</title>
+    <script>
+      window.onload = function () {
+        //1:获取body标签
+        //方法一
+        // let bodyEle = document.getElementsByTagName("body")[0];
+        //方法二
+        // bodyEle = document.body;
+        // console.log(bodyEle);
+        //2:获得html根元素
+        // let htmlEle = document.getElementsByTagName("html")[0];
+        // htmlEle=document.documentElement
+        // console.log(htmlEle);
+        // 获取浏览器标题栏标题
+        // let res=document.title
+        // console.log(res);
+        // document.title='456'
+        //3:页面中的所有的元素
+        //第一种方式
+        // let allEle = document.all;
+        // allEle=document.getElementsByTagName('*')
+        // console.log(allEle);
+        //第二种方式
+        /* 
+            4 : document.querySelector()    
+              -需要一个选择器的字符串作为参数，可以根据一个css选择器来查询
+                 一个元素节点对象
+              -该方法总会返回唯一的元素，如果满足条件的元素是多个，那么它只会返回第一个
+              -IE8以上的都适用*/
+        // let boxEle=document.querySelector('.box1')
+        // console.log(boxEle);
+        /*   5 : document.querySelectorAll()
+              -该方法和qureySelector()用法类似，
+                  不同的是它将会将符合条件的元素封装到一个数组中返回
+              -即使符合条件的元素只有一个，它也会返回数组 */
+        // let boxELes=document.querySelectorAll('.box1')
+        // console.log(boxELes);
+        // console.log(Array.isArray(boxELes));//伪数组
+        // let names = document.querySelectorAll("[name=items]");
+        // console.log(names);
+        let boxs=document.querySelectorAll('.box1>div')
+        console.log(boxs);
+        
+      };
+    </script>
+  </head>
+
+  <body>
+    <div class="box1">
+      <div name="items">1</div>
+    </div>
+    <div class="box1">
+      <div name="items">1</div>
+    </div>
+    <div class="box1">
+      <div name="items">1</div>
+    </div>
+    <div>2</div>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>01.页面加载事件</title>
+    <style>
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+      // onload写法
+      //   window.onload = function () {
+      //     var box = document.querySelector(".box");
+      //     box.addEventListener("click", function () {
+      //       this.style.backgroundColor = "pink";
+      //     });
+      //   };
+      //   document.addEventListener("load", function () {
+      //     var box = document.querySelector(".box");
+      //     box.addEventListener("click", function () {
+      //       this.style.backgroundColor = "pink";
+      //     });
+      //   });
+      //DOMContentLoaded写法
+      document.addEventListener("DOMContentLoaded", function () {
+        var box = document.querySelector(".box");
+        box.addEventListener("click", function () {
+          this.style.backgroundColor = "pink";
+        });
+      });
+    </script>
+    <!-- 需求：点击box，box背景色变化，js交互可以放在任意位置 -->
+    <div class="box">box</div>
+  </body>
+</html>

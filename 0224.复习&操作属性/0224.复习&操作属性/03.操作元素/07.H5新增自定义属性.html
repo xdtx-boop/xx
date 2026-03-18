@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>H5新增自定义属性</title>
+  </head>
+  <body>
+    <!-- href属性，属于标签的自带属性，hello属性自定义属性 -->
+    <a
+      href="www.baidu.com"
+      hello="1"
+      b="2"
+      data-index="abc"
+      data-index-hello="hello"
+      >司自成到破吞不老骂。</a
+    >
+    <script>
+      var aEle = document.querySelector("a");
+
+      // console.log(aEle.getAttribute('href'));
+
+      // 操作自定义属性第一种方式（通用）
+      //获取自定义属性  标签对象.getAttribute(属性名)
+      // console.log(aEle.getAttribute('hello'));
+      //设置自定义属性  标签对象.setAttribute(属性名,属性值)
+      // aEle.setAttribute("hello", "2");
+      // 删除自定义属性 标签对象.removeAttribute(属性名)
+      // aEle.removeAttribute("hello");
+
+      // 操作自定义属性第二种方式（自定义属性名必须以data-）
+      // console.log(aEle.dataset.index); //读
+      // aEle.dataset.index = "mnl";//改
+      // aEle.dataset.index = "";
+      console.log(aEle.dataset.indexHello);
+      
+    </script>
+  </body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>淘宝美食汇</title>
+    <style type="text/css">
+      * {
+        padding: 0;
+        margin: 0;
+      }
+
+      .warp {
+        width: 1200px;
+        height: 400px;
+        margin: 50px auto;
+        padding: 10px;
+        background-color: #24a9d4;
+      }
+
+      .content:hover .title {
+        opacity: 0;
+      }
+
+      .content:hover .hide {
+        opacity: 1;
+      }
+
+      .content {
+        position: relative;
+        width: 380px;
+        height: 180px;
+        float: left;
+        margin: 10px;
+        /*text-decoration: none;*/
+        color: #fff;
+      }
+
+      .images {
+        width: 100%;
+        height: 100%;
+      }
+
+      .title {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 35px;
+        background-color: rgba(0, 0, 0, 0.5);
+        text-align: center;
+        /*font-weight: 200;*/
+        font-size: 16px;
+        /*text-indent: 16px;*/
+        line-height: 35px;
+        /* transition: 0.5s; */
+        opacity: 1;
+      }
+
+      .hide {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        text-align: center;
+        transition: 0.5s;
+        opacity: 0;
+      }
+
+      .h-head {
+        display: block;
+        margin: 20px auto 0;
+      }
+
+      .h-title {
+        display: inline-block;
+        margin-top: 15px;
+        font-size: 20px;
+        /*font-weight: 300;*/
+        /*line-height: 30px;*/
+        border-bottom: 2px solid rgba(255, 255, 255, 0.8);
+      }
+
+      .icon {
+        vertical-align: middle;
+        margin: -6px 6px 0;
+      }
+
+      .look {
+        display: block;
+        width: 60px;
+        margin: 15px auto 0;
+        padding: 5px 15px;
+        border: 2px solid #fff;
+        border-radius: 14px;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="warp">
+      <div class="content">
+        <img src="images/1.webp" alt="" class="images" />
+        <h5 class="title">口水菌品鉴│宅男宅女觅食记</h5>
+        <div class="hide">
+          <img src="images/1.png" alt="" class="h-head" />
+          <div class="h-title">
+            <img src="images/2.png" alt="" class="icon" />
+            <span>口水菌品鉴│宅男宅女觅食记</span>
+            <img src="images/3.png" alt="" class="icon" />
+          </div>
+          <span class="look">立即查看</span>
+        </div>
+      </div>
+      <div class="content">
+        <img src="images/2.webp" alt="" class="images" />
+        <h5 class="title">外酥里嫩，韩式炸蟹肉</h5>
+        <div class="hide">
+          <img src="images/1.png" alt="" class="h-head" />
+          <div class="h-title">
+            <img src="images/2.png" alt="" class="icon" />
+            <span>外酥里嫩，韩式炸蟹肉</span>
+            <img src="images/3.png" alt="" class="icon" />
+          </div>
+          <span class="look">立即查看</span>
+        </div>
+      </div>
+      <div class="content">
+        <img src="images/3.webp" alt="" class="images" />
+        <h5 class="title">寒冬福利：火锅燥起来</h5>
+        <div class="hide">
+          <img src="images/1.png" alt="" class="h-head" />
+          <div class="h-title">
+            <img src="images/2.png" alt="" class="icon" />
+            <span>寒冬福利：火锅燥起来</span>
+            <img src="images/3.png" alt="" class="icon" />
+          </div>
+          <span class="look">立即查看</span>
+        </div>
+      </div>
+      <div class="content">
+        <img src="images/4.webp" alt="" class="images" />
+        <h5 class="title">弄碗蟹黄豆腐开开荤</h5>
+        <div class="hide">
+          <img src="images/1.png" alt="" class="h-head" />
+          <div class="h-title">
+            <img src="images/2.png" alt="" class="icon" />
+            <span>弄碗蟹黄豆腐开开荤</span>
+            <img src="images/3.png" alt="" class="icon" />
+          </div>
+          <span class="look">立即查看</span>
+        </div>
+      </div>
+      <div class="content">
+        <img src="images/5.webp" alt="" class="images" />
+        <h5 class="title">好吃又好看，难以抗拒日本美食</h5>
+        <div class="hide">
+          <img src="images/1.png" alt="" class="h-head" />
+          <div class="h-title">
+            <img src="images/2.png" alt="" class="icon" />
+            <span>好吃又好看，难以抗拒日本美食</span>
+            <img src="images/3.png" alt="" class="icon" />
+          </div>
+          <span class="look">立即查看</span>
+        </div>
+      </div>
+      <div class="content">
+        <img src="images/6.webp" alt="" class="images" />
+        <h5 class="title">冬天来了，吃点东西滋补一下</h5>
+        <div class="hide">
+          <img src="images/1.png" alt="" class="h-head" />
+          <div class="h-title">
+            <img src="images/2.png" alt="" class="icon" />
+            <span>冬天来了，吃点东西滋补一下</span>
+            <img src="images/3.png" alt="" class="icon" />
+          </div>
+          <span class="look">立即查看</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

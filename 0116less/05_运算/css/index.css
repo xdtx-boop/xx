@@ -1,0 +1,9 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+#wrap {
+  width: 100px;
+  height: 200px;
+  background: pink;
+}

@@ -1,0 +1,48 @@
+@import url(./10css/10.css);
+
+
+div{
+    float: left;
+    margin: 20px ;
+}
+#d1{
+    margin: 50px 0 0 50px;
+    border: 1px black solid;
+      
+}
+#d1>div div{
+
+    margin: 10px;
+    width: 220px;
+
+}
+h3{
+    padding: 10px;
+    font: normal normal 700 17px/1em arial;
+}
+#d1>div+div{
+    clear: both;
+}
+img{
+    border: 1px black solid;
+    padding: 2px;
+    float: left;
+    border-radius: 10px;
+  
+}
+
+p{
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: 100px;
+    margin-right:30px ;
+    float:right;
+    clear: right;
+    color: gray;
+    font: normal normal 400 14px/1.4em arial;
+}
+p:nth-of-type(1){
+    color: blue !important;
+    font: normal normal 400 17px/1.5em arial;
+}

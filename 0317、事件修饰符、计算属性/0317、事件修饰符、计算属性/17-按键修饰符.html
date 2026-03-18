@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>按键修饰符</title>
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <h1>{{msg}}</h1>
+      <!-- 1、演示9个常用按键修饰符
+            .enter
+            .delete (捕获“删除”和“退格”键)
+            .esc
+            .space
+            .up
+            .down
+            .left
+            .right
+            .tab （必须配合keydown事件使用。）
+
+      
+      -->
+      <!-- 回车键：<input type="text" @keyup.enter="getInfo" /> -->
+      <hr />
+      <!-- 回车键（键值）：<input type="text" @keyup.13="getInfo" /> -->
+      <hr />
+      <!-- delete键：<input type="text" @keyup.delete="getInfo" /> -->
+      <hr />
+      <!-- esc键：<input type="text" @keyup.esc="getInfo" /> -->
+      <hr />
+      <!-- space键：<input type="text" @keyup.space="getInfo" /> -->
+      <hr />
+      <!-- up键：<input type="text" @keyup.up="getInfo" /> -->
+      <hr />
+      <!-- down键：<input type="text" @keyup.down="getInfo" /> -->
+      <hr />
+      <!-- left键：<input type="text" @keyup.left="getInfo" /> -->
+      <hr />
+      <!-- right键：<input type="text" @keyup.right="getInfo" /> -->
+      <hr />
+      <!-- tab键无法触发keyup事件。只能触发keydown事件。 -->
+      <!-- tab键： <input type="text" @keyup.tab="getInfo" /> -->
+      <hr />
+      <!-- tab键（keydown）： <input type="text" @keydown.tab="getInfo" /> -->
+      <hr />
+      <!-- 2、其他按键修饰符 mac  fn+向下 -->
+      <!-- PageDown键： <input type="text" @keyup.page-down="getInfo" /> -->
+      <hr />
+      <!-- 3、自定义按键修饰符 -->
+      <!-- huiche键： <input type="text" @keyup="getInfo" /> -->
+      <hr />
+      <!-- 4、系统修饰键： ctrl、alt、shift、meta -->
+      <!-- ctrl键(keydown)： <input type="text" @keydown="getInfo" /> -->
+      <hr />
+      <!-- ctrl+其他键 -->
+      <!-- ctrl键(keyup)： <input type="text" @keyup="getInfo" /> -->
+      <hr />
+      <!-- ctrl+i键时才能触发 -->
+      <!-- ctrl键(keyup)： <input type="text" @keyup="getInfo" /> -->
+      <hr />
+    </div>
+
+    <script>
+      // 自定义了一个按键修饰符：.huiche 。代表回车键。
+      Vue.config.keyCodes.huiche = 13;
+
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "按键修饰符",
+          };
+        },
+        methods: {
+          getInfo(event) {
+            // 当用户键入回车键的时候，获取用户输入的信息。
+            // if (event.keyCode === 13) {
+            console.log(event.target.value, "value值");
+            // }
+            // console.log(event.key, "key值");
+            // console.log(event.keyCode, "keyCode值");
+          },
+        },
+        
+      });
+    </script>
+  </body>
+</html>

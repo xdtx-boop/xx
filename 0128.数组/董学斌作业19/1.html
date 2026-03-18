@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+        // 作业
+        // 1、将数组[2,4,6,8,10]的内容反过来存放，输出[10,8,6,4,2]
+        // let a = [2, 4, 6, 8, 10]
+        // console.log(a.reverse());
+
+
+
+        // 2：数组筛选，把分数及格（60分）的同学放入一个新数组。
+        // var score = [90, 20, 49, 10, 80, 65, 44, 70, 60];
+        // let a = []
+        // while (score.findIndex(item => item >= 60) != -1) {
+        //     a.push(score.splice(score.findIndex(item => item >= 60),1)[0])
+        // }
+        // console.log(a);
+
+
+        // 3：数组排列，把一组数据按从大到小排列（冒泡排序）。
+        // var score = [90, 20, 49, 10, 80, 65, 44, 70, 60];
+        // for (let i=0;i<score.length-1;i++){
+        //     for (let j=0;j<score.length-1-i;j++){
+        //         if (score[j]>score[j+1]){
+        //             [score[j],score[j+1]]=[score[j+1],score[j]]
+        //         }
+        //     }
+
+        // }
+        // console.log(score);
+
+        // 4、   var perArr = [
+        //         { name: "张三", age: 18 },
+        //         { name: "李四", age: 28 },
+        //         { name: "王五", age: 8 },
+        //         { name: "张六", age: 48 },
+        //         { name: "赵七", age: 38 },
+        //       ];
+        //     创建一个函数，可以将perArr中的满18岁的Person提取出来，
+        //     然后封装到一个新的数组中并返回
+        // var perArr = [
+        //     { name: "张三", age: 18 },
+        //     { name: "李四", age: 28 },
+        //     { name: "王五", age: 8 },
+        //     { name: "张六", age: 48 },
+        //     { name: "赵七", age: 38 },
+        // ];
+        // function a(per, age) {
+        //     return Object.entries(per.find(item => item.age === age))
+        // }
+        // console.log(a(perArr, 18));
+
+        // 5、去除重复的数组 var arr = [1, 2, 3, 2, 2, 1, 3, 4, 2, 5];
+        // var arr = [1, 2, 3, 2, 2, 1, 3, 4, 2, 5];
+        // console.log([...new Set(arr)]);
+
+
+        // let ab = [1, 2, 3, 2, 2, 1, 3, 4, 2, 5];
+        // arr = ab.length
+        // for (let i = 0; i < arr; i++) {
+        //     if (i < ab.length-1 || i == 0) {
+        //         let a = ab[i]
+        //         delete ab[i]
+        //         ab = ab.filter(item => item !== a)
+        //         ab.splice(i,0,a)
+        //     }
+        //     else { break }
+        // }
+        // console.log(ab);
+
+        // 6、已知有字符串 foo=”get-element-by-id”,写一个 function 将其转化成驼峰表示法”getElementById”。
+        // let foo = 'Get-element-by-id'
+        // function a() {
+        //     let b = foo
+        //         .replace(/^(\w)/,(c)=>c.toLowerCase())
+        //         .replace(/[-_ ](\w)/g, (_, c) => c.toUpperCase())
+        //     return b
+        // }
+        // console.log(a());
+
+        // 7: 计算如下数组的和以及平均值。var arr = [10,5,6,9,4,5]；
+        // var arr = [10, 5, 6, 9, 4, 5]
+        // let sum = 0
+        // for (let i in arr) {
+        //     sum += arr[i]
+        // }
+        // console.log(sum/arr.length);
+
+
+
+        // 8：求数组中的最大值。var arr = [10,5,6,9,4,1]；
+        // var arr = [10, 5, 6, 9, 4, 1]
+        // // let a = Math.max(...arr)
+        // let a=Math.max.apply(null,arr)
+        // console.log(a);
+
+        // 9：定义两个数组并合并。
+        // var arr = [10, 5, 6, 9, 4, 1]
+        // let b = ['孙悟空', '猪八戒', '沙和尚', '唐僧']
+        // console.log(arr.concat(b));
+        // console.log([...arr, ...b]);
+
+        // 10：弹出框接收N位评委的打分，去掉一个最高分和一个最低分，求最后的平均分。
+        // let N=+prompt('几个评委'),a=[],sum=0
+        // for (let i=0;i<N;i++){
+        //     a.push(+prompt(`第${i+1}个打分`))
+        // }
+        // for (let i in a){
+        //     sum+=a[i]
+        // }
+        // console.log(sum);
+
+        // sum-=(Math.max(...a)+Math.min(...a))
+        // console.log(sum/(N-2));
+
+        // 11、将数组['孙悟空','猪八戒','沙和尚','唐僧']转换为字符串，并用||符号隔开，输出'孙悟空||猪八戒||沙和尚||唐僧'
+        // console.log( ['孙悟空','猪八戒','沙和尚','唐僧'].join('||'));
+
+
+
+        // 12、新建一个数组，里面存放1-10个整数。（核心原理：使用循环来追加数组）
+        // let a=[]
+        // for (let i=1;i<11;i++){
+        //     a.push(i)
+        // }
+        // console.log(a);
+
+        // 13、将数组中[1,2,3,2,8,9,3,2,7]中的2去掉，形成一个没有2的新数组
+        // console.log([1,2,3,2,8,9,3,2,7].filter(a=>a!=2));
+
+        // 14：对数组进行随机排序。
+        // console.log(["张三","李四","王五","赵六","小帅","小红","大壮","小明","王芳"].sort((a, b) => (Math.random()-0.5)));
+
+        // var arr = ["张三","李四","王五","赵六","小帅","小红","大壮","小明","王芳"]；
+        // 15：把下面数组的首尾两个元素互换
+        // var arr = ["鹿晗", "王俊凯", "蔡徐坤", "彭于晏", "周杰伦", "刘德华", "赵本山"]
+        // let a=arr[0],b=arr.at(-1)
+        // arr.pop()
+        // arr.shift()
+        // arr.push(a)
+        // arr.unshift(b)
+        // console.log(arr);
+
+        // 16、随机选学员
+        //   ​ 从以下学员名单中随机选出4个学员：
+      // var arr = ["鹿晗","王俊凯","蔡徐坤","彭于晏","周杰伦","刘德华","赵本山"]；
+        var arr = ["鹿晗", "王俊凯", "蔡徐坤", "彭于晏", "周杰伦", "刘德华", "赵本山"]
+        for (let i = 0; i < 3; i++) {
+            let a = Math.floor(Math.random() * arr.length)
+          console.log(arr[a])
+            arr.splice(a, 1)
+            
+
+        }
+          
+        // ​     注意：不要有重复的学员
+        // 17：封装一个函数，判断某个值是否存在某个数组里面。
+        // function a(b, c) {
+        //     if (c.indexOf(b) !== -1) {
+        //         return '在'
+        //     } else {
+        //         return '不在'
+        //     }
+        // }
+        // let b = 0, c = [1, 2, 3]
+
+        // console.log(a(b, c));
+        // function a(b, c) {
+        //     if (c.includes(b)) {
+        //         return '在'
+        //     } else {
+        //         return '不在'
+        //     }
+        // }
+        // let b = 0, c = [1, 2, 3]
+        // console.log(a(b, c));
+    </script>
+    
+<link rel="stylesheet" href="./1.css">
+  </head>
+<span></span>
+  <body></body>
+</html>

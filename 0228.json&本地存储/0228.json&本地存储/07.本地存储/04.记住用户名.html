@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>记住用户名</title>
+  </head>
+  <body>
+    <input type="text" id="username" />
+    <input type="checkbox" id="checkbox" />记住用户名
+    <script>
+      var userInt = document.getElementById("username");
+      var checkbox = document.getElementById("checkbox");
+      // 判断本地是否存储了username，存了就取出来赋值给input，并勾选复选框
+      if (localStorage.getItem("username")) {
+        userInt.value = localStorage.getItem("username");
+        checkbox.checked = true;
+      }
+
+      checkbox.addEventListener("change", function () {
+        if (this.checked) {
+          localStorage.setItem("username", userInt.value);
+        } else {
+          localStorage.removeItem("username");
+        }
+      });
+    </script>
+  </body>
+</html>

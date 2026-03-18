@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <style>
+    /* 需求1:鼠标移入box1，box2分别缓慢向右，向下进行平移 */
+    /* 需求2：鼠标移入box1，box3 两种方式使元素水平垂直居中
+            绝对定位下的过度约束
+            绝对定位下利用平移  
+      */
+    /* 需求3：模拟卡片悬浮的效果，不影响其他元素位置*/
+    .box {
+      width: 100px;
+      height: 100px;
+      border: 10px solid red;
+      margin: 50px auto;
+
+      /* position: relative; */
+    }
+
+    /* .box1 {
+      width: 100px;
+      height: 100px;
+      background-color: gray; */
+    /* margin-top: 100px;
+        margin-left: 100px; */
+    /* position: relative;
+        left: 100px;
+        top: 100px; */
+    /* transform: translate(0px,0px); */
+    /* position: absolute;
+        left: 50%;
+        top: 50%; */
+    /* margin-top: -100px;
+        margin-left: -100px; */
+    /* transform: translate(-50%,-50%); */
+
+
+    /* .box2 {
+      width: 100%;
+      height: 20px;
+      background-color: #bfa;
+    } */
+
+    span {
+      display: inline-block;
+      background-color: pink;
+      transform: translate(100%, 100%);
+    }
+
+    /* 
+    .box3 {
+      width: 100px;
+      height: 100px;
+      background-color: orange;
+    }
+
+    .box4 {
+      width: 100px;
+      height: 100px;
+      background-color: paleturquoise;
+    } */
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <!-- <div class="box1">box1</div> -->
+    <!-- <div class="box2"></div> -->
+    <span>行内元素</span>
+    <!-- <div class="box3">我要居中</div> -->
+    <!-- <div class="box4">我要浮起来</div> -->
+  </div>
+</body>
+
+</html>

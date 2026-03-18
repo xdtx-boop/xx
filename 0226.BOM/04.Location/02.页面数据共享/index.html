@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>index</title>
+  </head>
+  <body>
+    <h1><span class="usename"></span>, 欢迎你登录首页</h1>
+    <script>
+      var usename = document.querySelector("span");
+      var text = location.search;
+      console.log(text);
+      text = text.split("=")[1];
+      usename.innerHTML = text;
+    </script>
+  </body>
+</html>

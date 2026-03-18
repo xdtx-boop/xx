@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .outer {
+        width: 400px;
+        height: 400px;
+        margin: 50px auto;
+        border: 10px solid black;
+      }
+      .box {
+        width: 200px;
+        height: 200px;
+        background-color: rgb(255, 0, 0);
+        /* display: none; */
+        /* visibility: hidden; */
+        opacity: 0;
+        /* height: 0; */
+        overflow: hidden;
+        /* 设置过渡 */
+        transition: all 1s;
+        /* 设置哪些属性过渡，默认值是all */
+        /* transition-property: all; */
+        /* 过渡的时间 */
+        /* transition-duration: 1s; */
+        /* 过渡的变化过程 */
+        /* transition-timing-function:linear ; */
+        /* 过渡的延迟 ,默认是0*/  
+        /* transition-delay: 0s; */
+      }
+      button {
+        width: 80px;
+        height: 40px;
+        margin: 20px;
+      }
+      button:hover + .box {
+        opacity: 1;
+        /* display: block; */
+        /* visibility: visible; */
+        /* width: 200px; */
+        /* height: 200px; */
+        background-color: rgb(255, 255, 0);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="outer">
+      <button>按钮</button>
+      <div class="box">我怒曾归，赏有可逃。</div>
+    </div>
+  </body>
+</html>

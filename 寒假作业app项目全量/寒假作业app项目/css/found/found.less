@@ -1,0 +1,350 @@
+// 版心
+.printarea {
+    width: 95%;
+    margin: 0 auto;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 1;
+    border-bottom: solid .005rem rgba(0, 0, 0, 0.5);
+    padding: .15rem 0;
+    background-color: white;
+
+    nav {
+        .printarea;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        img {
+            height: .6rem;
+            vertical-align: middle;
+        }
+
+        div:nth-child(2) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: .6rem;
+            width: 70%;
+            display: flex;
+
+            img {
+                height: 100%;
+            }
+        }
+    }
+
+}
+
+main {
+    padding: 0.9rem 0rem 1.4rem;
+
+    // 导航栏
+    nav {
+        .printarea;
+
+        ol {
+            display: flex;
+            justify-content: space-between;
+            font-size: .25rem;
+
+            li {
+                padding: .2rem 0;
+            }
+
+            .li {
+                border-bottom: solid .05rem #E32235;
+            }
+        }
+    }
+
+    // 录播图
+    .swiper {
+        position: relative;
+        overflow: hidden;
+
+        .imgList {
+            position: absolute;
+            display: flex;
+
+            img {
+                width: 100vw;
+            }
+        }
+
+        .dot {
+            position: absolute;
+            display: flex;
+            bottom: .2rem;
+            left: 50%;
+            transform: translate(-50%, 0);
+
+            li {
+                background-color: white;
+                margin-left: .2rem;
+                height: .1rem;
+                width: .5rem;
+
+                &:first-child {
+                    margin-left: 0;
+                }
+            }
+        }
+    }
+
+    // 商家广告
+    .merchant {
+        .printarea;
+
+        li {
+            margin: .2rem 0;
+
+            .top {
+                display: flex;
+                justify-content: space-between;
+
+                .left {
+                    display: flex;
+
+                    img {
+                        border-radius: 50%;
+                        height: .7rem;
+                    }
+
+                    div {
+                        // height: 100%;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        margin-left: .2rem;
+
+                        h2 {
+                            font-size: .25rem;
+                        }
+
+                        p {
+                            font-size: .25rem;
+                        }
+                    }
+                }
+
+                .right {
+                    span {
+                        display: block;
+                        font-size: .2rem;
+                        color: white;
+                        padding: .1rem .2rem;
+                        background-color: #FE5E53;
+                        border-radius: .2rem;
+                    }
+
+
+                }
+
+            }
+
+            &>h2 {
+                margin: .2rem 0;
+                color: rgba(0, 0, 0, 0.5);
+            }
+
+            &>ol {
+                display: flex;
+                justify-content: space-between;
+
+                li {
+                    width: 32%;
+                    margin: 0;
+
+                    img {
+                        vertical-align: middle;
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
+
+    .merchant2 {
+        .printarea;
+
+        li {
+            margin: .2rem 0;
+
+            .top {
+                display: flex;
+                justify-content: space-between;
+
+                .left {
+                    display: flex;
+
+                    img {
+                        border-radius: 50%;
+                        height: .7rem;
+                    }
+
+                    div {
+                        // height: 100%;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        margin-left: .2rem;
+
+                        h2 {
+                            font-size: .25rem;
+                        }
+
+                        p {
+                            font-size: .25rem;
+                        }
+                    }
+                }
+
+                .right {
+                    span {
+                        display: block;
+                        font-size: .2rem;
+                        color: white;
+                        padding: .1rem .2rem;
+                        background-color: #FE5E53;
+                        border-radius: .2rem;
+                    }
+
+
+                }
+
+            }
+
+            .bottom {
+                li {
+                    display: flex;
+                    justify-content: space-between;
+
+                    div:first-child {
+                        width: 25%;
+
+                        img {
+                            width: 100%;
+                        }
+                    }
+
+                    div:nth-child(2) {
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+
+                        h2 {
+                            font-size: .25rem;
+                        }
+
+                        p {
+                            margin-top: .2rem;
+                            font-size: .25rem;
+                            color: rgba(0, 0, 0, 0.5)
+                        }
+
+                        width: 70%;
+                    }
+                }
+            }
+        }
+
+
+    }
+
+    .blist {
+        .printarea;
+        margin-bottom: .2rem;
+
+        .img>img {
+            width: 100%;
+        }
+
+        &>ol>li {
+            ol {
+                display: flex;
+                overflow-x: auto;
+                overflow-y: hidden;
+
+                li {
+                    flex-shrink: 0;
+                    margin-left: .2rem;
+                    width: 30%;
+                    text-align: center;
+
+                    p {
+                        font-size: .25rem;
+
+                        span {
+                            color: #E32235;
+                        }
+
+                        del {
+                            font-size: .2rem;
+                            color: rgba(0, 0, 0, 0.5);
+                        }
+                    }
+
+                    img {
+                        width: 100%;
+                        vertical-align: middle;
+                    }
+
+                    &:first-child {
+                        margin-left: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    // 好货推荐
+    .yourlove {
+        h2 {
+            img {
+                width: 100%;
+            }
+        }
+
+        ol {
+            .printarea;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+
+            li {
+                width: 46%;
+                font-size: .25rem;
+
+                div:first-child {
+                    img {
+                        width: 100%;
+                    }
+                }
+
+                div:last-child {
+                    display: flex;
+                    justify-content: space-between;
+
+
+                    span:first-child {
+                        color: #EB4649;
+
+                        del {
+                            font-size: .2rem;
+                            color: #b0b0b0;
+                        }
+                    }
+
+                    span:last-child {
+                        font-size: .2rem;
+                        color: #b0b0b0;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>02.操作其他属性</title>
+    <style>
+      img {
+        width: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 需求：点击对应的按钮，可以切换图片已经更改title值 -->
+    <button id="dog">小狗</button>
+    <button id="cat">小猫</button><br /><br />
+    <img src="./img/pic_01.jpg" title="小狗" />
+
+    <script>
+      // 1、获取元素
+
+      let imgEle = document.querySelector("img");
+      document.querySelector("#dog").addEventListener("click", function () {
+        imgEle.src = "./img/pic_01.jpg";
+        imgEle.title = "小狗";
+      });
+      // 2、绑定事件、处理函数
+      document.querySelector("#cat").addEventListener("click", function () {
+        imgEle.src = "./img/pic_02.jpg";
+        imgEle.title = "小猫";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 样式的继承（继承祖先的资产）
+            定义：为一个元素设置的样式，同时也会应用到它的后代元素上
+            优势：方便我们开发，将一些通用的样式统一设置到共同的祖先元素上，后代元素就可以继承到样式
+            注意：并不是所有的样式都会被继承，比如：大小相关的，布局相关等不会被继承
+      */
+      /* 继承性
+    可继承： font-size font-family color line-height; 
+    不可继承 ：border padding margin width height ; */
+      /* .box{
+        color: red;
+        font-size: 30px;
+        width: 300px;
+        height: 100px;
+        border: 1px solid green;
+      } */
+       body{
+        font-size: 14px;
+        color: black;
+       }
+       p{
+        font-size: 20px;
+       }
+
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      先病量者千归帝洪这。
+      
+      <p>Lorem ipsum dolor sit amet <strong>你好</strong> consectetur adipisicing elit. Magni, eaque.</p>
+    </div>
+  </body>
+</html>

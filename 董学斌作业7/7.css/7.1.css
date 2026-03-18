@@ -1,0 +1,43 @@
+@import url(./7/7.css);
+div{
+     width: 250px;
+     height: 298px;
+    border:2px #ABCCEE solid;
+    margin: 40px 0 10px 80px;;
+}
+h3 {
+    background-color: #F5F9FC;
+    font: normal normal 600 16px/1.6em arial;
+    padding: 0 0 0 10px;
+
+    color: #1B366E;
+}
+
+h3>img {
+    width: 20px;
+    vertical-align: middle;
+}
+ul{
+background-color: #F5F9FC;
+
+
+}
+li{
+    list-style-type: none;
+    border-top: 3px #D6E6F6 solid ;
+    padding: 2px 0 0 0;
+    margin: 0px 10px 5px 10px;
+}
+a{
+    display:flex;
+    width: 100%;    
+    justify-content: space-between;
+    align-items: center;
+}
+a>img{
+    height: 20px;
+    vertical-align: middle;
+}
+a:hover{
+    color: red;
+}

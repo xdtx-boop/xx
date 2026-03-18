@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 需求：鼠标移入box，box分别在x轴，y轴上进行倾斜 */
+      .box {
+        width: 100px;
+        height: 100px;
+        margin: 5px;
+        background-color: #bfa;
+        transition: 1s linear;
+      }
+      .box2 {
+        background: red;
+      }
+      .box3 {
+        background: green;
+      }
+      .box1:hover{
+        /* transform: skew(45deg,50deg); */
+        transform: skewY(45deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box box1">box1</div>
+    <div class="box box2">box2</div>
+    <div class="box box3">box3</div>
+  </body>
+</html>
+
+<!-- 
+倾斜transform:skew()
+1、倾斜skew()是指通过设定的角度以其中心位置围绕着X轴和Y轴按照一定的角度倾斜显示。
+2、一个参数时：表示x轴的倾斜x角度,y轴默认为0；
+两个参数时：第一个参数表示x轴的倾斜角度，第二个参数表示y轴的倾斜角度。
+3、变形的单位是deg
+x值：为正则向左变形，为负则向右变形
+y值：为正则向上变形，为负则向下变形
+以上是以左上角点为参照向左向右，向上，向下变形
+4、可单独对x轴y轴进行设置：这里的X/Y也是是需要大写的。
+transform:skewX() ；
+
+ -->

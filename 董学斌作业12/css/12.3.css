@@ -1,0 +1,60 @@
+@import url(./z.css/z.css);
+
+.k2 {
+    margin: 30px;
+    width: 280px;
+    height: 400px;
+    border: 1px blue solid;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.lun1 {
+    margin: 20px;
+    width: 250px;
+    height: 20px;
+}
+
+.lun1>div {
+    float: left;
+}
+
+.lun1 img {
+    float: right;
+}
+
+.lun2 {
+    width: 240px;
+    height: 80px;
+    margin-left: 20px;
+}
+
+.lunw {
+    float: right;
+    width: 120px;
+    height: 70px;
+}
+
+
+.lun2 img {
+    float: left;
+}
+
+.lunw span {
+    display: block;
+    font: normal normal 400 13px/1.6em arial;
+    color: #B90202;
+    text-decoration: underline;
+}
+
+.lunw span~span {
+    text-decoration: none;
+    color: gray;
+}
+
+#shen {
+    position: absolute;
+    margin-left: -20px;
+    margin-top: -20px;
+    z-index: 90;
+}

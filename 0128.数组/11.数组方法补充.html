@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 过滤 filter
+      //   var list = [32, 93, 77, 53, 38, 87];
+      //   var resList = list.filter((item, index, array) => {
+      //     return item >= 60;
+      //   });
+      //   console.log(resList);
+      // reduce
+      var arr = [2, 3, 4, 5];
+      var sum = arr.reduce((prev, item, index, array) => {
+        return prev + item;
+      }, 0);
+      console.log(sum);
+    </script>
+  </body>
+</html>

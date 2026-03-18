@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>07_Web Workers_测试</title>
+  </head>
+  <body>
+    <!--
+1. H5规范提供了js分线程的实现, 取名为: Web Workers
+2. 相关API
+  * Worker: 构造函数, 加载分线程执行的js文件
+  * Worker.prototype.onmessage: 用于接收另一个线程的回调函数
+  * Worker.prototype.postMessage: 向另一个线程发送消息
+3. 不足
+  * worker内代码不能操作DOM(更新UI)
+  * 不能跨域加载JS
+  * 不是每个浏览器都支持这个新特性
+-->
+
+    <script type="text/javascript">
+      //  需求：输入数字，对应的是斐波那契的值
+      var n = prompt("请输入数值");
+      if (!isNaN(n)) {
+        alert(fibonacci(n));
+      }
+      // 编程实现斐波那契（fibonacci）数列的计算   1 1 2 3 5 8 13····
+      function fibonacci(n) {
+        if (n <= 2) {
+          return (n = 1);
+        } else {
+          return (n = fibonacci(n - 1) + fibonacci(n - 2));
+        }
+      }
+    </script>
+    <!-- 
+    递归效率比较慢，主线程被占用了，其他的线程无法运行
+
+     -->
+  </body>
+</html>

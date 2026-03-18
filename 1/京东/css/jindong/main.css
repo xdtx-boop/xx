@@ -1,0 +1,710 @@
+@import url(../jindong.css);
+@import url(../../swiper1/swiper-bundle.min.css);
+
+/* 搜索框外框架：最小宽度1164px（整体不缩窄） */
+.soubj {
+    width: 100%;
+    min-width: 1164px;
+    background: #FFFFFF;
+}
+
+/* 版心：固定1164px宽度+居中+垂直居中 */
+.soubx {
+    width: 100%;
+    min-width: 1164px;
+    max-width: 1700px;
+    padding: 0 54px;
+    height: 86px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.souinput input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+}
+/* 大logo */
+.slogo {
+    width: 240px;
+    height: 70px;
+}
+
+.slogo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* 搜索区域：占据中间自适应空间 */
+.sou {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    position: relative;
+    margin: 0 16px;
+}
+
+/* 下拉选择器（商品/店铺）：匹配截图56×44尺寸 */
+.souxl {
+    width: 56px;
+    height: 44px;
+    padding: 0 0 0 14px;
+    border: 2px solid #FF477F;
+    border-right: none;
+    border-radius: 10px 0 0 10px;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+}
+
+/* 下拉选择器文字+图标 */
+.souw {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* 下拉框：默认隐藏 */
+.k {
+    display: flex;
+    flex-flow: column;
+    position: absolute;
+    top: 101%;
+    left: 0;
+    background-color: #FFFFFF;
+    border: 2px solid #FF477F;
+    border-radius: 10px;
+    z-index: 10;
+    display: none;
+}
+
+.k label {
+    display: block;
+    padding: 4px 14px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.k input {
+    display: none;
+}
+
+/* 点击下拉选择器时显示下拉框 */
+.souxl:hover .k {
+    display: flex;
+}
+
+/* 输入框容器：最小400px+自适应 */
+.souinput {
+    min-width: 400px;
+    flex: 1;
+    height: 44px;
+    border: 2px solid #FF477F;
+    border-left: none;
+    border-right: none;
+    background: #FFFFFF;
+    padding: 2px 128px 2px 90px;
+}
+
+/* 输入框本身 */
+
+
+/* 输入框提示文字样式 */
+.souinput input::placeholder {
+    color: #999999;
+}
+
+/* 相机图标容器（sou下第3个div） */
+.sou>div:nth-child(3) {
+    width: 44px;
+    height: 44px;
+    border: 2px solid #FF477F;
+    border-right: none;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 相机图标 */
+.sou>div:nth-child(3) img {
+    width: 20px;
+    height: 20px;
+}
+
+/* 搜索按钮容器（sou下第4个div） */
+.sou>div:nth-child(4) button {
+    width: 80px;
+    height: 44px;
+    background: #FF0F23;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    font-size: 16px;
+    font-family: "PingFang SC";
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* 热门搜索（输入框下方） */
+.souxf {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: flex;
+    gap: 16px;
+    padding: 8px 15px;
+    font-size: 12px;
+    color: #666666;
+    margin-top: 2px;
+}
+
+.souxf a {
+    color: #666666;
+}
+
+/* 京言AI */
+.liu {
+    width: 100px;
+    height: 44px;
+    border-radius: 8px;
+    background: #FFFFFF;
+    border: 1px solid #FF477F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FF477F;
+    font-family: "PingFang SC";
+    font-size: 16px;
+    font-weight: 700;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.liu img {
+    width: 20px;
+    height: 16px;
+}
+
+/* 广告区域 */
+.guanggao {
+    display: flex;
+    gap: 8px;
+    height: 70px;
+    align-items: center;
+}
+
+.guanggao img {
+    height: 100%;
+    object-fit: contain;
+}
+
+.zhu1bj {
+    margin-top: 20px;
+    width: 100%;
+    min-width: 1164px;
+    position: relative;
+    /* 【补充】作为绝对定位参考 */
+}
+
+.zhu1bx {
+    width: 100%;
+    padding: 0 54px;
+    min-width: 1164px;
+    max-width: 1700px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+
+}
+
+.u3 {
+    padding-top: 7px;
+    background-color: #F7F8FC;
+    width: 252px;
+    /* 固定宽度 */
+    height: 340px;
+    /* 最小高度（默认显示高度） */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 54px;
+    /* 脱离文档流，高度变化不挤压下方 */
+    z-index: 80;
+
+}
+
+.u3 li {
+    padding-left: 16px;
+    height: 28px;
+    line-height: 28px;
+    position: relative;
+    /* 【补充】让cdxl参考每个li */
+}
+
+.u3:hover {
+    overflow: visible;
+    height: 560px;
+    z-index: 90;
+
+}
+
+.u3 li:hover {
+    background-color: gray;
+}
+
+.u3 li a:hover {
+    color: #FF0F23;
+}
+
+.cd {
+    position: relative;
+}
+
+.cdxl {
+    position: absolute;
+    width: 746px;
+    height: 600px;
+    left: 100%;
+    top: 0;
+    display: none;
+    flex-flow: column;
+    border: 1px #333 solid;
+    border-radius: 10px;
+    background-color: #F7F8FC;
+    z-index: 95;
+    /* 层级最高 */
+}
+
+
+.cd:hover .cdxl {
+    display: flex;
+}
+
+.cdxlnr {
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+    width: 746px;
+    margin-top: 10px;
+}
+
+.cdxlnr a {
+    margin: 3px;
+    line-height: 16px;
+    height: 16px;
+    font-size: 10px;
+}
+
+.cdxlnr .cdtou {
+    font-size: 10px;
+    margin-top: -6px;
+    font-weight: 700;
+}
+
+/* 中心区域：上下分栏 */
+.zhu1zhongxin {
+    width: 100%;
+    min-width: 524px;
+    max-width: 1056px;
+    height: 336px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 252px;
+}
+
+/* 中心上半部分：左右分栏（轮播+右侧图） */
+.zhongs {
+    width: 100%;
+    min-width: 524px;
+    max-width: 1056px;
+    height: 160px;
+    display: flex;
+
+}
+
+/* 轮播图容器：占左半区 */
+.lun {
+    width: 100%;
+    min-width: 260px;
+    max-width: 520px;
+    height: 160px;
+    margin: 0 10px;
+}
+
+/* Swiper轮播组件适配父容器 */
+.lun .swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.lun .swiper-slide {
+    width: 100%;
+    height: 100%;
+}
+
+.lun .swiper-slide img {
+    width: 100%;
+    min-width: 260px;
+    max-width: 520px;
+    height: 160px;
+}
+
+/* 轮播右侧图容器：占右半区，内部双图排列 */
+.lunguang {
+    width: 100%;
+    min-width: 248px;
+    max-width: 520px;
+    height: 160px;
+    display: flex;
+    overflow: hidden;
+    margin: 0 10px;
+    background-color: #F7F8FC;
+}
+
+.lunguang img {
+    width: 248px !important;
+    height: 160px;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+/* 中心下半部分：四栏分栏 */
+.zhongx {
+    width: 100%;
+    min-width: 524px;
+    max-width: 1056px;
+    height: 160px;
+    display: flex;
+    flex: 0;
+    padding-top: 10px;
+}
+
+/* 下方四个广告块通用样式：内部双图排列 */
+
+.zhongx2,
+.zhongx3,
+.zhongx4 {
+    width: 100%;
+    min-width: 128px;
+    max-width: 256px;
+    height: 160px;
+    overflow: hidden;
+    display: flex;
+    vertical-align: middle;
+    margin: 0 10px;
+    background-color: #F7F8FC;
+}
+
+.zhongx1 {
+    width: 100%;
+    min-width: 128px;
+    max-width: 256px;
+    height: 160px;
+    margin: 0 10px;
+    background-color: #F7F8FC;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-around
+}
+
+.zxcc {
+    min-width: 256px;
+    max-width: 512px;
+
+}
+
+
+.dzx1 {
+    width: 100%;
+    min-width: 96px;
+    max-width: 220px;
+    height: 106px;
+    margin: 0 10px;
+    background-color: #F7F8FC;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.dzx2 {
+    width: 100%;
+    min-width: 200px;
+    max-width: 500px;
+    height: 106px;
+}
+
+@media screen and (max-width:1650px) {
+    .dzx1 .zxc:nth-child(2) {
+        display: none;
+    }
+
+    .dzx1 {
+        justify-content: center;
+    }
+
+    .dzx2 {
+        justify-content: space-around;
+    }
+}
+
+@media screen and (max-width:1360px) {
+    .dzx1 .zxc:nth-child(3) {
+        display: none;
+    }
+
+    .dzx2 {
+        justify-content: space-around;
+    }
+
+    .zhongx1 .zxx h4:first-of-type {
+        display: none;
+    }
+
+    .zxcc .zxx h4:first-of-type {
+        display: inline-block;
+    }
+}
+
+.zxc {
+    width: 96px;
+    height: 110px;
+    display: flex;
+    flex-flow: column;
+}
+
+@media screen and (min-width: 1650px) {}
+
+.zxx {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+}
+
+.zxx1 {
+    background-color: #fff;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 96px;
+    height: 106px;
+    border: 1px #fff solid;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.zx1 {
+    background-color: #FF3333;
+    width: 100%;
+    text-align: center;
+}
+
+
+.zhongx2 img,
+.zhongx3 img,
+.zhongx4 img {
+    width: 126px;
+    height: 160px;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.gr {
+    width: 252px;
+    height: 336px;
+}
+
+.gr img z {
+    width: 252px;
+    height: 336px;
+}
+
+.u4bx {
+    width: 100%;
+    min-width: 1164px;
+    max-width: 1700px;
+    margin: 0 auto;
+
+    padding: 0 54px;
+    display: block;
+    overflow: hidden;
+    margin-top: 10px;
+
+}
+
+.u4 {
+    width: 100%;
+
+    display: flex;
+    flex-flow: row nowrap;
+
+    overflow: hidden;
+    flex-wrap: nowrap;
+}
+
+/* ---------------------------------------------------------------------------------------------------------------- */
+
+
+.sp {
+    width: 100%;
+
+    min-width: 1164px;
+    max-width: 1700px;
+    padding: 0 54px;
+
+    margin: 0 auto;
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.spnr {
+    width: 300px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: #fff;
+    font-family: "微软雅黑", sans-serif;
+    overflow: hidden;
+    margin: 3px;
+
+}
+
+.spnr:hover {
+    border: 1px solid red;
+    z-index: 2;
+    -webkit-box-shadow: 0 15px 30px rgba(0, 0, 0, .1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .1);
+    -webkit-transform: translate3d(0, -2px, 0);
+    transform: translate3d(0, -2px, 0);
+}
+
+/* 1. 主图+商品名称区域（对应洁柔的“纸巾图+抽纸名称”） */
+.spnr>div:first-child {
+    display: flex;
+    flex-direction: column;
+    /* 图在上，名称在下 */
+}
+
+/* 吉他主图（对应洁柔的纸巾大图） */
+.spnr>div:first-child>img {
+    width: 100%;
+    height: auto;
+}
+
+/* 商品名称（对应洁柔的“粉Face抽纸...”） */
+.spnr>div:first-child>*:not(img) {
+    font-size: 14px;
+    color: #333;
+    padding: 10px 8px;
+    line-height: 1.5;
+}
+
+/* 2. 服务标签+价格+销量区域（对应洁柔的“自营/京东物流+价格”） */
+.spnr>div:nth-child(2) {
+    padding: 0 8px 12px;
+    display: flex;
+    flex-direction: row;
+    /* 垂直排列：标签→价格→销量 */
+    gap: 8px;
+}
+
+/* 服务标签行（京东物流+首购礼金，对应洁柔的“自营/京东物流”） */
+.spnr>div:nth-child(2)>img,
+.spnr>div:nth-child(2)>i:first-of-type {
+    display: inline-block;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+/* 京东物流标签样式（匹配洁柔的服务标签） */
+.spnr>div:nth-child(2)>img {
+    height: 20px;
+    padding: 2px 6px;
+
+    border-radius: 2px;
+}
+
+/* 首购礼金标签样式（匹配洁柔的红色标签） */
+.spnr>div:nth-child(2)>i:first-of-type {
+    background: #ff0f23 !important;
+    color: #fff !important;
+    border: none !important;
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-size: 12px;
+    font-style: normal;
+}
+
+
+/* 价格样式（对应洁柔的红色价格） */
+.spnr>div:nth-child(3) {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff0f23;
+}
+
+.spnr>div:nth-child(3)>i {
+    font-style: normal;
+}
+
+/* 销量样式（对应洁柔的灰色销量） */
+.spnr>span:last-of-type {
+    font-size: 12px;
+    color: #999;
+    margin-left: 8px;
+}
+
+
+
+.ce ul li {
+    position: relative;
+    display: block;
+    background-color: #fff;
+    border: 1px solid #f5f5f5;
+    text-align: center;
+
+}
+
+.ce ul li a {
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+
+.ce ul li a i {
+    position: absolute;
+
+    top: 20%;
+    left: 50%;
+    margin-left: -15px;
+    font-size: 20px;
+    -webkit-transition: opacity .3s;
+    transition: opacity .3s;
+}
+
+.ce ul li:hover {
+    background-color: #FF0F23;
+}
+
+/* 核心：固定定位到最右侧 + 最上层 */
+.ce {
+    position: fixed;
+    right: 0;
+    bottom: 250px;
+    z-index: 99;
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="./js/axios.js"></script>
+  </head>
+  <body>
+    <h2>
+      <input type="text" placeholder="请输入姓名" id="inpt" />
+      <button id="addPerson">添加人员</button><br />
+      <input type="text" placeholder="请输入修改内容" id="edit" />
+    </h2>
+    <ul id="listOuter"></ul>
+    <script>
+      // 1、请求数据，渲染结构 get
+      // 2、在临时服务器中添加人员 post
+      // 3、在临时服务器中修改人员信息 put patch
+      // 4、在临时服务器中删除人员信息 delete
+      class NameList {
+        listOuter = document.getElementById("listOuter");
+        addPerson = document.getElementById("addPerson");
+        constructor() {
+          this.getList();
+          this.addEvent();
+        }
+        // 监听函数
+        addEvent() {
+          this.addPerson.addEventListener("click", this.addFun.bind(this));
+          this.listOuter.addEventListener("click", this.handlerFun.bind(this));
+        }
+        handlerFun(e) {
+          if (e.target.className == "del") {
+            this.delFun(e);
+          } else if (e.target.className == "update") {
+            this.updateFun(e);
+          }
+        }
+
+        // 更新函数
+        updateFun(e) {
+          let id = e.target.id;
+          let editVal = document.getElementById("edit").value;
+          //   提交服务器
+          //   axios.put(`http://localhost:3001/list/${id}`, {
+          //     name: editVal,
+          //   });
+          axios.patch(`http://localhost:3001/list/${id}`, {
+            name: editVal,
+          });
+        }
+        // 删除函数
+        delFun(e) {
+          let id = e.target.id;
+          // 提交服务器
+          axios.delete(`http://localhost:3001/list/${id}`);
+        }
+        // 添加函数
+        addFun() {
+          let inptVal = document.getElementById("inpt").value;
+          if (inptVal == "") return;
+          let per = {
+            id: +new Date(),
+            name: inptVal,
+          };
+          // 提交到服务器
+          axios.post("http://localhost:3001/list", per);
+        }
+        // 渲染函数
+        gender(list) {
+          let str = "";
+          list.map((item) => {
+            str += `
+                    <li >
+                        ${item.name}
+                        <a href="#" id="${item.id}" class='del'>del</a>
+                        <a href="#" id="${item.id}" class='update'>update</a>
+                    </li>
+                `;
+          });
+          this.listOuter.innerHTML = str;
+        }
+        // 请求函数
+        async getList() {
+          try {
+            let res = await axios.get("http://localhost:3001/list");
+            this.gender(res.data);
+          } catch (error) {
+            console.log(error);
+          }
+        }
+      }
+      new NameList();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <script>
+    /* 知识点1: 对比break，ontinue，return
+        - break：结束当前的循环体（for、while）
+        - continue：跳出本次循环，继续执行下次循环（for、while）
+        - return：不仅可以退出循环，还可以返回return语句中的值，
+            同时还可以结束当前循环体内的代码
+    */
+    function fun() {
+      alert("函数要执行了～～～");
+      for (var i = 0; i < 5; i++) {
+        if (i == 2) {
+          // break; //退出当前的循环
+          // continue;//用于跳过当次循环
+          return;//使用return可以结束整个函数
+          // 抛出异常，函数立即终止，后续代码不执行
+          // throw new Error("出错了，终止代码");
+        }
+
+      }
+      console.log(i);
+      alert("函数执行完了～～～");
+    }
+    fun();
+    // 利用函数求任意两个数的最大值
+    // function getMax(a, b) {
+    //   // let res = a > b ? a : b;
+    //   // return res;
+    //   return a > b ? a : b;
+    // }
+    // let res = getMax(100, 10000);
+    // console.log(res);
+
+  </script>
+</head>
+
+<body></body>
+
+</html>

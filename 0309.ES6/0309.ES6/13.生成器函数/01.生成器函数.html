@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>生成器</title>
+  </head>
+  <body>
+    <script>
+      //生成器其实就是一个特殊的函数,可以将函数分为多个阶段去执行
+      //异步编程  纯回调函数  node fs  ajax mongodb
+
+      //yield 函数代码的分隔符,分割代码
+      function* fun() {
+        console.log(1);
+        yield "壹";
+        console.log(2);
+        yield "贰";
+        console.log(3);
+        yield "叁";
+      }
+      const iterator = fun();
+      console.log(iterator.next());
+      console.log(iterator.next());
+      console.log(iterator.next());
+      console.log(iterator.next());
+
+
+
+
+      // console.log(iterator.next());
+
+      // console.log(iterator.next());
+
+      //函数不会一下子执行完毕，会以yield为分割线，调一次next，执行一次
+
+      //遍历  可以用for(let v of object){} 遍历
+    </script>
+  </body>
+</html>

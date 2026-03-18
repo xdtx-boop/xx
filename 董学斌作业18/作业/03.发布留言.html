@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Document</title>
+    <style>
+      .warp {
+        width: 300px;
+        margin: 100px auto;
+      }
+
+      li {
+        width: 200px;
+        height: 20px;
+        background-color: pink;
+        margin-top: 10px;
+      }
+      li a {
+        float: right;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="warp">
+      <textarea name="" id="a3" cols="30" rows="10"></textarea>
+      <button>发布</button>
+      <ul></ul>
+    </div>
+    <script>
+      // 需求：点击发布，可以发布新的内容，在新内容里有删除键，可以点击删除本行
+      const btn = document.querySelector("button"),
+        ul = document.querySelector("ul");
+      btn.addEventListener("click", () => {
+        const aaa = document.createElement("li"),
+          nr = document.getElementById("a3"),
+          ab = document.createElement("a");
+        aaa.textContent = nr.value;
+        ab.textContent = "删除";
+        ab.href = "javascript:;";
+        ab.addEventListener("click", () => {
+          aaa.remove();
+        });
+        aaa.appendChild(ab);
+        ul.appendChild(aaa);
+        nr.value = "";
+      });
+    </script>
+  </body>
+</html>

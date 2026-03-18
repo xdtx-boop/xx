@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>可选链操作符</title>
+  </head>
+  <body>
+    <script>
+      /*  ?.  判断前面的值有没有传入，如果传了继续读取后面的属性
+          如果没有传，那就返回undefined，也不会报错
+           免去了做层层判断
+    */
+      //传入对象，判断有没有name属性
+      function main(obj) {
+        console.log(obj?.one?.name); //张三
+        // if (obj) {
+        //   if (obj.one) {
+        //     console.log(obj.one.name);
+        //   }
+        // }
+      }
+
+      main({
+        one: {
+          name: "张三",
+          sex: "男",
+        },
+        two: {
+          name: "李四",
+          sex: "男",
+        },
+      });
+    </script>
+  </body>
+</html>

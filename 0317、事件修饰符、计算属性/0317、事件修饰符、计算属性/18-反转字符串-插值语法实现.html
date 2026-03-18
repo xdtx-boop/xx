@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>反转字符串</title>
+  <script src="./js/vue.js"></script>
+</head>
+
+<body>
+  <!-- 需求：插值语法实现反转，字符串展示在页面中
+         思考：插值语法如果书写太长，缺点是什么?
+    -->
+  <div id="app">
+    <h1>{{msg}}</h1>
+    <h2>输入的信息：<input type="text" v-model="info" /></h2>
+    <hr />
+    <h2>书写反转字符:???</h2>
+  </div>
+  <script>
+    const vm = new Vue({
+      el: "#app",
+      data() {
+        return {
+          msg: "插值语法-反转字符串案例",
+          info: "",
+        }
+      },
+    });
+  </script>
+</body>
+
+</html>

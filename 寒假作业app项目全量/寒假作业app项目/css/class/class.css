@@ -1,0 +1,100 @@
+.printarea {
+  width: 95%;
+  margin: 0 auto;
+}
+header {
+  position: fixed;
+  width: 100%;
+  z-index: 1;
+  border-bottom: solid 0.005rem rgba(0, 0, 0, 0.5);
+  padding: 0.15rem 0;
+  background-color: white;
+}
+header nav {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav img {
+  height: 0.6rem;
+  vertical-align: middle;
+}
+header nav div:nth-child(2) {
+  background-color: #E4E3E4;
+  height: 0.6rem;
+  width: 70%;
+  display: flex;
+  align-items: center;
+  padding: 0 0.2rem;
+  border: 0.005rem solid rgba(0, 0, 0, 0.2);
+  border-radius: 0.4rem;
+}
+header nav div:nth-child(2) img {
+  height: 70%;
+}
+header nav div:nth-child(2) input {
+  height: 100%;
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 0.3rem;
+  background-color: transparent;
+  color: #b0b0b0;
+}
+main {
+  padding: 0.9rem 0rem 8rem;
+  display: flex;
+  justify-content: space-between;
+}
+main .void {
+  visibility: hidden;
+  height: 0;
+  width: 20%;
+}
+main aside {
+  height: 100%;
+  position: fixed;
+  width: 20%;
+  background-color: #F1F4F5;
+  text-align: center;
+  top: 0.9rem;
+  left: 0;
+}
+main aside li {
+  padding: 0.35rem 0;
+  font-size: 0.25rem;
+}
+main aside .li {
+  background-color: white;
+  border-left: solid #D4274F 0.06rem;
+}
+main .content {
+  width: 78%;
+  padding-right: 0.15rem;
+}
+main .content li {
+  margin: 0.2rem 0;
+}
+main .content li img {
+  width: 100%;
+  vertical-align: middle;
+}
+main .content li h2 {
+  color: #7A7A7B;
+  margin: 0.15rem 0;
+}
+main .content li .shoplist {
+  display: flex;
+  flex-wrap: wrap;
+}
+main .content li .shoplist li {
+  width: 33.33%;
+  text-align: center;
+  font-size: 0.25rem;
+}
+main .content li .shoplist li img {
+  vertical-align: middle;
+  width: 65%;
+}

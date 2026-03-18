@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /* 检测是否为数组
+      （1）、instanceof    运算符    它可以用来检测是否为数组 检测一个类是不是一个类的
+        语法：arr  instanceof  Array
+      （2）、Array.isArray() 用于确定传递的值是否是一个 Array。
+        语法：Array.isArray(value)
+      */
+      let arr = [1, 2, 3, 4]; //new Array()
+      // arr={}
+      //  typeof :string,number,boolean,undefined,object,function····
+      //  console.log(typeof arr);
+      // console.log(Object.prototype.toString.call(arr)); //[object Array]
+      // console.log(Array.isArray(arr));
+      // console.log(arr instanceof Array);
+      // console.log(arr instanceof Object);
+      arr.constructor=Object
+      console.log(arr.constructor===Object);
+    </script>
+  </body>
+</html>

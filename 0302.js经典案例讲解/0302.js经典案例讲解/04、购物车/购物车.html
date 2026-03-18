@@ -1,0 +1,124 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style type="text/css">
+      * {
+        margin: 0;
+        padding: 0;
+        text-decoration: none;
+        list-style: none;
+      }
+      body {
+        background: #ea4335;
+      }
+      .main {
+        width: 800px;
+        margin: auto;
+        margin-top: 20px;
+      }
+      .top {
+        background: #fff;
+        padding: 10px;
+      }
+      .ipt {
+        width: 230px;
+        height: 32px;
+        line-height: 32px;
+        border: 1px solid #ccc;
+      }
+      .btn {
+        height: 34px;
+        width: 120px;
+        border: none;
+      }
+
+      .cart {
+        background: #fff;
+        margin-top: 20px;
+        padding: 10px;
+      }
+      .cart .tr {
+        height: 35px;
+      }
+      .cart .tr div {
+        float: left;
+        line-height: 35px;
+      }
+      .cart .tr {
+        padding: 5px 0px;
+        border-bottom: 1px solid #ccc;
+      }
+      .cart .tr {
+        clear: both;
+      }
+      .cart .tr div:nth-child(1) {
+        width: 20%;
+      }
+      .cart .tr div:nth-child(2) {
+        width: 20%;
+      }
+      .cart .tr div:nth-child(3) {
+        width: 20%;
+      }
+      .cart .tr div:nth-child(4) {
+        width: 30%;
+      }
+      .cart .tr div:nth-child(5) {
+        width: 10%;
+      }
+      .cart .tr input {
+        width: 50px;
+      }
+
+      .footer {
+        background: #fff;
+        margin-top: 20px;
+        padding: 10px;
+      }
+      #amount {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="top">
+        商品名称：<input type="text" name="" value="" id="title" class="ipt" />
+        商品价格：<input type="text" name="" value="" id="price" class="ipt" />
+        <input type="button" value="加入购物车" class="btn" id="addcart" />
+      </div>
+      <div class="cart">
+        <div class="tr">
+          <div>
+            <input type="checkbox" name="" value="" id="selectAll" /> 全选按钮
+          </div>
+          <div>商品名称</div>
+          <div>商品价格</div>
+          <div>数量</div>
+          <div>操作</div>
+        </div>
+        <div id="goods">
+          <!-- <div class="tr" id="1655771835688">
+            <div>
+              <input type="checkbox" name="ckboxs" value="1655771835688" />
+            </div>
+            <div>鼠标</div>
+            <div>100元</div>
+            <div>
+              <a href="javascript:;" name="-">-</a>
+              <input type="text" value="1" readonly="" />
+              <a href="javascript:;" name="+">+</a>
+            </div>
+            <div><a href="javascript:;" name="del">删除</a></div>
+          </div> -->
+        </div>
+      </div>
+      <div class="footer">
+        总共<span id="count">0</span>件商品,共计 <span id="amount">0</span> 元
+        <a href="javascript:;" class="r" id="delall">清空购物车</a>
+      </div>
+    </div>
+    <script src="./购物车.js"></script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <style type="text/css">
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        margin-bottom: 50px;
+      }
+      .box2 {
+        width: 100px;
+        height: 100px;
+        background-color: green;
+        margin-top: -100px;
+      }
+      /*
+ 垂直外边距的重叠
+    -兄弟元素:兄的下外边距和弟的上外边距重叠在一起了
+       如果都是正值，以较大的为准
+       如果都是负值，以绝对值较大的为准
+       如果一正一负，两者相加
+       兄弟元素的外边距，一般不需要做额外处理
+    -父子元素
+ 		如果父子元素的垂直外边距相邻了，则子元素的外边距会传递给父元素,导致父元素位置发生改变
+ 
+    解决父子外边距重叠的问题
+      1、overflow：非visble默认值即可，
+        因为它开启了BFC（块级格式化），是标签的隐藏属性，会使这个标签
+        成为一个独立的区块，不受其他标签样式影响
+      2、设置透明的边框线，隔开父子元素
+      3、定义一个单独的类名，哪里需要，在哪里添加这个类名
+        .clearfix::before{
+          增加空内容 
+          content: ''; 
+          将空内容转换类型为空表格
+          display: table;
+        }
+
+
+    */
+      .outer {
+        width: 200px;
+        height: 200px;
+        background-color: yellow;
+        /* margin-top: 100px; */
+        /* overflow: hidden; */
+        /* border: 0.1px solid transparent; */
+      }
+      .clearfix::before {
+        /* 增加空内容 */
+        content: "";
+        /* 将空内容转换类型为空表格 */
+        display: table;
+      }
+
+      .inner {
+        width: 100px;
+        height: 100px;
+        background-color: yellowgreen;
+        margin-top: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 兄弟元素 -->
+    <!-- <div class="box1"></div>
+    <div class="box2"></div> -->
+    <!-- 父子元素 -->
+    <div class="outer clearfix">
+      <div class="inner"></div>
+    </div>
+    <div>于策日服，者办吞何将为朗畴又，知头罪我。</div>
+  </body>
+</html>

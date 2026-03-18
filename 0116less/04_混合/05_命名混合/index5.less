@@ -1,0 +1,18 @@
+.box(@w: 100px, @h, @b, @c) {
+    width: @w;
+    height: @h;
+    margin-bottom: @b;
+    background-color: @c;
+}
+
+#box1 {
+    .box(@h: 100px, @b: 10px, @c: red)
+}
+
+#box2 {
+    .box(200px, 50px, 10px, pink)
+}
+
+#box3 {
+    .box(@h: 200px, @b: 10px, @c: orange)
+}

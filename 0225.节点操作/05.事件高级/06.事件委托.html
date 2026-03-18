@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input type="text" placeholder="请输入todo" />
+    <button>点击提交</button>
+    <ul>
+      <li>吃饭 <a href="#" class="del">del</a></li>
+      <li>上课 <a href="#" class="del">del</a></li>
+    </ul>
+    <script>
+      let btn = document.querySelector("button");
+      let inp = document.querySelector("input");
+      let ulEle = document.querySelector("ul");
+      // 添加功能
+      btn.addEventListener("click", addTodo);
+      function addTodo() {
+        let str = `<li>${inp.value}<a href="#" class='del'>del</a></li>`;
+        ulEle.insertAdjacentHTML("afterbegin", str);
+        delFun();
+      }
+      // 删除功能
+      function delFun() {
+        let aEles = document.querySelectorAll("a");
+        for (let i = 0; i < aEles.length; i++) {
+          aEles[i].addEventListener("click", function () {
+            ulEle.removeChild(aEles[i].parentElement);
+          });
+        }
+      }
+      delFun();
+
+      // ulEle.addEventListener("click", function (e) {
+      //   if (e.target.className === "del") {
+      //     ulEle.removeChild(e.target.parentNode);
+      //     // console.log(111);
+      //   }
+      //   // console.log(e.target.nodeName);
+
+      //   // console.dir(e.target);
+      // });
+    </script>
+  </body>
+</html>

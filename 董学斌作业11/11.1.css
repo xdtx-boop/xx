@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    margin: 50px 0 0 50px;
+    width: 1030px;
+    height: 480px;
+    background-color: #23A8D4;
+}
+
+.dd1 {
+    background-color: red;
+    position: relative;
+    width: 300px;
+    height: 200px;
+    margin: 20px;
+    float: left;
+}
+
+/* .dd1{
+    position: relative;
+} */
+.d1,
+.d2 {
+    width: 300px;
+    height: 200px;
+    position: absolute;
+    color: gray;
+}
+
+.d2 {
+    background-color: rgba(128, 128, 128, 0.5);
+    justify-items: center;
+    display: none;
+}
+
+.color {
+    color: #fff;
+}
+
+[src="./img/1.webp"] {
+    width: 300px;
+    height: 200px;
+}
+
+.d1:hover+.d2,
+.d2:hover {
+    display: block;
+}

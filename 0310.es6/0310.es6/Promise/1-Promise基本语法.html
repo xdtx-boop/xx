@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Promise基本语法</title>
+  </head>
+  <body>
+    <script>
+      //实例化 Promise 对象 resolve, reject
+      const p1 = new Promise((resolve, reject) => {
+        // 执行一些异步操作：定时器，ajax请求
+        // 异步操作只会有2个结果，要么成功，要么失败
+        setTimeout(() => {
+          let res = "成功的结果";
+          resolve(res);
+          // reject("失败的结果");
+        }, 1000);
+      });
+
+      //写法一
+      //调用 promise 对象的 then，catch方法
+      p1.then((res) => {
+        console.log(res);
+      })
+        .catch((err) => {
+          console.log(err);
+        })
+        .finally(() => {
+          //无论成功还是失败，最终都会走finally方法
+          console.log("我执行了");
+        });
+
+      //写法二
+      //调用 promise 对象的 then 方法
+      // p1.then(
+      //   (res) => {
+      //     console.log(res);
+      //   },
+      //   (err) => {
+      //     console.log(err);
+      //   },
+      // );
+
+      // async function getRes() {
+      //   try {
+      //     let res = await p1;
+      //     console.log(res);
+      //   } catch (error) {
+      //     console.log(error);
+      //   }
+      // }
+      // getRes();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+@import url(./z.css/z.css);
+
+.ma {
+    margin: 50px;
+    width: 200px;
+    height: 800px;
+    border: 1px black solid;
+}
+
+h2 {
+    margin: 30px;
+    font:  normal normal 700 20px/1em arial;
+}
+
+li {
+    margin: 10px;
+    overflow: hidden;
+}
+
+li div {
+    float: left;
+
+}
+
+li i {
+    float: right;
+    color: gray;
+}
+
+#HOT {
+    display: inline-block;
+    font: normal normal 500 16px/1em arial;
+    border: 1px #FFF3CC solid;
+    background-color: #FFF3CC;
+    border-radius: 5px;
+}

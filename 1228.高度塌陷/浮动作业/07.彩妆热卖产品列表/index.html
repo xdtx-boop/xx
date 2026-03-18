@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+      .down-list {
+        background-color: pink;
+        display: none;
+        /* height: 0;
+        transition: all 3s;
+        overflow: hidden; */
+      }
+      li:hover .down-list {
+        display: block;
+        height: 273px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h3>大家都喜欢的彩妆</h3>
+      <ul>
+        <li>
+          <a href="#">
+            <span>1</span>
+            <span>是思者远皇，罪仃己。</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <span>1</span>
+            <span>是思者远皇，罪仃己。</span>
+            <div class="down-list">
+              <a href="#">
+                <img src="./image/icon-1.jpg" alt="" />
+                <p>人法然终他是人小官。</p>
+              </a>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <span>1</span>
+            <span>是思者远皇，罪仃己。</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <span>1</span>
+            <span>是思者远皇，罪仃己。</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>

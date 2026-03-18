@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const p1 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+          resolve("用户数据");
+          //   reject("出错啦!");
+        }, 1000);
+      });
+      const p2 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+          // resolve("商品数据");
+          reject("出错啦!");
+        }, 1000);
+      });
+      const p3 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+          // resolve("用户订单");
+          reject("出错啦!");
+        }, 1000);
+      });
+      // 至少有一个成功，只有当都失败了，才是失败
+      Promise.any([p1, p2, p3])
+        .then((res) => {
+          console.log(res);
+        })
+        .catch((err) => {
+          console.log("err", err);
+        });
+    </script>
+  </body>
+</html>

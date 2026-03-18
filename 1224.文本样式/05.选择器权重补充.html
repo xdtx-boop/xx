@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <!-- 样式冲突 通过不同的选择器选中同一个元素，进行一样的样式设定
+         发生样式冲突时，应用哪一个样式由选择器的权重（优先级）决定-->
+    <style>
+      /* *{
+        background-color: orange;
+      }
+      
+       */
+      /* #p2 {
+        background-color: blue;
+      } */
+
+      /*
+     
+     
+      .p1[class] {
+        background-color: pink;
+      }
+      [class] {
+        background-color: blueviolet;
+      } */
+
+      /* body > div > .p1 {
+        background-color: yellow;
+      }
+      #p2:first-child {
+        background-color: aqua;
+      } */
+      /* .p1.p2.p3.p4.p11 {
+        background-color: bisque;
+      } */
+      p {
+        background-color: green;
+      }
+
+
+
+
+
+      #p2 {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 
+    面试题：你常用的选择器有哪些？他们的优先级是怎样的？
+     内联样式                   1000
+     id选择器                   100
+     类/伪类/属性选择器           10
+     标签选择器                  1
+     通配选择器                  0
+     继承的样式             没有优先级
+  特殊情况：
+     注意1:交集选择器，优先级是累加计算
+     注意2:并集选择器，优先级是各自分开算，以高的为准
+     注意3:当选择器的权重一样时，谁靠下，谁生效
+     注意4:优先级再累加，也不会超过它的上一级
+     注意5:!important 优先级最重
+        慎用,一般使用在不会修改的样式上，
+        测试样式不生效，是否是优先级问题
+    -->
+    <!-- 需求：不同方式给p标签设置背景色 -->
+    <div>
+      <!-- style="background-color: yellowgreen" -->
+      <p class="p1 p2 p3 p4 p11" id="p2">升大圣郭才郭姑锐护楚不收之，几俭小后，貂天怒可，中保到，学。</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+html {
+    font-size: 13.33vw;
+
+    body {
+        font-size: .16rem;
+
+    }
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.multiline-ellipsis {
+    display: -webkit-box;
+    /* 将元素设置为弹性伸缩盒子模型 */
+    -webkit-box-orient: vertical;
+    /* 设置盒子的子元素垂直排列 */
+    -webkit-line-clamp: 2;
+    /* 限制文本显示的行数，此处为2行 */
+    overflow: hidden;
+    /* 隐藏超出容器的内容 */
+    text-overflow: ellipsis;
+    /* 超出部分用省略号表示 */
+}

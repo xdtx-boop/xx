@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+      }
+      .v_code {
+        width: 300px;
+        height: 200px;
+        border: 1px solid red;
+        margin: 100px auto;
+      }
+
+      .code {
+        /*设置验证码*/
+        font-style: italic; /*设置字体样式为斜体*/
+        background-color: #f5f5f5; /*背景颜色*/
+        color: blue; /*文字颜色*/
+        font-size: 30px;
+        letter-spacing: 3px; /*字符间距*/
+        font-weight: bold;
+        /* float:left; */
+        cursor: pointer; /*手指样式*/
+        padding: 0 5px;
+        text-align: center;
+      }
+      a {
+        text-decoration: none;
+        font-size: 12px;
+        color: #288bc4;
+        cursor: pointer;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      #inputCode {
+        /*设置文本框的宽高*/
+        width: 100px;
+        height: 30px;
+      }
+      .v_code > input {
+        /*文本框设置*/
+        width: 60px;
+        height: 36px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="v_code">
+      <div class="code_show">
+        <span class="code" id="checkCode"></span>
+        <!--通过js随机动态改变的-->
+        <a id="linkbt">看不清换一张</a>
+      </div>
+      <div class="input_code">
+        <label for="inputCode">验证码：</label>
+        <input type="text" id="inputCode" />
+      </div>
+      <input id="Button1" type="button" value="确定" />
+    </div>
+    <script>
+      //1.生成验证码
+      //2、点击看不清验证码，重新生成
+      //3.进行验证 点击按钮时，进行对对比
+
+      window.onload = function () {
+        var yz = 0,
+          b = "",
+          d = "";
+        const abc = document.getElementById("checkCode"),
+          abcd = document.getElementById("linkbt"),
+          queren = document.getElementById("Button1"),
+          yzm = document.getElementById("inputCode"),
+          cb = () => {
+            for (let i = 0; i < 6; i++) {
+              yz = Math.floor(Math.random() * (123 - 48) + 48);
+              b += String.fromCharCode(yz);
+            }
+            abc.textContent = b;
+            d = b;
+            b = "";
+          };
+        cb();
+        abcd.addEventListener("click", cb);
+        queren.addEventListener("click", () => {
+          console.log(d);
+          console.log(yzm.value);
+
+          if (d == yzm.value) {
+            alert("对");
+          } else {
+            alert("错");
+          }
+        });
+      };
+    </script>
+  </body>
+</html>

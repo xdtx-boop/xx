@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      //1、创建正则
+      //方式一、构造函数创造
+      /* 
+        var 变量=new RegExp("正则表达式","匹配模式");
+           参数一：规则
+           参数二：
+                   i 忽略大小写
+                   g 全局匹配模式
+         使用typeof检查正则对象，会返回object
+       */
+      var reg = new RegExp("a", "i"); //可以用来检查一个字符串中是否含有a，忽略大小写
+      //console.log(typeof reg); //object。
+
+      /*第二种创建方式： 使用字面量来创建正则表达式(更简单，)
+           语法：
+               var 变量=/正则表达式/匹配模式 */
+      // var reg = /a/i;
+
+      /* 
+        2、正则方法：test()
+            用来检查一个字符串是否符合正则表达式的规则，
+                如果符合返回true，否则返回false
+         */
+      var str = "abc";
+      var res = reg.test(str);
+      console.log(res); //true
+      console.log(reg.test("cb")); //false
+    </script>
+  </head>
+  <body>
+    <script>
+      // 需求：筛选出数字
+      var str = "hhsdfx12453knls442k";
+      //方式一
+      var strArr = str.split("");
+      let num = strArr.filter(function (a) {
+        return !Number.isNaN(parseInt(a));
+      });
+      console.log(num.join(""));
+      //方式二
+      //console.log(str.match(/\d/g).join(""));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Untitled Document</title>
+    <style>
+      ol > li {
+      }
+    </style>
+    <script type="text/javascript">
+      // let obj = { name: "jack" };
+      // console.log(obj.name);
+      // obj.name = "tom";
+
+      window.onload = function () {
+        /* 1、getElementById()	通过id属性获取一个元素节点对象 */
+        //补充1：innerHTML 通过这个属性可以获取到元素内部标签体所有内容，包括标签
+        //补充2：innerText 通过这个属性可以获取到元素内部标签体文本
+        // let eatEle = document.getElementById("eat");
+        // console.dir(eatEle)
+        // 读取标签体的内容
+        // console.log(eatEle.innerHTML);
+        // console.log(eatEle.innerText);
+        // 修改标签体的内容
+        // eatEle.innerHTML='1、逛街'
+        // eatEle.innerText='1、逛街'
+        /* 2、 getElementsByTagName()可以根据标签名来获取一组元素节点对象
+          	这个方法会给我们返回一个类数组对象，所有查询到的元素都会封装到对象中
+          	即使查询到的元素只有一个，也会封装到数组中返回 */
+        // let lisEle = document.getElementsByTagName("li");
+        // console.log(lisEle); //伪数组
+        // 转成数组方式一：
+        // let arr = [];
+        // for (let i = 0; i < lisEle.length; i++) {
+        //   arr.push(lisEle[i]);
+        // }
+        // 转成数组方式二：
+        // let arr = [...lisEle];
+        // console.log(arr);
+        // console.log(Array.isArray(arr));
+        // 获取父元素
+        // let boxList = document.getElementById("boxList");
+        // let boxs = boxList.getElementsByTagName("li");
+        // console.log(boxs);
+
+        // let boxList = document.getElementsByTagName("ol")[0];
+        // let boxs = boxList.getElementsByTagName("li");
+        // console.log(boxs);
+
+        /* 3、getElementsByName()	通过name属性获取一组元素节点对象 */
+        let inps = document.getElementsByName("items");
+        for (let i = 0; i < inps.length; i++) {
+          // console.log(inps[i].value);
+          // console.log(inps[i].name);
+          // console.log(inps[i].type);
+          // inps[i].type='text'
+          // 读取标签的类名，需要.className,为了避讳class关键字
+          // console.log(inps[i].className);
+          
+        }
+        // console.log(inps);
+
+        /*补充2： innerHTML用于获取元素内部的HTML代码的
+				  	对于自结束标签，这个属性没有意义*/
+        /*补充3：如果需要读取元素节点属性，
+			    	直接使用 元素.属性名
+				    	例子：元素.id  元素.name  元素.value
+				  	注意：class属性不能采用这种方式，读取class属性时需要使用  元素.className*/
+        /*4、	getElementsByClassName()
+				通过class属性获取一组元素节点对象 （不支持IE8及以下浏览器）*/
+        let mmEles=document.getElementsByClassName('mm')
+        console.log(mmEles[0].innerHTML);
+        console.log(mmEles[1].innerHTML);
+      };
+    </script>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+      #happy {
+        width: 400px;
+        margin: 0 auto;
+        background-color: pink;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="happy">
+      <h2>最喜爱的三件事</h2>
+      <br />
+      <ul>
+        <li id="eat">
+          <!-- <a href="#">1、吃饭</a> -->
+          1、吃饭
+        </li>
+        <li class="mm">2、睡觉</li>
+        <li class="mm">3、学习</li>
+      </ul>
+      <br /><br />
+      <ol id="boxList">
+        <li name="items" class="abc">box1</li>
+        <li>box2</li>
+        <li>box3</li>
+      </ol>
+      <div class="inpts">
+        <input type="text" value="请继续输入" /><br />
+        <input type="checkbox" name="items" value="足球" class="abc" />足球
+        <input type="checkbox" name="items" value="篮球" class="abc" />篮球
+        <input type="checkbox" name="items" value="羽毛球" class="abc" />羽毛球
+      </div>
+    </div>
+  </body>
+</html>

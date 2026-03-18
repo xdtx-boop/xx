@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      //打印1-100之间所有的奇数之和
+      //创建变量n用于表达奇数，sum用于储存奇数之和
+      for (var n = 1, sum = 0; n <= 100; n++) {
+        if (n % 2 != 0) {
+          //判断n是否是奇数，不能被2整除的数，就是奇数
+          sum = sum + n;
+        }
+      }
+      console.log("奇数之和:" + sum);
+    </script>
+  </head>
+
+  <body></body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //解构的应用
+      //1、变量值交换
+      // let a = 1;
+      // let b = 2;
+      // [b, a] = [a, b];
+      // console.log(a);
+      // console.log(b);
+
+      //2、函数返回多个值
+      // function fun() {
+      //   return { sum: 5050, ave: 50.5 };
+      // }
+      // let { sum, ave } = fun();
+      // console.log(sum);
+      // console.log(ave);
+
+      //3、函数参数传参数
+      function fun({name,age}) {
+        console.log(name);
+        console.log(age);
+      }
+      fun({ name: "jack", age: 18 });
+    </script>
+  </body>
+</html>

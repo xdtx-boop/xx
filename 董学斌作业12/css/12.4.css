@@ -1,0 +1,98 @@
+@import url(./z.css/z.css);
+
+body>div {
+    width: 800px;
+    height: 600px;
+    border: 1px black solid;
+    margin: 50px;
+}
+
+ul {
+    position: relative;
+}
+
+li {
+    position: absolute;
+}
+
+label {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 1px black solid;
+    background-color: black;
+    border-radius: 50%;
+}
+
+label span {
+    width: 20px;
+    height: 20px;
+    color: #fff;
+    display: inline-block;
+    text-align: center;
+}
+
+input {
+    display: none;
+}
+
+.im {
+    width: 800px;
+    height: 500px;
+    display: none;
+}
+
+.im img {
+
+    width: 800px;
+    height: 500px;
+
+
+}
+
+.ss1 {
+    position: absolute;
+    z-index: 99;
+    top: 440px;
+    left: 290px;
+}
+
+.ss2 {
+    position: absolute;
+    z-index: 99;
+    top: 440px;
+    left: 320px;
+}
+
+.ss3 {
+    position: absolute;
+    z-index: 99;
+    top: 440px;
+    left: 350px;
+
+}
+
+.ss4 {
+    position: absolute;
+    z-index: 99;
+    top: 440px;
+    left: 380px;
+
+}
+
+.ss5 {
+    position: absolute;
+    z-index: 99;
+    top: 440px;
+    left: 410px;
+
+}
+
+input:checked+label {
+    background-color: orange;
+}
+
+input:checked~.im {
+    display: block;
+
+}

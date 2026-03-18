@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      img {
+        width: 300px;
+      }
+      div {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1、分时显示不同图片，显示不同问候语
+            上午时间(0:00-12:00)打开页面，显示'上午空气清新，事事顺心 '，显示上午的图片；
+            下午(12:00-18:00)显示'下午阳光明媚，薪水翻倍  '，显示下午的图片；
+            晚上(18:00-24:00)显示'晚上小风娇好，青春不老'，显示晚上的图片；-->
+    <div id="sw">
+      <img src="./img/s.gif" alt="" />
+      <h1>上午空气清新，事事顺心</h1>
+    </div>
+    <div id="xw">
+      <img src="./img/x.gif" alt="" />
+      <h1>下午空气清新，事事顺心</h1>
+    </div>
+    <div id="ws">
+      <img src="./img/w.gif" alt="" />
+      <h1>晚上空气清新，事事顺心</h1>
+    </div>
+    <script>
+      let a = new Date();
+      a = a.getHours();
+      if (a >= 0 && a <= 12) {
+        let c = document.getElementById("sw");
+        c.style.display = "block";
+      } else if (a >= 12 && a <= 18) {
+        let c = document.getElementById("xw");
+        c.style.display = "block";
+      } else {
+        let c = document.getElementById("ws");
+        c.style.display = "block";
+      }
+    </script>
+  </body>
+</html>

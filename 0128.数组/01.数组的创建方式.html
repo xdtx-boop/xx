@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>01.数组的创建方式</title>
+  </head>
+  <body>
+    <script>
+      // 知识点一：多种方式创建数组
+      //第一种方式：使用字面量创建数组  语法：[]
+      //使用字面量创建数组时，可以在创建时就指定数组中的元素
+      // let arr = [
+      //   "jack",
+      //   18,
+      //   function () {
+      //     console.log("hello");
+      //   },
+      //   {
+      //     name: "张三",
+      //   },
+      //   [1, 2, 3,[1,2,3]],
+      // ]; //new Array()
+      // arr[2]();
+      // console.log(arr[3].name);
+      // console.log(arr[4][2][2]);
+
+      //第二种方式：采用构造函数创建数组 new Array()
+      // let arr1 = new Array();
+      // // 添加元素
+      // arr1[0] = "jack";
+      // arr1[1] = 18;
+      // arr1[2] = function () {
+      //   console.log("hello");
+      // };
+      // arr1[3] = {
+      //   a: 1,
+      // };
+      // // 读取元素
+      // console.log(arr1[1]);
+      // // 修改元素
+      // arr1[1] = 20;
+      // // 添加元素
+      // arr1[4] = 20;
+      // // 删除元素
+      // delete arr1[1];
+      // console.log(arr1);
+
+      //第三种方式：采用构造函数创建数组(直接填充数组内容,号隔开)
+      // var arr2 = new Array('hello','你好',8);
+      // console.log(arr2);
+      
+      // 第四种方式：采用构造函数创建数组对象，设置初始长度
+      // var arr3 = new Array(10);
+      // console.log(arr3);
+      
+    </script>
+  </body>
+</html>

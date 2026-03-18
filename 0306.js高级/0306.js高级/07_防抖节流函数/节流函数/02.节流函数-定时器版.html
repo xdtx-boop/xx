@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>时间戳版</title>
+  </head>
+  <body>
+    <!-- 需求：在快速点击的过程中，降低日志打印的频率，1s中执行一次 -->
+    <button>点我试试</button>
+    <script>
+      var btn = document.querySelector("button");
+      var fn = function () {
+        console.log("发送请求");
+      };
+      // 问题：快速点击按钮，只要点了一次，日志就打印一次
+      // btn.addEventListener("click", fn);
+      // 添加节流函数，在2s内，多次点击，只执行一次
+      let resFun = throttle(fn, 2000);
+
+      btn.addEventListener("click", resFun);
+
+      //参数：  fn 真正执行的函数，interval 多久执行一次
+      // 定时器方式
+      function throttle(fn, delay) {
+        //1、设置标志为true，函数可以执行,保证第一次能执行
+        let sign = true;
+        return function () {
+          // 如果sign为false，不允许执行，则return
+          if (!sign) return;
+          // 先关闭标识，防止再次点击执行
+          sign = false;
+          fn(); //执行完毕函数，允许下次执行
+
+          setTimeout(() => {
+            sign = true;
+          }, delay);
+        };
+      }
+      // 时间戳的方式
+      // function throttle(fn, delay) {
+      //   //1000
+      //   let lastTime = 0; //记录上次执行时间
+      //   return function () {
+      //     let nowTime = +new Date();
+      //     let chaTime = nowTime - lastTime;
+      //     if (chaTime > delay) {
+      //       fn();
+      //       lastTime = nowTime;//重新更新上次执行时间
+      //     }
+      //   };
+      // }
+    </script>
+  </body>
+</html>

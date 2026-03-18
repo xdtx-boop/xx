@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <style type="text/css">
+      .box1 {
+        border: 10px solid red;
+        /* height: 100px; */
+        /* overflow: hidden; */
+      }
+
+      .box2 {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        float: left;
+      }
+      /* 整合的一个类：可以处理高度塌陷，以及外边距折叠问题 */
+      .clearfix::after,
+      .clearfix::before {
+        content: "";
+        /* 不仅转成块可以，还可以转成表格 */
+        display: table;
+        clear: both;
+      }
+      .outer {
+        width: 200px;
+        height: 200px;
+        background-color: #ccc;
+      }
+      .inner {
+        width: 100px;
+        height: 100px;
+        background-color: orange;
+        margin-top: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1 clearfix">
+      <div class="box2"></div>
+      <!-- <div style="clear: both;"></div> -->
+    </div>
+
+    <div class="outer abc">
+      <div class="inner"></div>
+    </div>
+  </body>
+</html>

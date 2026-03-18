@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Object.fromEntries</title>
+  </head>
+  <body>
+    <script>
+      //Object.fromEntries将二位数组，转为对象
+      // const res = Object.fromEntries([
+      //   ["name", "bdqn"],
+      //   ["xueke", "Java,大数据,前端,云计算"],
+      // ]);
+      // console.log(res);
+
+      //Map  是一种数据结构，也是一个对象;
+
+      //   Object.entries ES8  讲对象转为二位数组
+      let obj = {
+        name: "jack",
+        age: 18,
+      };
+     let res= Object.entries(obj)
+     console.log(res);
+     
+    </script>
+  </body>
+</html>

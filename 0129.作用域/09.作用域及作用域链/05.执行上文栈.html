@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //1. 进入全局执行上下文
+      //   var a = 10;
+      //   var bar = function (x) {//let x=10
+      //     var b = 5;
+      //     foo(x + b); //3. 进入foo执行上下文   ==>foo(10+5)
+      //   };
+      //   var foo = function (y) {//let y=15
+      //     var c = 5;
+      //     console.log(a + c + y);//10+5+15
+      //   };
+      //   bar(10); //2. 进入bar函数执行上下文
+    </script>
+    <body>
+      <!--
+1. 依次输出什么?  123 321 1
+2. 整个过程中产生了几个执行上下文?  
+-->
+      <script type="text/javascript">
+        console.log("global begin: " + i);//undefined
+        var i = 1;
+        foo(1);
+        function foo(i) {//let i=4
+          if (i == 4) {
+            return;
+          }
+          console.log("foo() begin:" + i);//1,2,3
+          foo(i + 1);
+          console.log("foo() end:" + i);//3,2,1
+        }
+        console.log("global end: " + i);//1
+      </script>
+    </body>
+  </body>
+</html>

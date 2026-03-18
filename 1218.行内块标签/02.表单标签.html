@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- 
+    先创建表单，再用input作为表单项 
+    form创建表单 
+        action属性 ：设置数据提交的服务器地址 
+    -->
+    <form action="./服务器.html">
+      <!-- 1、input 表单项
+         type属性:设置表单的类型
+            可选值：   
+                text：文本框 
+                password 密码框
+                number  数字框
+                radio   单选框，需要配合name属性使用
+                checkbox 复选框
+                reset 重置 配合value值，更改按钮的名字，默认是“重置”
+                submit 提交 将数据收集提交到服务器，配合value值更改按钮名字，默认值"提交"
+                button  普通按钮，没有具体语义，程序员自己写功能的，value值默认为空
+         value属性：设置表单的值，后期也可以结合js收集用户输入的内容
+         name属性：设置提交给服务器的数据名称
+         id属性
+         ·····
+        2、下拉框表单项
+            <select>
+                <option value="">博士</option>
+            </select>      
+        3、内容框  textarea   
+            cols：指多少列，可以控制内容框的宽度
+            rows：指多少行，可以控制内容框的高度
+        4、按钮
+            button标签：在标签体部分可以设置按钮的名字
+                type属性
+                    可选值：submit 提交按钮，默认值
+                           reset    重置按钮
+                           button   普通按钮    
+         -->
+
+      用户名： <input type="text" value="张三" name="username" /> <br /><br />
+      <!-- style="width: 300px;height: 40px;" -->
+      密码：<input type="password" value="123abc" name="password" /><br /><br />
+      年龄：<input type="number" name="age" /><br /><br />
+      性别：男：<input type="radio" name="sex123" /> 女:<input type="radio" name="sex123" /><br /><br />
+      兴趣爱好：唱歌 <input type="checkbox" /> 跳舞 <input type="checkbox" /> 打篮球 <input type="checkbox" /> 敲代码 <input type="checkbox" /><br /><br />
+      学历：<select>
+        <option value="">高中</option>
+        <option value="zk">专科</option>
+        <option value="">本科</option>
+        <option value="">硕士</option>
+        <option value="">博士</option>
+      </select>
+      <br /><br />
+      个人介绍： <textarea cols="40" rows="10"></textarea><br><br>
+      <!-- 按钮的写法一 -->
+       <input type="reset" value="重置123">
+       <input type="submit">
+       <input type="button" value="注册"><br><br>
+      <!-- 按钮的写法二 -->
+      <button type="reset">重置</button>
+      <button type="submit">提交</button>
+      <button type="button">注册</button>
+
+    </form>
+  </body>
+</html>

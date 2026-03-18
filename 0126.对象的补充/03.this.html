@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /*
+        解析器在调用函数每次都会向函数内部传递一个隐含的参数就是this
+        this是参数，浏览器传输的，直接拿来用的。
+        this指向的是一个对象，这个对象我们称为函数执行的上下文对象
+          根据函数的调用方式的不同，this会指向不同的对象
+              1.以函数的形式调用时，this永远是window
+              2:以方法的形式调用时，this就是调用方法的那个对象
+     */
+
+      // function fun123() {
+      //   console.log("1111");
+      //   // console.log(this,'123456');//浏览器在调用函数时，传递的一个实参，它是一个对象
+      //   // this是一个对象，但不是一个固定的对象，在不同的情况下，this指向的对象是不一样的
+      // }
+      // // console.log(window);//Window是宿主对象，浏览器给我们提供的对象，顶级对象
+      // // window是顶级对象，我们在使用，可以省略
+      // fun123(); //调用函数
+      // window.fun123();//以window对象的方法调用
+
+      // let obj = {
+      //   name: "jack",
+      //   say() {
+      //     console.log("22222");
+      //     console.log(this);
+      //   },
+      // };
+      // obj.say()//以对象的方法去调用
+
+      //需求：可以输出各自obj的名字
+
+      // //创建一个fun()函数
+      var myname = "全局的myname";
+
+      function fun() {
+        // 在不同的情况，指向不同的对象
+        console.log(this.myname);
+      }
+      // fun();
+      // //创建两个对象
+      var obj = {
+        myname: "孙悟空",
+        sayName: fun,
+      };
+      // obj.sayName()
+
+      var obj2 = {
+        myname: "沙和尚",
+        sayName: fun,
+      };
+      obj2.sayName();
+    </script>
+  </head>
+  <body></body>
+</html>

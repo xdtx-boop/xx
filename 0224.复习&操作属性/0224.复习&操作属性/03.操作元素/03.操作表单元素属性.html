@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>操作表单元素属性</title>
+  </head>
+  <body>
+    <!-- 需求：1、点击按钮，更换input里的显示内容为：‘内容被修改了’ 
+    需求2:点击按钮，按钮就被禁用了
+    -->
+    <button id="edit">修改按钮</button>
+    <button id="dis">禁用按钮</button>
+    <input type="text" value="请输入内容" />
+    <script>
+      // 1、获取元素
+      // 绑定点击事件，处理函数
+      let intEle = document.querySelector("input");
+      document.getElementById("edit").addEventListener("click", function () {
+        intEle.value = "内容被修改了";
+      });
+
+      document.getElementById("dis").addEventListener("click", function () {
+        intEle.disabled = true;
+      });
+    </script>
+  </body>
+</html>

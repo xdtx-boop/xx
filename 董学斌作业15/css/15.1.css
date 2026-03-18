@@ -1,0 +1,55 @@
+@import url(./z/15.z.css);
+
+body {
+    position: relative;
+}
+
+ul {
+
+    height: 150px;
+    position: fixed;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-around;
+
+    bottom: 20%;
+    right: 0;
+
+}
+
+li {
+    position: relative;
+    display: block;
+    white-space: nowrap;
+}
+
+img {
+
+    padding: 10px;
+    background-color: #414141;
+}
+
+span {
+    display: inline-block;
+    height: 18px;
+    position: absolute;
+    line-height: 18px;
+    padding: 0px;
+    width: 0;
+    overflow: hidden;
+    left: -68px;
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+li:hover {
+    background-color: rgba(65, 65, 65, 0.4);
+}
+
+li:hover img {
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+li:hover span {
+    padding: 10px;
+    width: 48px;
+}

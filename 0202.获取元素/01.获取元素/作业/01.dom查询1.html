@@ -1,0 +1,101 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Untitled Document</title>
+    <link rel="stylesheet" type="text/css" href="../css/css.css" />
+    <script type="text/javascript">
+      window.onload = function () {
+        //需求一：为id为btn01的按钮绑定一个单击响应函数，点击弹出元素内容
+        let a = document.getElementById("btn01");
+        a.addEventListener("click", ab);
+        function ab() {
+          alert("元素");
+        }
+
+        //需求二：查找所有li节点，打印出有多少个li标签，并打印出li标签里面的内容
+        // let b=document.getElementsByTagName('li')
+        // let c=[...b]
+        // console.log(c.length);
+        // for (let i in c){
+        //   console.log(c[i].textContent);
+        // }
+        //需求三：查找name=gender的所有节点，打印出有多少个name=gende节点，并打印内容
+        // let d = document.getElementsByName("gender");
+        // d = [...d];
+        // for (let i in d) {
+        //   console.log(d[i]);
+        //   console.log(d[i].className);
+        //   console.log(d[i].type);
+        //   console.log(d[i].name);
+        //   console.log(d[i].value);
+        // }
+
+        //需求四、获取class名为inner的节点，并打印出它的classname
+        let e=document.getElementsByClassName('inner')
+        e=[...e]
+        for (let i in e){
+          console.log(e[i].className);
+          
+        }
+        
+      };
+    </script>
+  </head>
+  <body>
+    <div id="total">
+      <div class="inner">
+        <p>你喜欢哪个电影?</p>
+
+        <ul id="movie">
+          <li id="bj">北京，我爱你</li>
+          <li>爱上西雅图</li>
+          <li>叶问3</li>
+          <li>前任3</li>
+        </ul>
+
+        <br />
+        <br />
+
+        <p>你喜欢哪款游戏?</p>
+
+        <ul id="game">
+          <li id="rl">王者荣耀</li>
+          <li>消消乐</li>
+          <li>极品飞车</li>
+          <li>魔兽</li>
+        </ul>
+
+        <br />
+        <br />
+
+        <p>你手机的操作系统是?</p>
+
+        <ul id="phone">
+          <li>IOS</li>
+          <li id="android">Android</li>
+          <li>Windows Phone</li>
+        </ul>
+      </div>
+
+      <div class="inner">
+        gender:
+        <input class="hi" type="radio" name="gender" value="male" />
+        Male
+        <input class="hi" type="radio" name="gender" value="female" />
+        Female
+        <br />
+        <br />
+        name:
+        <input type="text" name="name" id="username" value="abcde" />
+      </div>
+    </div>
+    <div id="btnList">
+      <h3>需求如下：</h3>
+      <div><button id="btn01">1:查找#bj节点</button></div>
+      <div><button id="btn02">2:查找所有li节点</button></div>
+      <div><button id="btn03">3:查找name=gender的所有节点</button></div>
+      <div><button id="btn04">4:获取class名为inner的节点</button></div>
+    </div>
+  </body>
+</html>

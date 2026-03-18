@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>04.事件对象</title>
+    <style type="text/css">
+      #box1 {
+        border: 1px solid black;
+        width: 300px;
+        height: 100px;
+        margin-bottom: 10px;
+      }
+
+      #box2 {
+        border: 1px solid black;
+        width: 300px;
+        height: 20px;
+      }
+    </style>
+  </head>
+  <body style="height: 2000px;">
+    <!-- <div id="box1"></div>
+    <div id="box2"></div> -->
+    <!-- <button>
+      <a href="https://www.jd.com">按钮</a>
+      <a href="#">按钮</a>
+    </button> -->
+
+    <!-- <script>
+      let btn = document.querySelector("button");
+      let aEle = document.querySelector("a");
+      btn.addEventListener("click", fun);
+      // aEle.addEventListener("click", function (e) {
+      //   alert(1);
+      //   // 阻止冒泡
+      //   e.stopPropagation();
+      // });
+      // 事件对象:当事件触发时,浏览器会把跟这个事件相关的所有数据,汇总在对象,给你使用
+      function fun(e) {
+        // console.log(e);
+        // 触发事件的那个元素
+        // console.log(e.target);
+        // 特指事件源
+        // console.log(this);
+        // console.log(e.type);
+        // alert(2);
+        // 点击超链接,默认行为就是跳转
+        // e.preventDefault();
+      }
+
+      /* 需求：当鼠标在box1中移动时，在box2中来显示鼠标的坐标 */
+    </script> -->
+
+    <div id="box1"></div>
+    <script>
+      const box1Ele=document.getElementById('box1')
+      box1Ele.addEventListener('click',function(e){
+        // console.log(e.offsetX,e.offsetY);
+        // console.log(e.clientX,e.clientY);
+        // console.log(e.pageX,e.pageY);
+        // console.log(e.screenX,e.screenY);
+        
+        
+        
+        
+      })
+    </script>
+
+
+
+  </body>
+</html>

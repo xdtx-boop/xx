@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      div {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        position: relative;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="box">box</div>
+    <button id="btn1">500</button>
+    <button id="btn2">800</button>
+    <script>
+      let boxEle = document.getElementById("box");
+      document.getElementById("btn1").addEventListener("click", () => {
+        animationFun(boxEle, 500);
+      });
+      document.getElementById("btn2").addEventListener("click", () => {
+        animationFun(boxEle, 800);
+      });
+
+      // 动画函数==》左右移动，写轮播图
+      function animationFun(ele, target) {
+        clearInterval(ele.timer);
+        ele.timer = setInterval(() => {
+          // 计算移动的速度
+          let step = (target - boxEle.offsetLeft) / 10;
+          //取整，为了正好达到目标值
+          step = step > 0 ? Math.ceil(step) : Math.floor(step);
+
+          if (ele.offsetLeft == target) {
+            clearInterval(ele.timer);
+          } else {
+            ele.style.left = ele.offsetLeft + step + "px";
+          }
+        }, 50);
+      }
+    </script>
+  </body>
+</html>

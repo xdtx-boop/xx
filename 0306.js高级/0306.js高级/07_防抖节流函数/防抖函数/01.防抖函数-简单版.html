@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>01.防抖函数</title>
+  </head>
+  <body>
+    <!-- 防抖函数 debounce -->
+    <input type="text" name="" id="" />
+
+    <script>
+      var int = document.querySelector("input");
+
+      function inputChange() {
+        // console.log(int.value);
+        console.log(this.value);
+      }
+      // 不加防抖函数，不断的输出
+      // int.addEventListener("keyup", inputChange);
+
+      //加入防抖函数，1秒钟输出一次
+      var intVal = debounce(inputChange, 1000);
+      // intVal防抖处理之后的回调函数
+      int.addEventListener("keyup", intVal);
+      // int.addEventListener("keyup", function(){});
+
+      //防抖函数
+      // function debounce(fn, delay) {
+      //   let timer; //初始定时器标识
+      //   let that;
+      //   return function () {
+      //     that = this;
+      //     clearTimeout(timer);
+      //     timer = setTimeout(function () {
+      //       fn.call(that);
+      //     }, delay);
+      //   };
+      // }
+
+      function debounce(fn, delay) {
+        let timer; //初始定时器标识
+        return function () {
+          clearTimeout(timer);
+          timer = setTimeout(() => {
+            fn.call(this);
+          }, delay);
+        };
+      }
+    </script>
+  </body>
+</html>

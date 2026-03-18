@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- 需求：
+    width>=1200px，背景色是：#ccc;
+    992px<=width<1200px,背景色：#f00
+    768px<=width<992px ,背景色：#0f0
+    width<768px,背景色：#00f
+   -->
+    <style>
+      /* 先判断屏幕属于哪种断点，再适配对应断点内的样式 */
+      /* 写法一：完整写法 */
+      @media screen and (min-width: 1200px) {
+        body {
+          background-color: #ccc;
+        }
+      }
+      /* 写法二：screen and省略*/
+      @media (min-width: 992px) and (max-width: 1200px) {
+        body {
+          background-color: #f00;
+        }
+      }
+      /* @media (min-width: 768px) and (max-width: 992px) {
+        body {
+          background-color: #0f0;
+        }
+      } */
+      @media (max-width: 768px) {
+        body {
+          background-color: #00f;
+        }
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="./768_992.css"
+      media="(min-width: 768px) and (max-width: 992px)"
+    />
+  </head>
+  <body></body>
+</html>

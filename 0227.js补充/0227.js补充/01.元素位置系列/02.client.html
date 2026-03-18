@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>client</title>
+    <style>
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        border: 10px solid orange;
+        padding: 20px;
+        margin: 100px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+    <script>
+      var box = document.querySelector(".box");
+      // 1、返回元素上边框大小
+      console.log(box.clientTop); //10
+      // 2、返回元素左边框大小
+      console.log(box.clientLeft); //10
+      // 3、返回自身的宽度，包括padding，内容区，不含边框
+      console.log(box.clientWidth); //140
+      // 4、返回自身的高度，包括padding，内容区，不含边框
+      console.log(box.clientHeight); //140
+    </script>
+  </body>
+</html>

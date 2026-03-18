@@ -1,0 +1,235 @@
+html {
+  font-size: 39px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  text-decoration: none;
+  border: none;
+  box-sizing: border-box;
+  color: black;
+}
+a:visited {
+  color: black;
+}
+a:visited:active {
+  color: black;
+}
+img {
+  vertical-align: middle;
+}
+.daohanglan {
+  position: fixed;
+  width: 10.0769rem;
+  height: 1.8974rem;
+  bottom: 0;
+  left: 0;
+  background-color: #fff;
+  z-index: 999;
+}
+.daohanglan .daohang {
+  width: 8.5385rem;
+  height: 1.1282rem;
+  display: flex;
+}
+.daohanglan .daohang a img {
+  width: 0.5385rem;
+  height: 0.5385rem;
+}
+.daohanglan .daohang a p {
+  /** 文本1 */
+  font-size: 0.2821rem;
+  font-weight: 300;
+  color: #40668f;
+  line-height: 0.3305rem;
+}
+.daohanglan img :first-child {
+  width: 0.5128rem;
+  height: 0.5128rem;
+}
+.daohanglan img :last-child {
+  width: 0.5128rem;
+  height: 0.5128rem;
+}
+.kj {
+  width: 10rem;
+  height: 21.641rem;
+}
+.bj {
+  width: 10rem;
+  height: 21.641rem;
+  background-image: url(../../img/矩形\ 2.png);
+  position: relative;
+  overflow: hidden;
+}
+.bj .hua {
+  position: absolute;
+  left: -1.1795rem;
+  top: -1.5641rem;
+  width: 4.8205rem;
+  height: 4.4615rem;
+  background-image: url(../../img/image.png.png);
+}
+.bj .hua2 {
+  position: absolute;
+  left: 4.0513rem;
+  top: 3.2821rem;
+  width: 5.6667rem;
+  height: 7.0256rem;
+  background-image: url(../../img/image.png（2）.png);
+}
+.bj .hua3 {
+  position: absolute;
+  left: 3.359rem;
+  top: 14.8974rem;
+  width: 2.1026rem;
+  height: 1.3077rem;
+  background-image: url(../../img/image.png（3）.png);
+}
+.bj .hua4 {
+  position: absolute;
+  left: -0.4872rem;
+  top: 20.3077rem;
+  width: 2.1026rem;
+  height: 1.3077rem;
+  background-image: url(../../img/image.png（3）.png);
+}
+.bj .hua5 {
+  position: absolute;
+  right: -1.75rem;
+  bottom: -1.7949rem;
+  width: 4.8205rem;
+  height: 4.4615rem;
+  background-image: url(../../img/image.png.png);
+}
+.bj .ren {
+  position: absolute;
+  left: 6.4103rem;
+  top: 13.2051rem;
+  width: 3.8718rem;
+  height: 5.0513rem;
+  background-image: url(../../img/image.png（5）.png);
+}
+.bj #zw {
+  width: 10rem;
+  height: 1.1823rem;
+}
+.bj .mmdl {
+  width: 9.3846rem;
+}
+.bj .mmdl a {
+  font: normal normal 700 0.4103rem/0.4808rem arial;
+  color: #f4f5f5;
+  display: flex;
+  justify-content: right;
+}
+.bj .mmdl a img {
+  width: 0.4359rem;
+  height: 0.4359rem;
+}
+.bj .zhu {
+  position: absolute;
+  top: 3.8974rem;
+  left: 0.7179rem;
+}
+.bj .zhu p:first-child {
+  width: 144px;
+  height: 1.0513rem;
+  /** 文本1 */
+  font-size: 0.9231rem;
+  font-weight: 400;
+  letter-spacing: 0rem;
+  line-height: 1.0449rem;
+  color: #ffffff;
+}
+.bj .zhu p:last-child {
+  margin-top: 0.3077rem;
+  width: 6.5641rem;
+  height: 0.4872rem;
+  color: #e5e5e5;
+  /** 文本1 */
+  font-size: 0.4103rem;
+  font-weight: 400;
+  letter-spacing: 0rem;
+  line-height: 0.4808rem;
+  text-align: left;
+  vertical-align: top;
+}
+.bj .dlmm {
+  position: absolute;
+  left: 0.6154rem;
+  top: 6.9231rem;
+}
+.bj .dlmm p {
+  /** 文本1 */
+  font-size: 0.4103rem;
+  font-weight: 500;
+  line-height: 0.4808rem;
+  color: #ffffff;
+  margin: 0.5897rem 0 0.359rem 0;
+}
+.bj .dlmm input {
+  padding: 0 0.3rem;
+  width: 8.7692rem;
+  border: 1px solid #e5e5e5 !important;
+  border-radius: 0.2564rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #333;
+  font-size: 0.4103rem;
+  pointer-events: auto;
+  height: 1.4359rem;
+}
+.bj .dlmm :focus {
+  border-color: #f40 !important;
+  outline: none;
+  box-shadow: 0 0 0.0769rem rgba(244, 64, 0, 0.3);
+}
+.bj .zhuce {
+  position: absolute;
+  left: 0.6154rem;
+  top: 17.2308rem;
+}
+.bj .zhuce button {
+  width: 8.7692rem;
+  height: 1.4359rem;
+  border-radius: 0.2051rem;
+  background: #2a6976;
+  border: 0.0256rem solid #ffffff;
+  color: #fff;
+  font-size: 0.4103rem;
+}
+.bj .zhuce label {
+  position: relative;
+  top: 0.3846rem;
+  width: 7.0256rem;
+  height: 0.4103rem;
+  font-size: 0.3077rem;
+  line-height: 0.4103rem;
+  color: #e5e5e5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bj .zhuce label input {
+  appearance: none;
+  width: 0.3077rem;
+  height: 0.3077rem;
+  line-height: 0.4103rem;
+  border: 1px solid #e5e5e5;
+  background-color: transparent;
+  vertical-align: middle;
+}
+.bj .zhuce label input:checked {
+  color: #fff;
+}
+.bj .zhuce label input:checked::after {
+  content: '✓';
+  display: block;
+  margin-top: -0.0513rem;
+  text-align: center;
+  font-size: 0.3077rem;
+}
+.bj .zhuce label a {
+  color: #2a6976;
+}

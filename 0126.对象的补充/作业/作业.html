@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 1：创建一个电脑对象，该对象有颜色，品牌，重量，看电影(方法)，
+    打游戏(方法)，关机，开机，敲代码。
+2：创建一个构造函数，包括：SID，姓名，年级，爱好（可传参数），
+    创建2个学生对象。 -->
+    <script>
+        //   /*  第一种方式new object创建函数对象
+        //   /*
+        //    第二种方式  使用函数声明来创建一个函数
+        //   /*
+        //     第三种方式 匿名函数  使用函数表达式来创建一个函数
+        //   // 第四种:箭头函数 (匿名函数的简写)
+        // 1、亲自new Object()
+        // let computer = new Object()
+        // computer.color = '颜色'
+        // computer.brand = "品牌"
+        // computer.weight = '重量'
+        // computer.method = new Function("console.log('0.电影\\n1.关机\\n2.开机\\n3.敲代码')")
+        // computer.method1= function method1(){
+        //     console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        // }
+        // console.log(computer);
+        // computer.method()
+        // computer.method1()
+        // 2、字面量{} ,底层会帮我们new Object()
+        // let computer = {
+        //     color: '颜色',
+        //     brand: '品牌',
+        //     weight: '重量',
+        //     method: method = function () {
+        //         console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        //     },
+        //     method1:method=()=>{
+        //         console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        //     }
+
+        // }
+        // console.log(computer)
+        // computer.method1()
+        // 3、工厂方式，创建多个对象
+        // function computer(color, brand, weight, method) {
+        //     let computer1 = new Object();
+        //     computer1.color = color;
+        //     computer1.brand = brand;
+        //     computer1.weight = weight;
+        //     computer1.method = method;
+        //     return computer1;
+        // }
+        // let method1 = new Function('console.log("0.电影\\n1.关机\\n2.开机\\n3.敲代码")')
+        // function method2() {
+        //     console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        // }
+        // var method3 = function () {
+        //     console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        // }
+        // var method4 = () => {
+        //     console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        // }
+        // let computer2 = computer('红色', '红旗', '2.3kg', method1)
+        // let computer3 = computer('蓝色', '红旗', '2.3kg', method2)
+        // let computer4 = computer('蓝色', '红旗', '2.3kg', method3)
+        // let computer5 = computer('蓝色', '红旗', '2.3kg', method4)
+        // console.log(computer2)
+        // console.log(computer3)
+        // console.log(computer4)
+        // console.log(computer5)
+        // computer5.method()
+        //   4、构造函数的方式
+        // function computer(color, brand, weight) {
+        //     this.color = color;
+        //     this.brand=brand;
+        //     this.weight=weight;
+        // }
+        // method1=new Function('console.log("0.电影\\n1.关机\\n2.开机\\n3.敲代码")')
+        // computer.prototype.method01=method1
+        // function method2(){
+        //     console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        // }
+        // computer.prototype.method02=method2
+        // method3=function(){
+        //     console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        // }
+        // computer.prototype.method03=method3
+        // method4=()=>{
+        //     console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        // }
+        // computer.prototype.method04=method4
+        // let name=new computer('红色', '红旗', '2.3kg')
+        // console.log(name)
+        // name.method04()
+        //   5、es6创建类的方式
+
+        // class computer{
+        //     constructor(color,brand,weight){
+        //         this.color=color
+        //         this.brand=brand
+        //         this.weight=weight
+        //     }
+        //     method(){
+        //         console.log('0.电影\n1.关机\n2.开机\n3.敲代码')
+        //     }
+        // }
+        // let name=new computer('红色', '红旗', '2.3kg')
+        // console.log(name)
+        // name.method()
+
+
+        // 2：创建一个构造函数，包括：SID，姓名，年级，爱好（可传参数），
+        // 创建2个学生对象。 -->
+
+        // 1、亲自new Object()
+        // let student = new Object()
+        // student.SID = 'SID'
+        // student.name = 'name'
+        // student.grade = 'grade'
+        // student.hobby = 'hobby'
+        // let student1 = new Object()
+        // student1.SID = 'SID'
+        // student1.name = 'name'
+        // student1.grade = 'grade'
+        // student1.hobby = 'hobby'
+        // console.log(student)
+        // console.log(student1)
+
+        // 2、字面量{} ,底层会帮我们new Object()
+
+        // let student = {
+        //     SID:'SID',
+        //     name:'name',
+        //     grade:'grade',
+        //     hobby01:new Function('console.log("唱")')
+        // }
+        // console.log(student)
+        // student.hobby01()
+
+        // 3、工厂方式，创建多个对象
+        // function student(SID, name, grade, hobby) {
+        //     let student0 = new Object();
+        //     student0.SID = SID;
+        //     student0.name = name;
+        //     student0.grade = grade;
+        //     student0.hobby = hobby;
+        //     return student0
+        // }
+        // let student1 = student(123, '张三', '一年级', '打篮球')
+        // let student2 = student(123, '张三', '一年级', '打篮球')
+        // console.log(student1)
+        // console.log(student2)
+        //   4、构造函数的方式
+        // function Student(SID, name, grade, hobby) {
+        //     this.SID = SID
+        //     this.name = name
+        //     this.grade = grade
+        //     this.hobby = hobby
+        // }
+        // let student1 = new Student(123, '张三', '一年级', '打篮球')
+        // let student2 = new Student(23, '张三', '一年级', '打篮球')
+        // console.log(student1)
+        // console.log(student2)
+        //   5、es6创建类的方式
+        // class student {
+        //     constructor(SID, name, grade, hobby) {
+        //         this.SID = SID
+        //         this.name = name
+        //         this.grade = grade
+        //         this.hobby = hobby
+        //     }
+        // }
+        // let student1 = new student(123, '张三', '一年级', '打篮球')
+        // let student2 = new student(23, '张三', '一年级', '打篮球')
+        // console.log(new student(123, '张三', '一年级', '打篮球'))
+        // console.log(student2)
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

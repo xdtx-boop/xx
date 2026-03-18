@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AJAX GET 请求</title>
+    <style>
+      #result {
+        width: 200px;
+        height: 100px;
+        border: solid 1px #90b;
+      }
+    </style>
+  </head>
+  <body>
+    <button>点击发送请求</button>
+    <div id="result"></div>
+
+    <script>
+      //获取button元素
+      const btn = document.querySelector("button");
+      const result = document.getElementById("result");
+      btn.addEventListener("click", () => {
+        // 请求数据(原生ajax)
+        // 1、拿到请求的实例对象
+        const xhr = new XMLHttpRequest();
+        //设置响应体数据的类型  响应数据会进行json数据转换
+        xhr.responseType = "json";
+        // 2、设置请求方式，以及请求路径
+        xhr.open("GET", "http://localhost:3000/users");
+        // 3、发送
+        xhr.send();
+        // 4、监听服务器返回的事件回调
+        // on   当....时候
+        // readystate 是 xhr 对象中的属性, 表示状态 0 1 2 3 4
+        // 0 表示初始化，1表示open()发送完毕 2 表示send()发送完毕  3 服务端返回部分结果  4 服务端返回所有的结果
+        // change  改变
+        xhr.onreadystatechange = function () {
+          // 当服务端返回所有数据时
+          if (xhr.readyState == 4) {
+            if (xhr.status >= 200 && xhr.status < 300) {
+              // result.innerHTML = xhr.response;
+              // 手动转
+              // let res=JSON.parse(xhr.response)
+              console.log(xhr.response);
+            }
+          }
+        };
+      });
+    </script>
+  </body>
+</html>

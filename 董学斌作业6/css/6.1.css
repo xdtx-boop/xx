@@ -1,0 +1,44 @@
+@import url(./q/q.css);
+
+div {
+    width: 470px;
+    height: 420px;
+    background-color: #CAECFC;
+}
+
+h1 {
+    font: 600 30px arial;
+    color: blue;
+    word-spacing: 1em;
+    text-shadow: 1px 2px 1px #4C595C;
+    text-align: center;
+}
+
+#h1 {
+    color: #887F7E;
+    font-size: 20px;
+}
+
+p {
+    font: 450 18px arial;
+}
+
+p~p {
+    margin-top: 30px;
+}
+
+#p1::first-letter {
+    font: 600 25px arial;
+    color: #662BE5;
+    text-shadow: 2px 2px 0 #BDC8CC;
+}
+
+p>span {
+    font: italic 35px arial;
+    color: #4768EC;
+}
+
+#p2 {
+    color: green;
+    text-decoration: underline;
+}

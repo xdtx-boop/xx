@@ -1,0 +1,49 @@
+@import url(./3.css);
+
+.main {
+    width: 1260px;
+}
+
+.kuang {
+    width: 300px;
+    height: 350px;
+    border: 1px gray solid;
+    float: left;
+    margin: 10px;
+}
+
+.img {
+    width: 300px;
+    height: 200px;
+    background: url(../img/img/img1.jpg) no-repeat 0 0/300px 200px;
+}
+
+.img .zi {
+    width: 150px;
+    height: 75px;
+    background-color: rgba(0, 0, 0, .7);
+    margin: 0 auto;
+    position: relative;
+    top: 125px;
+    text-align: center;
+}
+
+.img .zi span {
+    display: block;
+    font: normal normal 700 30px/1.5em arial;
+    color: #fff;
+}
+
+.img .zi span+span {
+    font: normal normal 500 20px/1.3em arial;
+    color: yellow;
+}
+
+.kuang p {
+    padding-left: 20px;
+}
+
+.kuang p+p {
+    font: normal normal 700 20px/1.6em arial;
+    color: orange;
+}

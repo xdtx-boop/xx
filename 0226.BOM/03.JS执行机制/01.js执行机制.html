@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>01.js执行机制</title>
+  </head>
+  <body>
+    <button id="btn">点击</button>
+    <script>
+      var btn = document.querySelector("button");
+
+      btn.onclick = function () {
+        console.log("我是点击事件");
+      };
+      var setTimeoutCallBack = function () {
+        console.log("我是定时器回调");
+      };
+      console.log("我是同步任务1");
+
+      for (let i = 0; i < 100000; i++) {
+        console.log(111);
+      }
+
+      setTimeout(setTimeoutCallBack, 0);
+
+      console.log("我是同步任务2");
+    </script>
+  </body>
+</html>

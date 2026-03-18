@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>对象方法扩展</title>
+  </head>
+  <body>
+    <script>
+      //1. Object.is 判断两个值是否完全相等
+
+      //2. Object.assign 对象的合并
+      const obj1 = {
+        name: "tom",
+        age: 18,
+      };
+      const obj2 = {
+        name: "bob",
+        age: 28,
+        sex: "男",
+      };
+      // console.log({ ...obj1, ...obj2 });
+
+      console.log(Object.assign(obj2, obj1));
+
+      //3. Object.setPrototypeOf 设置原型对象
+      //Object.getPrototypeof  获取原型
+      // const school = {
+      //   name: "bdqn",
+      // };
+      // const cities = {
+      //   xiaoqu: ["安徽", "北京", "上海"],
+      // };
+      // // 设置原型
+      // Object.setPrototypeOf(school, cities);
+      // // 获取原型
+      // Object.getPrototypeOf(school);
+      // console.log(school);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 
+      >  大于号
+      >= 大于等于
+      <   小于号
+      <=  小于等于
+      注意：对于非数值的情况
+        -对于非数值的进行比较时，会将其转换为数字然后再比较
+        -如果符号两侧的值，都是字符串时，不会将其转换为数字比较，
+        而会分别比较字符串的Unicode编码
+      
+      
+      */
+
+      var result = 5 > 10;
+
+      result = 5 > 4;
+      result = 5 >= 5; //
+      // console.log(result);
+      // 1、如果关系运算符两侧是非数值比对，会先转成数值，再比较
+      // console.log(1>true);//
+      // console.log(1>=true);//
+      // console.log(1 > "0");
+      // console.log(10 > null);
+      // console.log(true > false);
+      // console.log(1 > undefined);
+      //2、如果关系运算符两侧都是字符串，实际是按unicode编码顺序进行比较的
+      // 如果比较的多位字符，一位一位比，如果后面没有了，就不必了
+      // console.log("1" < "5");
+      // console.log("a"<"b");//
+      // console.log("abc" < "b"); //
+      //所以可以借用它来对英文进行排序，比较中文时没有意义
+      console.log("11"<"5");//
+
+      //如果比较的两个字符串型的数字，可能会得到不可预期的结果
+      //注意：在比较两个字符串型的数字时，一定一定要转型
+
+      console.log("11" < +"5");
+    </script>
+  </head>
+  <body></body>
+</html>

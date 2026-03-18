@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 
+      1、continue关键字
+        定义：可以用来跳过当次循环，默认只会对离他最近的循环起作用
+        需求：说出以下输出结果
+     
+        
+      2、break关键字
+        定义：可以用来退出循环语句；会立即终止离他最近的那个循环语句
+        例子：以下结果是什么
+        for (var i = 0; i < 5; i++) {
+          console.log("@外层循环" + i);
+          for (var j = 0; j < 5; j++) {
+            break; //只会结束离他最近的内层循环
+            console.log("内层循环" + j);
+          }
+        }
+      3、结束指定循环
+            定义：可以为循环语句创建一个标签名，来标识当前的循环；
+            语法：标签名:循环语句
+                  break 标签名，结束指定的循环
+            例子：说出以下加过
+      */
+      // 输出1-100之间的数，除了10，20，30```100
+      // for (var i = 1; i <= 100; i++) {
+      //   if (i % 10==0) {
+      //     continue;//跳过本次循环，继续下一次循环
+      //   }
+      //   console.log(i);
+      // }
+
+      outer: for (var i = 0; i < 5; i++) {
+        console.log("@外层循环" + i);
+        for (var j = 0; j < 5; j++) {
+          if (j == 2) {
+            break outer;//指定结束外层循环，默认结束离它最近的循环
+          }
+          console.log("内层循环" + j);
+        }
+      }
+    </script>
+  </head>
+
+  <body></body>
+</html>

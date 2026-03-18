@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>01.offset属性</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .box {
+        width: 200px;
+        height: 200px;
+        border: 1px solid red;
+        margin: 50px auto;
+        position: relative;
+        padding: 10px;
+      }
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: orange;
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: auto;
+      }
+      .box2 {
+        width: 50px;
+        height: 50px;
+        background-color: red;
+        border: 10px solid green;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <div class="box1"></div>
+    </div>
+    <div class="box2"></div>
+    <script>
+      var box = document.querySelector(".box");
+      var box1 = document.querySelector(".box1");
+      var box2 = document.querySelector(".box2");
+      // 一、 通过offset获取值
+      // 1、获取该元素带有定位的父级元素，如果父级没有定位，则返回body
+      console.log(box1.offsetParent, "offsetParent");
+      // 2、返回元素相对于定位父元素上方的偏移量
+      console.log(box1.offsetTop, "offsetTop");
+      // 3、返回元素相对于定位父元素左方的偏移量
+      console.log(box1.offsetLeft, "offsetLeft");
+      // 4、返回自身的宽度（包括内容区，边框，padding）
+      console.log(box.offsetWidth, "offsetWidth");
+      // 5、返回自身的高度（包括内容区，边框，padding）
+      console.log(box.offsetHeight, "offsetHeight");
+
+      box.addEventListener("click", (e) => {
+        console.log(e.offsetX, e.offsetY);
+      });
+      console.log(box2.style.width);
+    </script>
+  </body>
+</html>

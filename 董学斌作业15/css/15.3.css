@@ -1,0 +1,79 @@
+@import url(./z/15.z.css);
+
+.d {
+    margin: 50px;
+    position: relative;
+}
+
+.d div {
+    width: 400px;
+    height: 200px;
+    overflow: hidden;
+    position: absolute;
+    border: 10px #fff solid;
+}
+
+
+img {
+    width: 400px;
+    height: 200px;
+}
+
+.d div:nth-last-of-type(1) {
+    left: 450px;
+    top: 125px;
+    transform: rotate(45deg);
+}
+
+.d div:nth-last-of-type(2) {
+    left: 420px;
+    top: 425px;
+    transform: rotate(145deg);
+}
+
+.d div:nth-last-of-type(3) {
+    left: 400px;
+    top: 345px;
+    transform: rotate(-45deg);
+}
+
+.d div:nth-last-of-type(4) {
+    left: 300px;
+    top: 225px;
+}
+
+.d div:nth-last-of-type(5) {
+    left: 290px;
+    top: 185px;
+    transform: rotate(245deg);
+}
+
+
+.d div:nth-last-of-type(1):hover img {
+    z-index: 1000;
+    transform: scale(2)
+}
+
+.d div:nth-last-of-type(2):hover img {
+    z-index: 1000;
+    transform: scale(2)
+}
+
+.d div:nth-last-of-type(3):hover img {
+    z-index: 1000;
+    transform: scale(2)
+}
+
+.d div:nth-last-of-type(4):hover img {
+    z-index: 1000;
+    transform: scale(2)
+}
+
+.d div:nth-last-of-type(5):hover img {
+
+    transform: scale(2)
+}
+
+.d div:hover {
+    z-index: 1000;
+}

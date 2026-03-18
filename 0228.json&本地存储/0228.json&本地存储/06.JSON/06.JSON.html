@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <script type="text/javascript">
+      //创建一个JSON对象
+      // let j1="{'name':'jack','age':18}"
+      // let j2="[1,'hello',null,{},[]]"
+
+      /* 将JSON字符串转换为JS中的对象
+        在JS中，为我们提供了一个工具类，就叫JSON
+   这个对象可以帮助我们将一个JSON转换为JS对象，也可以将一个JS对象转换为JSON
+			 */
+
+      // 1、json --> js对象
+      //  JSON.parse()
+      // 	- 可以将以JSON字符串转换为js对象
+      // 	- 它需要一个JSON字符串作为参数会将该字符串转换为JS对象并返回
+
+      // var json = '{"name":"孙悟空","age":18,"gender":"男"}';
+      // let jsData = JSON.parse(json);
+      // console.log(jsData.name);
+
+      /*
+			 2、 JS对象 ---> JSON
+			  	JSON.stringify()
+			 		- 可以将一个JS对象转换为JSON字符串
+			  		- 需要一个js对象作为参数，会返回一个JSON字符串
+			 */
+      var obj3 = { name: "猪八戒", age: 28, gender: "男" };
+      let j3 = JSON.stringify(obj3);
+      console.log(j3);
+      
+    </script>
+  </head>
+  <body></body>
+</html>

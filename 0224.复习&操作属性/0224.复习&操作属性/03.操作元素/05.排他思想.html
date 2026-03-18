@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>排他思想</title>
+  </head>
+  <body>
+    <!-- 需求：给当前点击的按钮，添加背景色 -->
+    <button>按钮1</button>
+    <button>按钮2</button>
+    <button>按钮3</button>
+    <button>按钮4</button>
+    <script>
+      //1、获取到所有的按钮
+      let btnsEle = document.querySelectorAll("button");
+      //2、通过循环，给所有的按钮绑定点击事件，处理函数
+      for (let i = 0; i < btnsEle.length; i++) {
+        //let 有块级作用域
+        // for (var i = 0; i < btnsEle.length; i++) {
+        //var没有块级作用域
+        //拿到每一个按钮
+        // 给每一个按钮绑定点击事件，是异步任务
+        btnsEle[i].addEventListener("click", function () {
+          // 排他思想：所有样式都清空，只给你选中的设置样式
+          for (let j = 0; j < btnsEle.length; j++) {
+            // 拿到每个按钮，让每个按钮的颜色为空
+            btnsEle[j].style.backgroundColor = "";
+          }
+
+          // btnsEle[i].style.backgroundColor = "#f00";
+          this.style.backgroundColor = "#f00";
+        });
+      }
+      //2.1、清除所有按钮的背景色
+      //2.2、选中当前元素可以用this,也可以用 btns[i]，如果用 btns[i]注意外层for，let,var的区别
+    </script>
+  </body>
+</html>

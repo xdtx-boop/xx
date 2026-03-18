@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <style type="text/css">
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      #outer {
+        width: 500px;
+        margin: 50px auto;
+        padding: 10px;
+        text-align: center;
+      }
+    </style>
+
+    <script type="text/javascript">
+      window.onload = function () {
+        // 需求1 点击按钮切换图片
+        const im = document.querySelector("img"),
+          a1 = document.getElementById("prev"),
+          b1 = document.getElementById("next"),
+          p1 = document.querySelector("p"),
+          c = ["img/1.jpg", "img/2.jpg", "img/3.jpg", "img/4.jpg", "img/5.jpg"];
+        p1.textContent = `一共5张图片，当前是第1张图片`;
+        var a = 0;
+        function ab(ac) {
+          im.src = c[ac];
+          p1.textContent = `一共5张图片，当前是第${ac + 1}张图片`;
+        }
+        a1.addEventListener("click", () => {
+          a -= 1;
+          if (a == -1) {
+            a = 4;
+          }
+          ac = a % 5;
+          ab(ac);
+        });
+        b1.addEventListener("click", () => {
+          a += 1;
+          ac = a % 5;
+          ab(ac);
+        });
+        // 需求2  切换图片时，提示文字信息
+      };
+    </script>
+  </head>
+  <body>
+    <div id="outer">
+      <p id="info">一共xxx张图片，当前是第xx张图片</p>
+
+      <img src="img/1.jpg" alt="冰棍" />
+
+      <button id="prev">上一张</button>
+      <button id="next">下一张</button>
+    </div>
+  </body>
+</html>

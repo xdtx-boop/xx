@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>07.键盘事件</title>
+  </head>
+  <body>
+    <input type="text" />
+    <script>
+      var int = document.querySelector("input");
+      document.onkeydown = function (e) {
+        // console.log(e.keyCode);
+        // console.log(e.key);
+        if (e.key == "Enter") {
+          console.log(int.value);
+          
+        }
+      };
+      //需求： 使文本框不能输入数字
+      var int = document.querySelector("input");
+      // int.onkeydown = function (e) {
+      //   if (e.keyCode >= 48 && e.keyCode <= 57) {
+      //     /* 在文本框输入内容，属于keyCode的默认行为
+      //   return false则会取消默认行为 */
+      //     return false;
+      //   }
+      // };
+    </script>
+  </body>
+</html>

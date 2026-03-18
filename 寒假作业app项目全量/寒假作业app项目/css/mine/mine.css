@@ -1,0 +1,212 @@
+.printarea {
+  width: 95%;
+  margin: 0 auto;
+}
+header {
+  position: fixed;
+  width: 100%;
+  z-index: 1;
+  padding: 0.15rem 0;
+}
+header nav {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav img {
+  height: 0.6rem;
+  vertical-align: middle;
+}
+header nav div {
+  height: 0.6rem;
+  width: 70%;
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 0 0.2rem;
+  border: 0.005rem solid rgba(0, 0, 0, 0.2);
+  border-radius: 0.4rem;
+}
+header nav div img {
+  height: 70%;
+}
+header nav div input {
+  height: 100%;
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 0.3rem;
+  background-color: transparent;
+  color: #b0b0b0;
+}
+main {
+  padding: 0 0rem 1.2rem;
+}
+main > div:nth-child(3) {
+  background-color: #F1F1F1;
+  height: 0.1rem;
+}
+main .user {
+  height: 4rem;
+  background: linear-gradient(to right, #FE5D3E, #FF2C78);
+  font-size: 0.3rem;
+}
+main .user::before {
+  content: '';
+  display: table;
+}
+main .user > div {
+  width: 95%;
+  margin: 0 auto;
+  height: 70%;
+  margin-top: 0.9rem;
+  border-radius: 0.2rem;
+}
+main .user > div .top {
+  padding: 0.3rem 0.2rem;
+  background-color: white;
+  height: 70%;
+  display: flex;
+  border-radius: 0.2rem;
+  transform: translate(0, 0.1rem);
+}
+main .user > div .top > div:first-child img {
+  height: 100%;
+  border-radius: 0.2rem;
+  vertical-align: middle;
+}
+main .user > div .top > div:last-child {
+  margin-left: 0.2rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+main .user > div .top > div:last-child ol {
+  display: flex;
+}
+main .user > div .top > div:last-child ol li {
+  margin-right: 0.6rem;
+  text-align: center;
+}
+main .user > div .bottom {
+  background-color: #2B2C2B;
+  height: 30%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 0.2rem;
+  border-radius: 0 0 0.2rem 0.2rem;
+  font-size: 0.3rem;
+  color: #C7B88B;
+}
+main .user > div .bottom div {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+main .user > div .bottom div img {
+  height: 50%;
+}
+main .order {
+  width: 95%;
+  margin: 0 auto;
+}
+main .order .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.3rem;
+  padding: 0.2rem 0;
+}
+main .order .top > span {
+  font-weight: bold;
+}
+main .order .top div {
+  display: flex;
+  align-items: center;
+}
+main .order .top div span {
+  margin-right: 0.05rem;
+  color: rgba(0, 0, 0, 0.5);
+}
+main .order .top div img {
+  vertical-align: middle;
+  height: 0.6rem;
+  transform: rotate(180deg);
+}
+main .order .bottom {
+  display: flex;
+  padding: 0.2rem 0;
+}
+main .order .bottom li {
+  width: 25%;
+  text-align: center;
+  font-size: 0.25rem;
+}
+main .order .bottom li img {
+  vertical-align: middle;
+  width: 30%;
+}
+main .order .bottom li p {
+  margin-top: 0.1rem;
+}
+main .function ol {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0.2rem 0;
+}
+main .function ol li {
+  width: 20%;
+  font-size: 0.25rem;
+  text-align: center;
+  margin: 0.2rem 0;
+}
+main .function ol li p {
+  margin-top: 0.1rem;
+}
+main .function ol li img {
+  width: 30%;
+  vertical-align: middle;
+}
+main .yourlove h2 img {
+  width: 100%;
+}
+main .yourlove ol {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+main .yourlove ol li {
+  width: 46%;
+  font-size: 0.25rem;
+  margin-top: 0.25rem;
+}
+main .yourlove ol li:nth-child(1),
+main .yourlove ol li:nth-child(2) {
+  margin-top: 0;
+}
+main .yourlove ol li div:first-child img {
+  width: 100%;
+}
+main .yourlove ol li div:last-child {
+  display: flex;
+  justify-content: space-between;
+}
+main .yourlove ol li div:last-child span:first-child {
+  color: #EB4649;
+}
+main .yourlove ol li div:last-child span:first-child del {
+  font-size: 0.2rem;
+  color: #b0b0b0;
+}
+main .yourlove ol li div:last-child span:last-child {
+  font-size: 0.2rem;
+  color: #b0b0b0;
+}

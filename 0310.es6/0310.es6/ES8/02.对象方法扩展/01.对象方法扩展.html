@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ES8 对象方法扩展</title>
+  </head>
+  <body>
+    <script>
+      //声明对象
+      // const school = {
+      //   name: "bdqn",
+      //   cities: ["北京", "上海", "深圳"],
+      //   xueke: ["前端", "Java", "大数据", "测试"],
+      // };
+
+      //获取对象所有的键  Object.keys(obj)
+      //获取对象所有的值  Object.values(obj)
+      //entries  返回的是一个数组，数组里放一组组数组，里面是键，值
+      //Object.entries(obj)
+      // console.log(Object.entries(school),'entries');
+      //有了上面的entries结果，方便创建 Map
+      // const m = new Map(Object.entries(school));
+      // console.log(m,'map');
+
+      //对象属性的描述对象
+      // console.log(Object.getOwnPropertyDescriptors(school), "111");
+
+      //  可以对对象深层次的克隆
+      // let obj={
+      //   name:'jack'
+      // }
+
+      const obj = Object.create(null, {
+        name: {
+          //设置值
+          value: "jack",
+          //属性特性
+          writable: false, //是否可写
+          configurable: false, //是否可以删除
+          enumerable: false, //是否可以遍历
+        },
+        age: {
+          value: 18,
+          writable: true,
+          configurable: true,
+          enumerable: true,
+        },
+      });
+      // obj.name = "tom";
+      // obj.age=28
+      // delete obj.name;
+      // delete obj.age
+      // console.log(obj, "obj");
+      for (const key in obj) {
+        console.log(key);
+      }
+    </script>
+  </body>
+</html>

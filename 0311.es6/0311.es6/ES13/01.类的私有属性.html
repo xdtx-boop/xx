@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>私有属性</title>
+  </head>
+  <body>
+    <script>
+      class Person {
+        // 先定义实例属性初始化
+        name;
+        age;
+        // 私有属性，只能在类内部用，外部无法访问
+        #weigth;
+        // 静态属性，只能是类本身用，实例对象无法使用
+        static heigth = "168cm";
+        // 构造函数中赋值
+        constructor(name, age, weigth) {
+          this.name = name;
+          this.age = age;
+          this.#weigth = weigth;
+        }
+        say() {
+          console.log(
+            `我叫${this.name},我今年${this.age},我的体重${this.#weigth}，我的身高${Person.heigth}`,
+          );
+        }
+      }
+
+      //实例化
+      const girl = new Person("晓红", 18, "45kg");
+      console.log(girl);
+      girl.say();
+      // console.log(Person.heigth);
+      // console.log(girl.#weigth);//报错，私有属性外部无法直接访问
+    </script>
+  </body>
+</html>

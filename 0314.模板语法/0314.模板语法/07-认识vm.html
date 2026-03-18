@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>认识vm</title>
+    <!-- 安装Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <h1>{{msg}}</h1>
+    </div>
+    <script>
+      let dataObj = {
+        msg: "Hello Vue!",
+      };
+
+      const vm = new Vue({
+        el: "#app",
+        data: dataObj,
+      });
+
+      // 按说msg是dataObj对象的属性。
+      console.log("dataObj的msg", dataObj.msg);
+
+      // msg属性也可以通过vm来访问呢？
+      // 这是因为Vue框架底层使用了数据代理机制。
+      // 要想搞明白数据代理机制，必须有一个基础知识点要学会：Object.defineProperty()。
+      console.log("vm的msg", vm.msg);
+    </script>
+  </body>
+</html>
+

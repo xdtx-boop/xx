@@ -1,0 +1,23 @@
+// @_每次调用arrows的时候，都调用它
+.arrows(@_,@w,@C){
+    width: 0;
+    height: 0;
+    border-style:solid; 
+}
+// 参数一：匹配的名字
+.arrows(Top,@w,@C){
+    border-color: @C transparent transparent transparent;
+    border-width:@w;
+}
+.arrows(Right,@w,@C){
+    border-color:  transparent transparent transparent @C;
+    border-width:@w;
+}
+.arrows(Bottom,@w,@C){
+    border-color: transparent transparent  @C transparent;
+    border-width:@w;
+}
+.arrows(Left,@w,@C){
+    border-color: transparent  @C transparent transparent;
+    border-width:@w;
+}

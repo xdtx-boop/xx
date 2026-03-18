@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 
+        复合选择器
+          交集选择器
+            语法：选择器1选择器2选择器3····{}
+            作用：选中 同时符合选择器1及选择器2的结构
+            注意：1、如果选择器中有标签选择器，标签选择器必须放在第一位
+            2、选择器优先级是合并计算
+
+          并集选择器（群组选择器）
+            语法：选择器1,选择器2,选择器3····{
+            }
+            作用：同时选中选择器1，选择器2···对应的结构
+            注意：1、选择器优先级是分别计算的
+      
+      */
+      /* 需求一：将class为red的诗句变为红色，同时将class为red的div字体变为24px */
+      .red {
+        color: red;
+      }
+      /* #red2{
+        font-size: 24px;
+      } */
+      /* .red1 {
+        font-size: 30px;
+      } */
+      /* 交集选择器 */
+      /* div.red {
+        font-size: 24px;
+      } */
+
+      /* 需求二：将h1,h3字体颜色变为橘黄色*/
+      #title1,
+      .title2 {
+        color: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="title1">满江红·写怀</h1>
+    <h3 class="title2">岳飞·宋</h3>
+    <p class="red">怒发冲冠，凭栏处、潇潇雨歇。</p>
+    <div class="red red1" id="red2">抬望眼，仰天长啸，壮怀激烈。</div>
+    <div id="red4">三十功名尘与土，八千里路云和月。</div>
+    <p class="p2">莫等闲，白了少年头，空悲切！</p>
+    <p>靖康耻，犹未雪。臣子恨，何时灭！</p>
+    <p>驾长车，踏破贺兰山缺。</p>
+    <p>壮志饥餐胡虏肉，笑谈渴饮匈奴血。</p>
+    <p>待从头、收拾旧山河，朝天阙。</p>
+  </body>
+</html>

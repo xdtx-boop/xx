@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Object.prototype.toString.call(1)</title>
+  </head>
+  <body>
+    <script>
+      var obj = {
+        name: "dawn",
+        age: 21,
+      };
+      var fn = function () {
+        console.log("我是 function 类型");
+      };
+      console.log(Object.prototype.toString.call(1)); // [object Number]
+      console.log(Object.prototype.toString.call("Hello tomorrow")); // [object String ]
+      console.log(Object.prototype.toString.call(true)); // [object Boolean]
+      console.log(Object.prototype.toString.call(undefined)); // [object Undefined]
+      console.log(Object.prototype.toString.call(fn)); // [object Function]
+      console.log(Object.prototype.toString.call(new Date())); // [object Date]
+      console.log(Object.prototype.toString.call(null)); // [object Null]
+      console.log(Object.prototype.toString.call([1, 2, 3])); // [object Array]
+      console.log(Object.prototype.toString.call(obj)); // [object Object]
+    </script>
+  </body>
+</html>

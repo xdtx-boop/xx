@@ -1,0 +1,66 @@
+@import url(./9css/9.css);
+
+header {
+    margin: 50px 0 0 50px;
+}
+
+#u1 {
+    background-color: #F4F6F8;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    width: 900px;
+    border-radius: 20px;
+}
+
+#u1>li {
+    float: left;
+    width: 150px;
+    text-align: center;
+    border-right: 1px black solid;
+    line-height: 100px;
+}
+
+#l1 {
+    border: none;
+}
+
+a {
+    font: normal normal 500 22px/1em arial;
+    margin: 0 20px 0 20px;
+}
+
+.a1 {
+    color: #FF0B3E;
+}
+
+#a5 {
+    color: greenyellow;
+}
+
+#a6 {
+    color: black;
+}
+
+#u2 {
+    background-color: #F4F6F8;
+    height: 300px;
+    width: 200px;
+    border-radius: 20px;
+    display: none;
+
+}
+
+li:hover {
+
+    background-color: gray;
+}
+
+#u1:has(#ll1:hover)~#u2 {
+    display: block;
+}
+
+header:has(#u2:hover) #u2 {
+    display: block;
+}

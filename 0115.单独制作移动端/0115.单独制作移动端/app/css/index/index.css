@@ -1,0 +1,57 @@
+@import url(../common/reset.css);
+
+* {
+    box-sizing: border-box;
+}
+/* 头部样式 */
+.myheader {
+    width: 100%;
+    height: 1.3067rem;
+    padding: 0 .4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.myheader>h1 {
+    font-size: .4267rem;
+    color: rgba(51, 51, 51, 1);
+    font-weight: 700;
+}
+
+.search {
+    width: .48rem;
+    height: .48rem;
+}
+
+.search>img {
+    width: 100%;
+    height: 100%;
+}
+/* 轮播图样式 */
+.swiper {
+    width: 10rem;
+}
+
+.swiper>img {
+    width: 100%;
+}
+/* 金刚区样式 */
+.fastNav{
+    margin:.2667rem ;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.fastNav>li{
+    width: 20%;
+    text-align: center;
+}
+.fastNav>li>img{
+    width: 1.1467rem;
+}
+.fastNav>li>p{
+    font-size: .32rem;
+    color: rgba(51, 51, 51, 1);
+    margin: .2667rem 0 .3733rem 0;
+}

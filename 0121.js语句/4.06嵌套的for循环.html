@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script>
+      /* 嵌套for循环
+      语法结构：
+      for（外层的初始表达式；外层的条件表达式；外层的操作表达式）{
+          for(里层的初始表达式；里层的条件表达式；里层的操作表达式){
+            执行语句
+          }
+      }
+      执行思路：
+        1、可以把里面的循环看作是外层循环的语句
+        2、外层循环循环一次，里面的循环执行全部
+      */
+      // for (let i = 0; i < 5; i++) {
+      //   console.log("外层循环", i);
+      //   for (let j = 0; j < 5; j++) {
+      //     console.log("内层循环", j);
+      //   }
+      // }
+
+      // 课程练习：
+      /*
+
+        通过程序，在页面中输出如下的图形：
+        *****
+        *****
+        *****
+        *****
+
+        *       1  <1  i=0
+        **      2  <2  i=1
+        ***     3  <3  i=2
+        ****    4  <4  i=3
+        *****   5  <5  i=4
+
+        *****   1  j<5(5-0)  i=0
+        ****    2  j<4(5-1)  i=1
+        ***     3  j<3(5-2)  i=2
+        **      4  j<2(5-3)  i=3
+        *       5  j<1(5-4)  i=4
+
+       */
+
+      //向body中输出一个内容
+      //  document.write("*****<br/>")
+      // let res = "";
+      // for (let i = 0; i < 5; i++) {
+      //   let str = ``;
+      //   for (let j = 0; j < 5; j++) {
+      //     str += "*";
+      //   }
+      //   res = res + str + "\n";
+      // }
+      // console.log(res);
+
+      // for (let i = 1; i <= 5; i++) {
+      //   let str = "";
+      //   for (let j = 0; j < i; j++) {
+      //     str += "*";
+      //   }
+      //   console.log(str);
+      // }
+      // for (let i = 5; i >= 1; i--) {
+      //   let str = "";
+      //   for (let j = 0; j < i; j++) {
+      //     str += "*";
+      //   }
+      //   console.log(str);
+      // }
+
+      // for (let i = 1; i <= 5; i++) {
+      //   let str = "";
+      //   for (let j = 0; j <= 5 - i; j++) {
+      //     str += "*";
+      //   }
+      //   console.log(str);
+      // }
+      for (let i = 1; i <= 9; i++) {
+        for (let j = 1; j <= i; j++) {
+          document.write(`${j}x${i}=${j * i} &nbsp;&nbsp;`);
+        }
+        document.writeln('<br/>')
+      }
+
+      /*
+        在循环的内部再创建一个循环，用来控制图形的宽度
+        目前我们的外部for循环执行一次， 内部的就会执行5次
+        内层循环可以用来决定图形的宽度，执行几次图形的宽度就是多少
+      */
+    </script>
+  </head>
+
+  <body></body>
+</html>

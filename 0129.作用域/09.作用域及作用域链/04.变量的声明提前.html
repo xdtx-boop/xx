@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- 预解析   
+（1）、JS代码是由浏览器中的JS解析器来执行的，
+JS解析器在运行JS代码的时候分为两步：先预解析再代码执行
+预解析：js引擎会把js里面所有的var 还有function提升到当前作用域的最前面
+代码执行：按照代码书写的顺序从上往下执行
+（2）、预解析分为变量预解析（变量提升）和函数预解析（函数提升）
+    - 变量提升    就是把所有var的变量声明提升到当前的作用域最前面，不提升赋值操作
+    - 函数提升    就是把所有的函数声明提升到当前作用域最前面，不调用函数
+     -->
+
+    <script>
+      // 实际解析的顺序
+      // var a;
+      // function fun() {
+      //   console.log("hello");
+      // }
+      // console.log(a);
+      // fun()
+      // a=1
+      // 源码
+      // console.log(a);
+      // fun();
+      // var a = 1;
+      // function fun() {
+      //   console.log(b);
+      //   var b=1
+      //   console.log("hello");
+      // }
+
+      // 预解析
+      // var a;  //变量提升
+      // function fun() {//函数提升
+      //   console.log("我是fun函数");
+      // }
+      // 输出以下结果
+      // console.log(a); 
+      // fun();
+      // var fun2;
+
+      // console.log(fun2);
+
+      // var a = 123;
+
+      // function fun() {
+      //   //函数声明，会被提前创建
+      //   console.log("我是fun函数");
+      // }
+      // var fun2 = function () {
+      //   //函数表达式，变量会被提前声明，但不能在声明前调用
+      //   console.log("我是fun2函数");
+      // };
+
+      /* 
+        函数的声明提前
+        -使用函数声明创建的函数function 函数(){}
+           它会在所有的代码执行之前就被创建，所以我们可以在函数声明前调用函数
+        -使用函数表达式创建的函数，变量会被提前声明，但不能在声明前调用，undefined调用后会报错
+        */
+      // f1()
+      // console.log(c)
+      // console.log(b)
+      // console.log(a)
+      // function f1(){
+      //     var a=b=c=9
+      //     // var a=9
+      //     // b=9
+      //     // c=9
+      //     console.log(a)
+      //     console.log(b)
+      //     console.log(c)
+      // }
+    </script>
+  </head>
+  <body></body>
+</html>

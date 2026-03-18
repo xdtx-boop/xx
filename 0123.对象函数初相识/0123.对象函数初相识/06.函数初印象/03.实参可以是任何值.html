@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /*
+        需求：创建一个函数，可以在控制台输出一个人的信息，
+         可以输出人的name  age  gender address 
+         */
+
+      // function sayhello(name, age, gender, address) {
+      //   console.log(
+      //     "我是" +
+      //       name +
+      //       "，今年" +
+      //       age +
+      //       "岁了" +
+      //       "我是一个" +
+      //       gender +
+      //       ",我住在" +
+      //       address,
+      //   );
+      // }
+      // sayhello("孙悟空", 18, "男", "花果山");
+      // sayhello("猪八戒", 28, "男", "高老庄");
+
+      /*        
+         实参可以是任意的数据类型
+              ——可以是一个对象,当我们的参数过多时，可以将参数封装到一个对象中，
+                   然后通过对象传递
+              ——实参可以是一个对象，也可以是一个函数
+        */
+
+      //将参数封装到对象中传递
+      // function sayhello(o) {
+      //   console.log("我是" + o.name + "，今年" + o.age + "岁了");
+      // }
+      // let obj = new Object();
+      // obj.name = "孙悟空";
+      // obj.age = 100;
+      // sayhello(obj);
+
+      //实参可以是一个函数
+      function fun(a) {
+        console.log(a); //拿到函数
+        a(); //调用函数,执行函数
+      }
+
+      let b = function () {
+        console.log("hello");
+      };
+      fun(b);
+
+      /* 
+      sayhello()
+         -调用函数
+         -相当于使用的函数的返回值
+         -机器作出的东西
+         
+      sayhello
+         -函数对象
+         -相当于直接使用函数对象
+         -机器 
+      */
+    </script>
+  </head>
+
+  <body></body>
+</html>

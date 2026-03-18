@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>localStorage</title>
+  </head>
+  <body>
+    <button id="btn1">保存</button>
+    <button id="btn2">获取</button>
+    <button id="btn3">删除</button>
+    <button id="btn4">清空</button>
+    <script>
+      var btns = document.querySelectorAll("button");
+
+      btns[0].onclick = function () {
+        // 1、保存数据到本地
+        // 第一个参数是保存的变量名，第二个是赋给变量的值
+        // localStorage.setItem('cookie','lkasjdflksadifsernx')
+        // localStorage.setItem('name','jack')
+        let person = {
+          name: "jack",
+          age: 18,
+        };
+        localStorage.setItem("person", JSON.stringify(person));
+      };
+      btns[1].onclick = function () {
+        // 2、从本地存储获取数据
+        // let cookie = localStorage.getItem("cookie");
+        let person = localStorage.getItem("person");
+        let perObj = JSON.parse(person);
+        console.log(perObj.name);
+      };
+      btns[2].onclick = function () {
+        // 3、从本地存储删除某个已保存的数据
+        localStorage.removeItem("cookie");
+      };
+      btns[3].onclick = function () {
+        // 4、清除所有保存的数据
+        localStorage.clear();
+      };
+    </script>
+  </body>
+</html>

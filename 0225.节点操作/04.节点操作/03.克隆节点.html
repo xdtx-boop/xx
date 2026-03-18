@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>03.克隆节点</title>
+    <style>
+      #box {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 需求:点击按钮克隆div元素-->
+    <div id="box">box盒子</div>
+    <button>克隆</button>
+    <script>
+      var box = document.getElementById("box");
+      let bodyEle = document.body;
+
+      document.querySelector("button").onclick = function () {
+        // 克隆节点
+        // const box1 = box.cloneNode(false);
+        const box1 = box.cloneNode(true);
+        //添加克隆节点
+        bodyEle.insertBefore(box1, box);
+      };
+    </script>
+  </body>
+</html>

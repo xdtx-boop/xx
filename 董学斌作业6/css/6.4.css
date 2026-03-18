@@ -1,0 +1,37 @@
+@import url(./q/6.css);
+
+main {
+    width: 280px;
+}
+
+h3 {
+    font: 700 25px Arial;
+    background: linear-gradient(#1370B2, #74B1DD, #A5D0EF);
+    color: #FFFFFF;
+    padding: 0 0 0 20px;
+    margin: 0 0 0 10px;
+}
+
+dl {
+    margin: 0 0 0 10px;
+}
+
+dt {
+    color: #0966CB;
+    font-weight: 600;
+    background: linear-gradient(#DFEFFA, #BFDFF7, #DEEEFA);
+    text-indent: 20px;
+    margin: 15px 0px 15px 50px;
+}
+
+dd {
+    margin: 1px 0px 0px 60px;
+}
+
+a {
+    color: #65605D;
+}
+
+a:hover {
+    color: red;
+}

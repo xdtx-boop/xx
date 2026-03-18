@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>发送短信</title>
+  </head>
+  <body>
+    手机号：<input type="text" />
+    <button>发送</button>
+    <script>
+      var num = 5;
+      var btn = document.querySelector("button");
+      btn.addEventListener("click", function () {
+        this.disabled = true;
+        var timer = setInterval(function () {
+          btn.innerHTML = "验证码接收中，请稍后" + num + "";
+          num--;
+          if (num < 0) {
+            clearInterval(timer);
+            btn.disabled = false;
+            btn.innerHTML = "发送";
+            num = 5;
+          }
+        }, 1000);
+      });
+    </script>
+  </body>
+</html>

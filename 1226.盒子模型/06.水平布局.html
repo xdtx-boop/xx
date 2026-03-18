@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      .outer {
+        width: 600px;
+        height: 200px;
+        border: 10px red solid;
+      }
+
+      .inner {
+        width: 100px;
+        height: 100px;
+        background-color: rgb(143, 149, 142);
+        border: 0px solid orange;
+        padding: 0px;
+        margin: 0px auto;
+        /* margin-left: auto;
+        margin-right: auto; */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 
+    过度约束：浏览器的一种渲染机制，一种规则
+    元素水平方向七个值：margin-left border-left padding-left width padding-rigt border-right margin-right
+     相加，必须等于其父元素内容区的宽度，如果不相等，浏览器就会强制调整7个值中某些值（margin、width），实现全等
+    
+     怎么调整？ 
+     1、如果七个值中，没有auto，则默认调整margin-right
+     2、七个值中，有margin-left  width  margin-right可以被设置为auto
+        1个auto:谁是auto，就调整谁
+        2个auto
+          margin-left  width  调整width
+          width  margin-right 调整width
+          margin-left margin-right  各调整一半，将元素挤到中间
+        3个auto：调整width
+
+     总结：七个值中，没有auto，默认调整margin-right，如果width为auto，则只调整width，
+        如果width为固定值，margin-left margin-right为auto，则各调整一半，使盒子水平居中
+    -->
+    <div class="outer">
+      <div class="inner"></div>
+    </div>
+  </body>
+</html>

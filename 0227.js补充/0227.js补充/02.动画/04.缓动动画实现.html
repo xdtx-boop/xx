@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>03.优化动画函数</title>
+    <style>
+      span {
+        background-color: pink;
+        position: relative;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <button>点击按钮，执行动画函数</button><br />
+    <span>丹洋其</span>
+    <script>
+      function animation(obj, target) {
+        clearInterval(obj.timer);
+        obj.timer = setInterval(function () {
+          // 定义step，来代表每次移动的距离值，（目标值-现在的位置）/10
+          var step = (target - obj.offsetLeft) / 10;
+          if (obj.offsetLeft == target) {
+            clearInterval(obj.timer);
+            return;
+          }
+          obj.style.left = obj.offsetLeft + step + "px";
+        }, 30);
+      }
+
+      var s1 = document.querySelector("span");
+      var btn = document.querySelector("button");
+      btn.addEventListener("click", function () {
+        animation(s1, 500);
+      });
+    </script>
+  </body>
+</html>

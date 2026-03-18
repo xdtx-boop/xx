@@ -1,0 +1,1361 @@
+@import url(./z.css);
+/* body         是最外面的框架 */
+/* main         主体1 */
+/* .logo        小米图标 */
+
+/* .ce          侧边栏 */
+/* #jiance      回到顶部出现的监测元素 */
+
+
+/* #sc          最上面的导航栏整体包裹的*/
+/* #had1        导航栏中间的容器*/
+/* #ud1         导航栏左边的图标包含容器*/
+/* #ud2         导航栏右边的图标包含容器 */
+/* #la1         包含左边最后一个图标的li */
+/* #la2         包含右边最后一个文字的a */
+/* #gw          包含购物车和下拉框的li */
+/* #gwc         购物车的图标 */
+/* #gwck        包含购物车的块*/
+/* #xlk         购物车的下拉框 */
+/* #msg         购物车下拉框内包含的文字 */
+
+/* #u2          第二个下拉框最外面的框架 */
+/* #ud3         导航栏左边图标的包含容器*/
+/* #logo        小米logo外的li */
+/* #sj          Xiaomi手机及下拉框的包含容器 */
+/* #slkw        控制整个下拉框的大小 */
+/* .sjk         小米手机的下拉框里内容*/
+/* .sj1         下拉框内每一个元素的包含容器 */
+/* #ud4         右侧搜索框及按钮的包含容器的父元素列表 */
+/* #ss          右侧搜索框及按钮的包含容器*/
+/* #ssk         搜索框 */
+/* #ssan        搜索按钮 */
+
+/* .gun         轮播图的框架 */
+/* .gunul       轮播图左边的列表的外围框架 */
+/* #gunul       列表 */
+/* .lun         轮播图 */
+/* .sjyl        列表下拉框 */
+/* .sjyln       下拉框内每一项的内容 */
+/* #yl          包含下拉框的li */
+
+
+/* .dzs         轮播图下的窗格 */
+/* .zs1         第一个展示窗格 */
+/* .zs          第二到三个窗格 */
+
+/* .spkbj       商品框背景 */
+/* .spk         商品框内容的总体框架 */
+
+/* .gg1         商品框第一个和最后一个广告 */
+
+/* .sbk         小商品框的标题 */
+/* .sbkz        小商品的标题左 */
+/* .sbzy        小商品的标题右 */
+/* .spko        标题商品的框架 */
+/* .spkok        图片通用尺寸 */
+/* .spkok1       左边的大图片 */
+/* .spkok2       小图片 */
+
+/* .spkop1      小图片下的第一行文字 */
+/* .spkop2      小图片下的第2行文字 */
+/* .spkop3      小图片下的第3行文字 */
+
+/* .helpl      主体尾部 */
+/*.help        第一行的帮助列表  */
+/* .helpli      第一个列表元素 */
+/* .dlzt        第二行列表主体 */
+/* .zdl         前面的五个列表 */
+
+
+/* .ztr         主体右边客服电话的外框架 */
+/* .ztrt        主体右边上面的框架 */
+/* .ztrb        主体右边下面的框架 */
+
+/* .logoh        footer中的第一块文字 */
+/* .xin          最下面的诚信网站大框架 */
+/* .jie       最下面的图片 */
+/* .shu        最下面的图片 */
+
+
+
+
+/* 第二个页面 */
+/* .kuangzkezi      下面八个窗口的外面的div */
+/* .s10086          里面的八个窗口 */
+/* .erh             八个窗口上的h2标签 */
+/* .spspsp          背景 */
+
+body {
+    font: 14px / 1.5 Helvetica Neue, Helvetica, Arial, Microsoft Yahei, Hiragino Sans GB, Heiti SC, WenQuanYi Micro Hei, sans-serif;
+    color: #333;
+    background-color: #fff;
+    min-width: 1226px;
+}
+
+#sc {
+    background-color: #333;
+}
+
+/* 顶部深色导航栏（#hd1）容器 */
+#hd1 {
+    width: 1226px;
+    height: 40px;
+    margin: 0 auto;
+    background-color: #333;
+}
+
+main {
+    width: 1226px;
+    margin: 0 auto;
+    background-color: #fff;
+    position: relative;
+}
+
+/* 顶部导航栏列表样式 */
+
+
+#ud1 {
+
+    float: left;
+}
+
+#ud1>li {
+    float: left;
+    height: 40px;
+    line-height: 40px;
+    margin-right: 12px;
+}
+
+#ud2 {
+    float: right;
+}
+
+#ud2>li {
+    float: left;
+    height: 40px;
+    line-height: 40px;
+    margin-left: 12px;
+}
+
+/* 清除浮动的影响 */
+#ud1:after {
+    content: " ";
+    display: table;
+    clear: both;
+}
+
+/* 顶部导航文字样式 */
+#ud1 a,
+#ud2 a,
+#gwc {
+    color: #b0b0b0;
+    font-size: 12px;
+    border-right: 1px #3A4042 solid;
+    padding-right: 5px;
+}
+
+#ud1 li #la1,
+#ud2 li #gwc,
+#ud2 li #la2 {
+    border: none;
+}
+
+/* 购物车样式（顶部） */
+#gw {
+    width: 120px;
+    position: relative;
+
+}
+
+#gwck {
+    background-color: #424242;
+    text-align: center;
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+}
+
+/* 购物车下拉框 */
+.xlk {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    z-index: 31;
+    width: 316px;
+    height: 0;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .15);
+    overflow: hidden;
+    /*发生变化时的过度  高度  过度时间  过度效果 */
+    transition: height .3s ease;
+    text-align: center;
+    z-index: 999;
+
+}
+
+.xlk .msg {
+    padding: 40px 0;
+    color: #999;
+}
+
+/* 顶部导航hover效果 */
+#ud1 a:hover {
+    color: #fff;
+}
+
+#gw:hover {
+    background-color: #fff;
+}
+
+#gw:hover>div:first-child {
+    background-color: #fff;
+}
+
+#gw:hover #gwc,
+#gw:hover #la2 {
+    color: #ff6700;
+}
+
+#gw:hover .xlk {
+    height: 200px;
+}
+
+/* 下方白色导航栏（#hd2）核心样式 - 无flex */
+#hd2 {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    width: 1226px;
+    margin: 0 auto;
+}
+
+/* 下方导航容器（用浮动替代flex，实现左右分布） */
+#u2 {
+    width: 1226px;
+    margin: 0 auto;
+    height: 100px;
+
+}
+
+/* 左侧：Logo + 中间导航项（左浮动，替代flex左对齐） */
+#ud3 {
+    float: left;
+    height: 100px;
+    line-height: 100px;
+    position: relative;
+    /* 实现导航项垂直居中 */
+}
+
+/* Logo样式（56x56） */
+#logo {
+    display: inline-block;
+    /* 行内块，实现横向排列 */
+    width: 56px;
+    height: 56px;
+    vertical-align: middle;
+    /* 垂直居中对齐，配合line-height */
+}
+
+#logo svg {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* 中间导航项（Xiaomi手机等）- 用inline-block替代flex横向排列 */
+#ud3>li {
+    display: inline-block;
+    /* 横向排列，无flex */
+    vertical-align: middle;
+    /* 垂直居中 */
+}
+
+#ud3>li:not(.logo) {
+    position: relative;
+
+    z-index: 998;
+}
+
+#ud3>li:not(.logo) a {
+    font-size: 16px;
+    color: #333;
+    padding: 5px 0;
+    display: inline-block;
+}
+
+/* 手机下拉框（下方导航）- 功能不变 */
+.slkw {
+    position: fixed;
+    /* 脱离父元素约束，相对视口定位 */
+    width: 100vw;
+    /* 100%视口宽度，铺满屏幕 */
+    left: 0;
+    /* 左侧贴屏，右侧自动贴合 */
+    top: 140px;
+    /* 避开顶部导航栏，无需flex */
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .1);
+    z-index: 999;
+    background-color: #fff;
+    height: 0;
+    overflow: hidden;
+    /* 隐藏溢出内容，无需flex */
+    transition: all .3s ease;
+    box-sizing: border-box;
+    /* 避免padding超出屏幕，无需flex */
+
+}
+
+
+
+.sjk {
+    height: 0;
+    min-width: 1226px;
+    max-width: 1226px;
+    margin: 0 auto;
+    overflow: hidden;
+    transition: all .3s ease;
+}
+
+.sj1 {
+    float: left;
+    text-align: center;
+    width: 180px;
+    height: 166px;
+    padding: 35px 12px 0px;
+}
+
+.sj1 img {
+    border-right: #E9E9E9 1px solid;
+    width: 160px;
+    height: 110px;
+    margin: 0px 10px 16px;
+}
+
+.sj1>div {
+    font-size: 16px;
+    color: #333;
+    width: 180px;
+    height: 20px;
+    text-align: center;
+}
+
+.sj1 p {
+    color: #ff6700;
+    width: 180px;
+    height: 20px;
+
+    text-align: center;
+}
+
+#sj:hover .sjk,
+#sj:hover .slkw {
+    height: 230px;
+    border-bottom: #E9E9E9 1px solid;
+    border-top: #E9E9E9 1px solid;
+}
+
+#ud3>li:not(.logo, .zwf) a {
+    padding: 26px 10px 38px;
+    margin: 0;
+}
+
+#ud3>li:not(.logo) a:hover {
+    color: #ff6700;
+}
+
+
+/* 右侧：搜索框（右浮动，替代flex右对齐） */
+#ud4 {
+    float: right;
+    height: 88px;
+
+    padding-top: 22px;
+    /* 垂直居中 */
+    font-size: 16px;
+    color: #333;
+
+}
+
+
+
+#ss {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+#ud4 li a {
+    color: #333;
+    font-size: 14px;
+}
+
+/* 搜索框样式（贴合第二张图，无flex影响） */
+#ss form {
+    display: inline-block;
+    /* 行内块，对齐导航项 */
+    vertical-align: middle;
+    /* 垂直居中对齐 */
+
+}
+
+#ssk {
+    width: 243px;
+    height: 48px;
+    border: 1px solid #ccc;
+    padding: 0 10px;
+
+    outline: none;
+    margin: 0px;
+    float: left;
+}
+
+#ssan {
+    width: 40px;
+    height: 48px;
+    padding: 1px 6px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    float: left;
+}
+
+#ssan i {
+    font-size: 16px;
+    color: #333;
+}
+
+/* 搜索框hover效果 */
+#ss form:hover #ssk {
+    border-color: #ff6700;
+}
+
+#ss form:hover #span {
+    border-color: #ff6700;
+}
+
+#ss #ssan:hover {
+    background-color: #ff6700;
+}
+
+#ud4 li:hover a {
+    color: #ff6700;
+}
+
+#ss form input:focus {
+    border-color: #ff6700;
+}
+
+
+/* 清除浮动（替代flex的高度自适应，防止#u2高度塌陷） */
+#u2:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* —————————————————————————————————————————————————————————————————————————————————————————————————— */
+.swiper-slide>img {
+    width: 1260px;
+    height: 460px;
+}
+
+.swiper-button-prev {
+    margin-left: 240px;
+
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    /* 设置箭头颜色，可替换为任意颜色值（十六进制/rgb/rgba） */
+    color: #DFDFDF;
+    /* 白色箭头，你可以改成#ff6900（小米橙）等 */
+    font-weight: normal;
+    overflow: hidden;
+
+
+    background-color: transparent;
+
+}
+
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    background-color: #A5A3A3;
+    color: #fff;
+}
+
+
+.gun {
+    position: relative;
+    height: 460px;
+    width: 1226px;
+    /* 和轮播图.lun的height: 460px一致 */
+
+}
+
+.gunul {
+    position: absolute;
+    z-index: 20;
+    display: inline-block;
+
+}
+
+#gunul {
+    width: 234px;
+    height: 420px;
+    padding: 20px 0px;
+    background-color: rgba(105, 101, 101, .6);
+}
+
+
+/* 确保父元素给浮动元素足够空间 + 清除浮动 */
+#gunul li {
+    display: block;
+    height: 42px;
+    line-height: 42px;
+    padding-left: 30px;
+    /* 保留左侧内边距，让文字不贴边 */
+
+    /* 核心：清除子元素浮动，防止溢出/错位 */
+    text-align: left;
+    /* 强制文字左对齐，避免继承其他居中样式 */
+}
+
+/* 确保 div 是块级元素，让 float: left 生效 */
+#gunul li div {
+    float: left;
+    font-size: 16px;
+    line-height: 42px;
+    color: #fff;
+    display: block;
+    /* 强制块级，确保 float 生效 */
+    width: calc(100% - 40px);
+    /* 预留箭头的空间，避免文字和箭头重叠 */
+
+}
+
+#gunul li div:first-of-type {
+    font-size: 14px;
+}
+
+/* 确保 i 是块级元素，让 float: right 生效 */
+#gunul li i {
+    float: right;
+    font-size: 16px;
+    line-height: 42px;
+    margin-right: 20px;
+    color: #fff;
+    display: block;
+    /* 强制块级，确保 float 生效 */
+    width: 20px;
+    /* 固定箭头宽度，避免错位 */
+}
+
+.lun {
+    position: absolute;
+    display: inline-block;
+    width: 1226px;
+    height: 460px;
+}
+
+#yl {
+    position: relative;
+}
+
+.sjyl {
+    position: absolute;
+    left: 234px;
+    top: -20px;
+    background-color: #fff;
+    height: 458px;
+    margin: 0;
+    padding: 2px 0;
+    list-style-type: none;
+    width: 0;
+    max-width: 0;
+    /* 新增：强制限制最大宽度，解决浮动子元素溢出 */
+    transition: width .3s ease, max-width .3s ease;
+    /* 新增max-width过渡，保证动画流畅 */
+    overflow: hidden;
+    border: none;
+    box-sizing: border-box;
+    /* 新增：让width包含padding/border，盒模型正确 */
+}
+
+.gunul li:hover {
+    background-color: #FF6900;
+}
+
+#yl:hover .sjyl {
+    width: 265px;
+    max-width: 265px;
+    /* 新增：hover时放开最大宽度 */
+    z-index: 999;
+}
+
+.sjyln:hover a {
+    color: #FF6A00;
+}
+
+.sjyln {
+
+    padding: 18px 20px;
+    line-height: 40px;
+    color: #333;
+    -webkit-transition: color .2s;
+    transition: color .2s;
+    width: 225px;
+    height: 40px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.sjyln img {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    margin: 0 12px 0 0;
+}
+
+.sjyln a {
+    display: inline-block;
+    width: 172px;
+    line-height: 40px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.zwf {
+    width: 172px;
+    height: 88px;
+    margin: 0 !important;
+
+}
+
+.gun::after {
+    content: " ";
+    display: block;
+    clear: both;
+}
+
+/* —————————————————————————————————————————————————————————————————————————————————— */
+.dzs {
+    margin: 14px 0px;
+    width: 1226px;
+    height: 170px;
+
+}
+
+.zs1 {
+    margin: 0;
+    padding: 3px;
+    list-style-type: none;
+    font-size: 12px;
+    text-align: center;
+    background: #5f5750;
+    width: 228px;
+    height: 164px;
+    float: left;
+}
+
+.zs1 li {
+    position: relative;
+    float: left;
+    width: 70px;
+    height: 82px;
+    padding: 0 3px;
+
+}
+
+.zs1 li::after {
+    content: "";
+    /* 必须有content，哪怕为空 */
+    position: absolute;
+    z-index: 99;
+    top: 6px;
+    left: 0;
+    width: 1px;
+    height: 70px;
+    background: #665e57;
+    /* 补充背景色，否则是透明的 */
+}
+
+.zs1 li::before {
+    content: "";
+    /* 必须有content */
+    position: absolute;
+    top: 0;
+    /* 补充垂直定位 */
+    left: 6px;
+    /* 补充水平定位 */
+    width: 64px;
+    /* 补充宽度 */
+    height: 1px;
+    /* 补充高度 */
+    background: #665e57;
+    /* 保留背景色 */
+}
+
+.zs1>li>a {
+    display: block;
+    padding-top: 18px;
+    text-overflow: ellipsis;
+    color: #fff;
+    opacity: .7;
+    -webkit-transition: opacity .2s;
+    transition: opacity .2s;
+}
+
+.zs1>li:hover a {
+    opacity: 1;
+}
+
+.zs1>li>a>i {
+    display: block;
+    font-size: 24px;
+    width: 24px;
+    height: 24px;
+    color: #fff;
+    margin: 0 auto 4px;
+}
+
+.zs {
+    float: left;
+    width: 316px;
+    height: 170px;
+    margin-left: 14px;
+}
+
+.zs>img {
+    display: block;
+    width: 316px;
+    height: 170px;
+
+}
+
+/* —————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————— */
+.spkbj {
+    width: 100%;
+    min-width: 1226px;
+    left: 0;
+    height: 5120px;
+    background-color: #F5F5F5;
+    margin: 0;
+    padding: 0;
+}
+
+.spk {
+    width: 1226px;
+    margin: 0 auto;
+    clear: both;
+    overflow: hidden;
+}
+
+.gg1 {
+    width: 1226px;
+    height: 120px;
+    margin: 20px 0px 20px 0px;
+}
+
+.gg1 img {
+    width: 1226px;
+    height: 120px;
+}
+
+.sbk {
+    width: 1226px;
+    height: 58px;
+}
+
+.sbkz>li {
+
+    margin: 0;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 58px;
+    color: #333;
+}
+
+.sbky>li {
+    font-size: 16px;
+    line-height: 58px;
+    color: rgb(66, 66, 66);
+    transition: 0.4s;
+}
+
+.sbkz {
+    float: left;
+}
+
+.sbky {
+    float: right;
+}
+
+.sbko::after {
+    content: ' ';
+    display: block;
+    clear: both;
+}
+
+/* -------------------------------------------------------------------------------------------------------------------------------------------------------- */
+
+.spko::after {
+    content: ' ';
+    display: block;
+    clear: both;
+}
+
+.spko {
+    width: 1240px;
+    height: 628px;
+    overflow: hidden;
+}
+
+.spkok {
+    position: relative;
+    z-index: 1;
+    float: left;
+    width: 234px;
+    margin-left: 14px;
+    margin-bottom: 14px;
+    background: #fff;
+    -webkit-transition: all .2s linear;
+    transition: all .2s linear;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.spkok1 {
+    margin-left: 0px;
+    height: 614px;
+}
+
+.spkok2 {
+    height: 260px;
+    padding: 20px 0px;
+    text-align: center;
+}
+
+.spkok1:hover,
+.spkok2:hover,
+.zs:hover {
+
+    z-index: 2;
+    -webkit-box-shadow: 0 15px 30px rgba(0, 0, 0, .1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .1);
+    -webkit-transform: translate3d(0, -2px, 0);
+    transform: translate3d(0, -2px, 0);
+}
+
+.spko1>img {
+    width: 234px;
+    height: 614px;
+
+}
+
+
+
+.spko2 p {
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.spkop1 {
+    width: 214px;
+    height: 21px;
+    margin: 0px 10px 2px;
+    font: 14px / 1.5 Helvetica Neue, Helvetica, Arial, Microsoft Yahei, Hiragino Sans GB, Heiti SC, WenQuanYi Micro Hei, sans-serif;
+}
+
+.spkop2 {
+    width: 214px;
+    height: 18px;
+    margin: 0px 10px 10px;
+    font-size: 12px;
+    color: #b0b0b0;
+}
+
+.spkop3 {
+    width: 214px;
+    height: 21px;
+    margin: 0px 10px 14px;
+    color: #ff6700;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------------------- */
+.hbj::after {
+    content: ' ';
+    display: block;
+    clear: both;
+}
+
+.hbj {
+    width: 100%;
+    height: 473px;
+    background-color: #fff;
+}
+
+.hbj a:hover,
+.hbj a:hover i {
+    color: #ff6700;
+}
+
+
+.helpl {
+    width: 1226px;
+    margin: 0 auto;
+    min-width: 1226px;
+}
+
+.help {
+    width: 1226px;
+    height: 26px;
+    padding: 27px 0px;
+    overflow: hidden;
+    border-bottom: 1px #E0E0E0 solid;
+}
+
+.help li {
+    float: left;
+    width: 19.8%;
+    height: 25px;
+    font-size: 16px;
+    line-height: 25px;
+    text-align: center;
+    border-left: 1px #E0E0E0 solid;
+}
+
+.help .helpli {
+    border-left: none;
+}
+
+.help li>a {
+    color: #616161;
+    transition: color .2s;
+    font-size: 16px;
+}
+
+.help li>a>i {
+    font-size: 24px;
+    color: #616161;
+    transition: color .2s;
+    vertical-align: middle;
+    margin-right: 2px;
+
+}
+
+/* -------------------------------------------------------------------------------------------------------------------- */
+.dlzt {
+    width: 1226px;
+    height: 312.5px;
+    padding: 40px 0;
+    margin: 0 auto;
+}
+
+.zdl {
+    width: 160px;
+    float: left;
+}
+
+.zdl dt {
+    height: 17.5px;
+    margin: -1px 0 26px 0;
+}
+
+.zdl dd {
+    height: 18px;
+    margin: 10px 0 0;
+
+}
+
+.zdl dd a {
+    font-size: 12px;
+    color: #757575;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------------------------------------- */
+.ztr {
+    float: right;
+    width: 251px;
+    text-align: center;
+    color: #616161;
+}
+
+.ztrt {
+    border-left: 1px solid #e0e0e0;
+}
+
+.ztr p {
+    margin: 0 0 5px 0;
+    font-size: 12px;
+    color: #616161;
+}
+
+
+
+.ztrt p:nth-of-type(2) {
+    width: 251px;
+    height: 18px;
+
+}
+
+.rgkf {
+    display: inline-block;
+    border: 1px #ff6700 solid;
+    background: #fff;
+    width: 118px;
+    height: 28px;
+    line-height: 28px;
+    color: #ff6700;
+}
+
+.rgkf i {
+    color: #ff6700;
+}
+
+.rgkf:hover i.iconfont {
+    color: #fff;
+}
+
+.rgkf:hover {
+    background-color: #ff6700;
+
+}
+
+.ztr .fp1 {
+    font-size: 22px;
+    line-height: 1em;
+    height: 22px;
+    color: #ff6700;
+
+}
+
+.ztrt+p {
+    margin-top: 25px;
+}
+
+.ztrb p {
+    width: 200px;
+    text-align: left;
+    line-height: 18px;
+}
+
+.ztrb {
+    font: 12px / 1.5 Helvetica Neue, Helvetica, Arial, Microsoft Yahei, Hiragino Sans GB, Heiti SC, WenQuanYi Micro Hei, sans-serif;
+    padding: 0 0 0 52px;
+}
+
+.ztrb p~p {
+    margin: 3px auto 5px;
+}
+
+/* ----------------------------------------------------------------------------------------------------------------------------- */
+footer {
+    width: 100%;
+    background-color: #FAFAFA;
+    height: 210px;
+    padding: 30px 0;
+}
+
+.footerzong {
+    width: 1226px;
+    margin: 0 auto;
+}
+
+.logoh {
+    padding-left: 77px;
+    font: 12px;
+}
+
+.logoh p:nth-of-type(1),
+.logoh p:nth-of-type(2) {
+    width: 1149px;
+    height: 19.66px;
+    line-height: 18px;
+
+}
+
+.logoh p:nth-of-type(1) a,
+span,
+.logoh p:nth-of-type(2) a,
+span {
+    line-height: 18px;
+    font-size: 12px;
+    color: #757575;
+}
+
+.logoh p:nth-of-type(3) {
+    width: 1149px;
+    height: 72px;
+    font-size: 12px;
+    color: #B0B0B0;
+    line-height: 18px;
+
+}
+
+.logoh p:nth-of-type(3) a {
+    width: 1149px;
+    height: 72px;
+    font-size: 12px;
+    color: #B0B0B0;
+    line-height: 18px;
+
+}
+
+.xin {
+    width: 1226px;
+    height: 28px;
+    margin: 4px 0 15px;
+    padding-left: 77px;
+}
+
+.xin img {
+    width: auto;
+    height: 28px;
+}
+
+.jie {
+    clear: both;
+    margin: 30px auto 0;
+    width: 100%;
+    height: 19px;
+    background: url(../img/jieshu.png) no-repeat center 0;
+}
+
+.shu {
+    display: block;
+    text-align: left;
+    text-indent: -9999em;
+    overflow: hidden;
+}
+
+.logoh p a:hover {
+    color: #ff6700 !important;
+}
+
+.sbky:hover li,
+.sbky:hover li i {
+    color: #ff6700 !important;
+}
+.banner {
+    height: 200px;
+    background: url("https://example.com/repair-bg.jpg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.banner h1 {
+    position: relative;
+    z-index: 1;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+/* 小米承诺区域 */
+.promise {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.promise h2 {
+    font-size: 24px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.promise-list {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+.promise-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.promise-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    font-size: 32px;
+    color: #fff;
+}
+
+.icon-green {
+    background: #5fcf80;
+}
+
+.icon-orange {
+    background: #ff9500;
+}
+
+.icon-pink {
+    background: #ff69b4;
+}
+
+.promise-text {
+    font-size: 14px;
+    color: #666;
+}
+
+.promise-desc {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #999;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+}
+
+/* 产品政策查询区域 */
+.product-section {
+    padding: 40px 0;
+    background: #fafafa;
+}
+
+.product-section h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.category-item {
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+/* 底部公告区域 */
+.notices {
+    padding: 25px;
+    background: #f5f5f5;
+}
+
+.notice-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.notice-list a {
+    font-size: 13px;
+    color: #666;
+}
+/* ____________________________________________________________________________________________________________________________________________________________________________ */
+.ce ul li {
+    position: relative;
+    display: block;
+    width: 82px;
+    height: 90px;
+    max-width: 92px;
+    max-height: 100px;
+    margin-top: -1px;
+    background-color: #fff;
+    border: 1px solid #f5f5f5;
+    text-align: center;
+
+}
+
+.ce ul li a {
+    display: block;
+    width: 82px;
+    height: 90px;
+}
+
+.ce ul li a i {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    margin-left: -15px;
+    font-size: 30px;
+    -webkit-transition: opacity .3s;
+    transition: opacity .3s;
+}
+
+.ce ul li a span {
+    text-align: center;
+    color: #757575;
+    font-size: 14px;
+    position: absolute;
+    top: 60%;
+    right: 50%;
+    margin-right: -28px;
+    -webkit-transition: color .3s;
+    transition: color .3s;
+}
+
+/* 核心：固定定位到最右侧 + 最上层 */
+.ce {
+    position: fixed;
+    right: 0;
+    bottom: 40px;
+    z-index: 99;
+}
+
+#huidaodingbu {
+    margin-top: 5px;
+    display: none;
+}
+
+/* 第二个页面主体 */
+.spspsp {
+    height: 1048px;
+    padding: 20px 0px 60px 0;
+}
+
+.erh {
+    font-size: 30px;
+    margin: 0px 0px 32px;
+    text-align: center;
+}
+
+.s10086 {
+    width: 296px;
+    height: 276px;
+    margin: 0;
+    padding: 0;
+    line-height: 276px;
+}
+
+.kuangkezi {
+    width: 1226px;
+    height: 580px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+}
+
+

@@ -1,0 +1,10 @@
+body{
+
+}
+.clearfix::before,.clearfix::after{
+
+}
+.w{
+    width: 1200px;
+    margin: 0 auto;
+}

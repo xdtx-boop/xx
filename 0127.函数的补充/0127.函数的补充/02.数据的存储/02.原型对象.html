@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function Person(name, age) {
+        this.name = name;
+        this.age = age;
+      }
+      // 函数身上有一个prototype属性，其属性值为一个空对象，我们叫显示原型对象
+      Person.prototype.sayHi = function () {
+        console.log("hello");
+      };
+      //   console.log(Object.prototype);
+
+      let p1 = new Person("jack", 18);
+      // 实例对象身上有一个__proto__属性，其属性值也是一个对象，我们叫隐式原型对象
+      //   console.log(p1.__proto__);
+      //函数身上的显示原型对象和实例对象身上的隐式原型对象指向同一个对象，同一个空间
+      //   console.log(Person.prototype === p1.__proto__);
+      //   p1.__proto__.sayHi();
+      //   p1.sayHi()
+      console.log(p1.__proto__.__proto__.toString);
+      // console.log(p1.toString);
+    //   console.log(p1.a());
+    </script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+.box {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+}
+.box:hover{
+    background-color: red;
+}
+
+#wrap {
+    width: 300px;
+    height: 300px;
+    border: 1px solid red;
+    position: relative;
+
+    #box1 {
+        width: 100px;
+        height: 100px;
+        background-color: pink;
+        // 只继承box样式
+        &:extend(.box);
+    }
+
+    #box2 {
+        width: 50px;
+        height: 50px;
+        background-color: orange;
+        // 所有跟box相关的样式，都继承
+        &:extend(.box all);
+
+    }
+}

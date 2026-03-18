@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>小米登录</title>
+    <link rel="stylesheet" href="./小米登录.css" />
+    <link rel="stylesheet" href="https://at.alicdn.com/t/c/font_3615998_0ww1twxx3ka.css" />
+  </head>
+
+  <body>
+    <div class="main">
+      <!-- 左侧部分 -->
+      <div class="picture"></div>
+      <!-- 右侧部分 -->
+      <div class="content">
+        <header>
+          <div class="logo">
+            <img src="./img/logo-mi2.png" alt="" />
+            <span>小米账号</span>
+          </div>
+          <div class="nav">
+            <a href="#">用户协议</a>
+            <a href="#">隐私政策</a>
+            <a href="#">帮助中心</a><span>|</span>
+            <a class="xl" href="#">中文(简体) <i class="iconfont icon-xiasanjiaoxing"></i></a>
+            <div class="down">
+              <li><a href="#">中文(繁体)</a></li>
+              <li><a href="#">English</a></li>
+            </div>
+          </div>
+        </header>
+        <main>
+          <div class="text">
+            <div class="erwm">
+              <i class="iconfont icon-erweima"></i>
+              <div class="pop-up">扫码登录</div>
+              <i class="iconfont icon-sanjiaoright"></i>
+            </div>
+            <div class="tab">
+              <ul>
+                <li><a href="#">登录</a></li>
+                <li><a href="#">注册</a></li>
+              </ul>
+            </div>
+            <div class="tab2">
+              <input type="text" />
+              <div class="tab2-1">邮箱/手机号码/小米ID</div>
+              <input type="password" class="password" placeholder="密码" />
+              <div class="tab2-2"></div>
+              <i class="iconfont icon-biyanjing biyan"></i>
+              <!-- <i class="iconfont icon-yanjing_xianshi zhengyan"></i> -->
+              <script>
+                var biyan = document.querySelector(".biyan");
+                var password = document.querySelector(".password");
+                var flag = true; //闭眼的状态  0睁眼的状态
+                // console.log(password);
+                biyan.onclick = function () {
+                  if (flag) {
+                    //1闭眼的状态变睁眼
+                    this.className = "iconfont icon-yanjing_xianshi";
+                    password.type = "text";
+                    flag = false;
+                  } else {
+                    //0睁眼的状态变睁眼
+                    this.className = "iconfont icon-biyanjing biyan";
+                    password.type = "password";
+                    flag = true;
+                  }
+                };
+              </script>
+
+              <input type="checkbox" />已阅读并同意小米帐号 <span>用户协议</span> 和 <span>隐私政策</span>
+              <button type="submit">登 录</button>
+              <div class="tishi">
+                <div><a href="#">忘记密码 ?</a></div>
+                <div><a href="#">手机号登录</a></div>
+              </div>
+              <div class="wenzi">
+                <p>其他登录方式</p>
+              </div>
+              <div class="tubiao">
+                <a href="#"><i class="iconfont icon-zhifubao"></i></a>
+                <a href="#"><i class="iconfont icon-weixin"></i></a>
+                <a href="#"><i class="iconfont icon-QQ"></i></a>
+                <a href="#"><i class="iconfont icon-weibo"></i></a>
+              </div>
+            </div>
+          </div>
+        </main>
+        <footer>
+          <p>小米公司版权所有-京ICP备10046444-京公网安备11010802020134号-京ICP证110507号</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

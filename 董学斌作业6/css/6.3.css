@@ -1,0 +1,17 @@
+@import url(./q/6.css);
+*{
+    color: #B85D40;
+}
+div,p{
+    font:20px/30px Arial;
+    margin: 15px 20px 5px 5px;
+    padding: 5px 5px 5px 5px;
+}
+h3{
+    font: 700 30px arial;
+    margin: 15px 20px 5px 5px;
+    padding: 5px 5px 5px 5px;
+}
+img{
+    vertical-align: middle;
+}

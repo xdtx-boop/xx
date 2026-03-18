@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>03.防抖函数-是否立即执行</title>
+  </head>
+  <body>
+    <input type="text" name="" id="" value="你好" />
+    <script>
+      var int = document.querySelector("input");
+      // 需求：输出输入的内容
+      function inputChange() {
+        console.log(this.value);
+      }
+      // 不加防抖函数，不停的搜索
+      // int.addEventListener("keyup", inputChange);
+      // 加入防抖函数
+      int.addEventListener("keyup", debounce(inputChange, 1000, true));
+      //  int.addEventListener("keyup", debounce(inputChange, 1000, false));
+
+      //  防抖函数三：立即执行
+
+      //创建一个防抖函数debounce
+      function debounce(fn, delay, immediate = false) {
+        // 1.定义一个定时器, 保存上一次的定时器
+        let timer = null;
+        let isInvoke = false;
+        // 2.真正执行的函数
+        const _debounce = function (...ages) {
+          // 取消上一次的定时器
+          if (timer) clearTimeout(timer);
+
+          // 判断是否需要立即执行
+          if (immediate && !isInvoke) {
+            fn.apply(this, ages);
+            isInvoke = true;
+          } else {
+            // 延迟执行
+            timer = setTimeout(() => {
+              // 外部传入的真正要执行的函数
+              fn.apply(this, ages);
+              isInvoke = false;
+            }, delay);
+          }
+        };
+
+        return _debounce;
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>template配置项详解</title>
+    <!-- 第一步、引入Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+  <body>
+    <!-- 需求：页面显示：
+              欢迎学习Vue！！
+              我叫XXX，我今年XX岁了
+
+      两种方式配置html结构
+       -->
+    <!-- 第二步、指定挂载位置 -->
+    <div id="app">
+      <!-- 模板语句：可以写模板语法（插值语法，指令语法） -->
+      <h1>{{msg}}</h1>
+      <h2>欢迎学习Vue！！</h2>
+    </div>
+    <!-- vue程序 -->
+    <script>
+      new Vue({
+        // template: `
+        //   <div class="newApp">
+        //     <h1>{{msg}}</h1>
+        //     <h2> 欢迎学习Vue！！</h2>
+        //   </div>
+        // `,
+        data() {
+          return {
+            msg: "template配置项学习123",
+          };
+        },
+      }).$mount("#app");
+      // 第一种方式：template
+      // 第二种方式：写在html结构中
+    </script>
+  </body>
+</html>

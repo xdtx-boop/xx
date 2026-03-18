@@ -1,0 +1,8 @@
+{
+    "scripts": {
+        "db1":"json-server ./data/db1.json --watch --port 3001",
+        "db2":"json-server ./data/db2.json --watch --port 3002",
+        "all":"concurrently \"npm run db1\" \"npm run db2\""
+
+    }
+}

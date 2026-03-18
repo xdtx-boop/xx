@@ -1,0 +1,75 @@
+@import url(./z.css);
+
+.box {
+    width: 24px;
+    height: 24px;
+
+    background-image: url(../img/ToolsIcon.png);
+    background-position: 0px 0px;
+}
+
+.box1 {
+    width: 24px;
+    height: 24px;
+
+    background-image: url(../img/ToolsIcon.png);
+    background-position: 0px -70px;
+}
+
+.box2 {
+    width: 24px;
+    height: 24px;
+
+    background-image: url(../img/ToolsIcon.png);
+    background-position: 0px -140px;
+}
+
+.box3 {
+    width: 24px;
+    height: 24px;
+
+    background-image: url(../img/ToolsIcon.png);
+    background-position: 0px -210px;
+}
+
+.box4 {
+    width: 24px;
+    height: 24px;
+
+    background-image: url(../img/ToolsIcon.png);
+    background-position: 0px -280px;
+}
+
+.box5 {
+    width: 24px;
+    height: 24px;
+
+    background-image: url(../img/ToolsIcon.png);
+    background-position: 0px -350px;
+}
+
+dl {
+    height: 172px;
+    width: 210px;
+}
+
+dt {
+    margin-left: 40px;
+}
+
+dd {
+    width: 70px;
+    height: 70px;
+    text-align: center;
+    float: left;
+}
+
+dd div {
+    margin: 10px auto;
+
+}
+
+dd:hover {
+    background-color: hsla(0, 2%, 72%, 0.759);
+    color: orange;
+}

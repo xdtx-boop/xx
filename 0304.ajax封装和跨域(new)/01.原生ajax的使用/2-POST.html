@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AJAX POST 请求</title>
+    <style>
+      #result {
+        width: 200px;
+        height: 100px;
+        border: solid 1px #903;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="result"></div>
+    <script>
+      //获取元素对象
+      const result = document.getElementById("result");
+      //绑定事件
+      result.addEventListener("mouseenter", function () {
+        //1. 创建对象
+        const xhr = new XMLHttpRequest();
+        //2. 初始化 设置类型与 URL
+        xhr.open("POST", "http://127.0.0.1:8000/server");
+
+        //5、 设置请求头  xhr.setRequestHeader("头的名字", "头的值");
+        // 用于做用户身份的校验
+        //  Content-Type 设置请求体内容类型
+        //  application/x-www-form-urlencoded  参数查询字符串类型，固定写法
+        // xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+        //6、 自定义请求头信息，这个自定义的请求头，需要在server.js中设置所有头信息，都能接受
+        // xhr.setRequestHeader("name", "bdqn");
+
+        //3. 发送  可以传递参数，设置请求体
+        // xhr.send();
+        // xhr.send("a=100&b=200&c=300");
+        xhr.send("a:100&b:200&c:300");
+        // xhr.send('1233211234567');
+
+        //4. 事件绑定
+        xhr.onreadystatechange = function () {
+          //判断
+          if (xhr.readyState === 4) {
+            if (xhr.status >= 200 && xhr.status < 300) {
+              //处理服务端返回的结果
+              result.innerHTML = xhr.response;
+            }
+          }
+        };
+      });
+    </script>
+  </body>
+</html>

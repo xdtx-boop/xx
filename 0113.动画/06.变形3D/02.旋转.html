@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        /* 设置父元素3d效果 */
+        perspective: 1000px;
+        transform-style: preserve-3d;
+      }
+      .outer {
+        width: 400px;
+        height: 400px;
+        border: 10px solid rgb(221, 166, 15);
+        /* 设置父元素3d效果 */
+        perspective: 1000px;
+        transform-style: preserve-3d;
+        transform: rotateX(75deg);
+      }
+      .box {
+        width: 100px;
+        height: 100px;
+        margin: 5px;
+        background-color: #bfa;
+        transition: 1s linear;
+      }
+      .box2 {
+        background: red;
+      }
+
+      .box3 {
+        background: green;
+      }
+      .outer:hover > .box1 {
+        /* transform: rotateZ(45deg); */
+      }
+      .outer:hover > .box2 {
+        /* transform: rotateX(-45deg); */
+      }
+      .outer:hover > .box3 {
+        transform: rotateY(45deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="outer">
+      <div class="box box1">box1</div>
+      <div class="box box2">box2</div>
+      <div class="box box3">box3</div>
+    </div>
+  </body>
+</html>

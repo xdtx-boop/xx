@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 一、运算符的概念
+      运算符也叫操作符，通过运算符可以对一个值或者多个值进行运算，并获取运算结果，常用于实现赋值、比较、
+      执行算数运算符等功能的符号。
+      二、算数运算符
+      （1）、注意点
+      1:当对非Number类型进行运算时，会将这些值转换为Number，然后再运算
+      2:任何值和NaN做运算，都是NaN
+      3:如果对两个字符串进行加法运算，则会做拼串，会将两个字符串拼接为一个字符串，并返回
+      4:任何的值和字符串做加法运算，都会先转换为字符串，然后再和字符串做拼串的操作
+     三、算数运算符种类
+        +  加法
+        -  减法，可以对我们的两个值进行减法运算，并进行返回
+            当对非Number类型进行运算时，会将这些值转换为Number，然后再运算
+        *  乘法，可以对两个值进行乘法运算
+        /  除法，可以对两个值进行乘法运算
+        %  取模运算（取余数） 
+     四、表达式与返回值
+      表达式：是由数字、运算符、变量等组成的式子
+      表达式最终都会有一个结果，返回给我们，我们称之为返回值
+
+      */
+
+      var a = 123;
+      var result = typeof a;
+      result = 234 + 123;
+      result = 1 + true; //
+      result = 1 + false; //
+      result = 1 + null; //
+      result = 1 + NaN; //
+      result = "123abc" + "456";
+
+      // var sty =
+      //   "锄禾日当午，" + //双引号必须在一行，否则识别不了
+      //   "汗滴禾下土，" + //可以利用加号，写长的字符串，格式化结构
+      //   "谁知盘中餐，" +
+      //   "粒粒皆辛苦。";
+      // console.log(sty);
+
+      // result = 123 + "1";
+
+      var c = 123;
+      c = c + "";
+      c = null + "";
+      c = undefined + "";
+      // console.log(c);
+      // console.log(typeof c);
+
+      // result = 1 + 2 + "3";
+      // result = "1" + 2 + 3; //
+      // result = undefined + null;
+      // result = undefined - 0;
+      // result = null - "";
+      // result = null - "1";
+
+      result = 10 % 3;
+      result = 10 % 2;
+      result = 11 % 2;
+      console.log(result);
+
+      let a = 1; //赋值语句
+      console.log(10 % 3);
+    </script>
+  </head>
+  <body></body>
+</html>

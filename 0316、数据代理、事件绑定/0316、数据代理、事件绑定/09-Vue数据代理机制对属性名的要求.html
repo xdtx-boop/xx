@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Vue数据代理机制对属性名的要求</title>
+    <!-- 安装Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <!-- 需求：给vm实例data数据中添加以‘_’或‘$’开始的属性名，
+      是否也可以做数据代理 -->
+
+    <!-- 容器 -->
+    <div id="app">
+      <!-- vm.msg -->
+      <h1>{{msg}}</h1>
+    </div>
+    <!-- vue程序 -->
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "Hello Vue!",
+            a: 1,
+            b: 2,
+            123: 666,
+            "@hello": "abc",
+            // $xxx，_xxx属性是不会做数据代理的
+            $name:'jack',
+            _age:18
+          };
+        },
+      });
+      console.log(vm);
+    </script>
+  </body>
+</html>

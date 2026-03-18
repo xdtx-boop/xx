@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>arguments</title>
+    <script>
+      // function fun(a,b) {
+      //   // console.log(this);
+      //   // 用来接收传递的所有实参
+      //   console.log(arguments);
+      //   // 通过length属性，拿到实参的长度
+      //   console.log(arguments.length);
+      //   // 通过索引，获取到对应的属性值
+      //   console.log(arguments[0]);
+      //   console.log(arguments.callee);
+
+      // }
+      // fun("hello", true,1,2,3);
+      // 课堂练习：封装函数，求任意个数的最大值
+      function getMax() {
+        // for(let i in arguments){
+        //   console.log(i);
+        // }
+        // 假设第一个值为最大值
+        let max = arguments[0];
+        for (let i = 0; i < arguments.length; i++) {
+          // 如果后面的值比最大值还大，给max重新赋值
+          if (max < arguments[i]) {
+            max = arguments[i];
+          }
+        }
+        return max;
+      }
+      let res = getMax(100, 10, 400,1000);
+      console.log(res);
+
+      /* 
+      在调用函数时，浏览器每次都会传递两个隐含的参数：
+          1:函数的上下文对象 this
+          2:封装实参的对象 arguments
+              当我们不确定有多少个参数传递的时候，可以使用arguments来获取，在JS中，arguments实际上它是当前函数的一个内置对象。所有函数都内置了一个arguments对象，arguments对象中存储了传递的所有实参。
+              （1）、arguments 是一个类数组对象，它也可以通过索引来操作数据，通过arguments.length可以获取实参的长度获取长度
+                     伪数组并不是真正意义上的数组
+                - 具有数组的length属性    
+                - 按照索引的顺序进行存储的
+                - 它没有真正数组的一些方法
+              （2）、在调用函数时，我们所传递的实参都会在arguments中保存
+              （3）、我们即使不定义形参，也可以通过grguments来使用实参，只不过比较麻烦
+                 arguments[0]表示第一个实参
+                 arguments[1]表示第二个实参
+              （4）、arguments有个属性叫callee，
+                 这个属性对应一个函数对象，就是当前正在指向函数的对象   
+       */
+    </script>
+  </head>
+  <body></body>
+</html>

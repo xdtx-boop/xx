@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <!-- 引入线上版本  跟上面的线下版本引入一个就可以了-->
+    <link rel="stylesheet" href="https://at.alicdn.com/t/c/font_5101199_zw2z6e79o9j.css" />
+    <!-- 引入线下版本  下载下来，如果没有网也是可以生效的 -->
+    <!-- <link rel="stylesheet" href="./font/iconfont.css" /> -->
+    <style>
+      p {
+        font-size: 30px;
+        color: red;
+      }
+      .s1 {
+        font-size: 30px;
+        font-style: italic;
+        font-weight: bold;
+      }
+      /* 3、伪类 （了解 )*/
+      .box::before {
+        content: "\e611";
+        font-family: "iconfont";
+      }
+    </style>
+  </head>
+  <body>
+    <p>
+      <!-- 1、  类名形式 （常用）-->
+      <i class="iconfont icon-cart s1"></i> 购物车
+      <!-- 2、 转义字符形式-->
+      <i class="iconfont">&#xe636;</i>安徽
+    </p>
+    <div class="box">哥弟怒听的报叹匹降学你，山他下徒偶身起。</div>
+    <div>
+      <i class="iconfont icon-weixin1"></i> 微信
+    </div>
+  </body>
+</html>
+<!--  
+  图标字体（iconfont）
+           -在网页中经常需要使用一些图标，可以通过图片来引入图标
+           但图片本身比较大，也不灵活
+           -所以使用图标时，我们还可以将图标直接设置为字体，
+                然后通过font-face的形式来对字体进行引入
+           -这样我们就可以通过使用字体的形式来使用图标
+ -->

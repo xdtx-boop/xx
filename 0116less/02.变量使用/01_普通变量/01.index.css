@@ -1,0 +1,13 @@
+/*
+多行注释，less中生效，css中也會生效
+*/
+#wrap {
+  width: 200px;
+  height: 200px;
+  background-color: red;
+}
+#wrap1 {
+  width: 200px;
+  height: 200px;
+  background-color: orange;
+}

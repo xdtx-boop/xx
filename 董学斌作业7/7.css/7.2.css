@@ -1,0 +1,40 @@
+@import url(./7/7.css);
+body{
+    background-color: #D5D5D5;
+}
+div{
+    width: 300px;
+    margin: 30px 0 0 60px;
+    
+}
+dl{
+    background-color: #FCFCFC;
+}
+h3{
+    background-color: black;
+    color: aliceblue;
+    font: normal normal 600 20px/2em arial;
+    padding:0 0 0 20px;
+}
+img{
+    vertical-align: middle ;
+}
+dt{
+    font-weight: 600;
+    padding: 5px 0 0 10px;
+}
+dd {
+    padding: 5px 30px 0px 30px;
+    line-height: 1.6em;
+    border-bottom: 2px dashed #8D8D8D ;
+}
+a{
+    white-space: nowrap;
+    color: #8D8D8D;
+}
+#aaa{
+    border-bottom: none;
+}
+a:hover{
+    color: red;
+}

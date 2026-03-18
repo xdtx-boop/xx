@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>02.常见事件</title>
+    <style>
+      .box {
+        width: 300px;
+        height: 200px;
+        border: 1px solid red;
+      }
+    </style>
+  </head>
+  <body style="height: 2000px">
+    <button id="btn">点击</button>
+    <div class="box">box</div>
+    输入框： <input type="text" placeholder="请输入内容" id="inp" /><br /><br />
+    复选框：<input type="checkbox" />
+    <script>
+      let boxEle = document.querySelector(".box");
+      // window.addEventListener("keyup", () => {
+      //   console.log("hello");
+      // });
+      let inpEle = document.getElementById("inp");
+      inpEle.addEventListener("change", () => {
+        console.log("hello");
+      });
+      //   inpEle.addEventListener("blur", () => {
+      //   console.log("失焦了");
+      // });
+      // onclick 鼠标点击左键触发
+      // onmouseover鼠标经过触发
+      // onmouseout鼠标离开触发
+      // onkeyup某个键盘按键被松开时触发
+      // onfocus表单获得焦点触发
+      // oninput表单每次输入触发
+      // onchange表单内容发生改变时触发
+    </script>
+  </body>
+</html>

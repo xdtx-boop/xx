@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+
+    <!-- 重置样式表，专门用来对浏览器的样式进行重置 -->
+    <link rel="stylesheet" href="./reset.css" />
+    <!-- 自己的样式 -->
+    <link rel="stylesheet" href="./index.css" />
+
+    <style type="text/css">
+      /* 默认样式：
+			     浏览器为了在页面中没有样式时，也可以有一个比较好的显示效果，
+			  	 所以为很多的元素都设置了一些默认的margin和padding，
+			 	 而它的这些默认样式，正常情况下我们是不需要使用的。
+			     所以我们往往在编写样式之前需要将浏览器中的默认的margin和padding统统的去掉		  	
+			 */
+
+      /* 
+      面试题：目前常用的重置样式表有哪些？他们的区别是什么
+      reset.css/Normalize.css
+      都可以解决浏览器对默认样式的兼容性问题
+      reset.css解决方案是，将默认样式都去除掉，需要什么样式，程序员自己写
+      Normalize.css解决方案是：不去除默认样式，而是解决你不同浏览器对默认样式解析不一样的问题
+      
+      */
+
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      li {
+        list-style: none;
+      }
+      a {
+        text-decoration: none;
+      }
+
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: #bfa;
+      }
+      p {
+        background-color: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1"></div>
+
+    <p>我是一个段落</p>
+    <p>我是一个段落</p>
+    <p>我是一个段落</p>
+
+    <ul>
+      <li>无序列表</li>
+      <li>无序列表</li>
+      <li>无序列表</li>
+      <li>无序列表</li>
+    </ul>
+  </body>
+</html>

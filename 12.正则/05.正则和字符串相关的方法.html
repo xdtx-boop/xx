@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 
+        1、split()
+           -可以将一个字符串拆分为一个数组 
+           -方法中可以传递一个正则表达式作为参数，
+               这样方法将会根据正则表达式去拆分字符串
+           -这个方法即使不指定全局匹配，也会全都拆分*/
+      var str = "1a2b3c4d5r6f7";
+      var res = str.split("c"); //['1a2b3', '4d5r6f']
+      //根据任意字母来将字符串拆分
+      res = str.split(/[A-z]/); //['1', '2', '3', '4', '5', '6', '7']
+
+      /* 
+       2、 search()
+          -可以搜索字符串中是否含有指定内容
+          -如果搜索到指定内容，则会返回第一次出现的索引，
+             如果没有搜索到，返回-1
+          -它可以接受一个正则表达式作为参数，
+               然后会根据正则表达式去检索字符串
+          -search()只会查找第一个，即使设置全局匹配也没用
+        */
+      str = "hello abc hello abc aec afc";
+      res = str.search("abc"); //6
+      res = str.search("abcd"); //-1
+      res = str.search(/a[bef]c/); //6
+
+      /* 
+      3、match()
+          -可以根据正则表达式，从一个字符串中将符合条件的内容提取出来
+          -默认情况下，我们的match只会找到第一个符合要求的内容
+             找到以后就停止检索，我们可以设置正则表达式为全局匹配模式
+             从而匹配到所有的内容
+             可以为一个正则表达式设置多个匹配模式，且顺序都可以
+          -match()会讲匹配到的内容封装到一个数组中返回，即使只查询到一个结果
+          */
+      str = "1a2b3c4d5r6f7A8B9";
+      res = str.match(/[a-z]/gi); //['a', 'b', 'c', 'd', 'r', 'f', 'A', 'B']
+      //console.log(Array.isArray(res));//true
+      //console.log(res[0]);//a
+
+      /* 
+      4、  replace()
+          -可以将字符串中指定内容替换为新的内容
+          -参数：
+             1:被替换的内容，可以接受正则表达式为参数
+             2:新的内容
+          -默认只会替换第一个
+        */
+      str = "1a2a3a4d5r6f7A8B9";
+      res = str.replace("a", "@");
+      res = str.replace(/a/gi, "@"); //1@2@3@4d5r6f7@8B9
+      res = str.replace(/[a-z]/gi, ""); //空串，就都删了
+      console.log(res);
+    </script>
+  </head>
+  <body></body>
+</html>

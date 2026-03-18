@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>行走的雪人</title>
+    <style>
+      .box1 {
+        width: 126px;
+        height: 180px;
+        border: 10px solid red;
+        background-image: url(./111.jpeg);
+
+        animation: xueren 1s steps(4) infinite ;
+      }
+      @keyframes xueren {
+        from {
+          background-position: 0 0;
+        }
+        to {
+          background-position: -487px 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1"></div>
+  </body>
+</html>

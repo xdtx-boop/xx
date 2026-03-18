@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 一、while循环
+            1、语法结构：
+              初始化表达式
+              while（条件表达式）{
+                更行表达式
+                循环体代码
+              }
+            2、执行思路：
+            （1）、先执行条件表达式，如果结果为true，则执行循环体代码；如果为false，则退出循环，执行后面的代码
+            （2）、执行循环体代码
+            （3）、循环体代码执行完毕后，程序会继续判断执行条件表达式，如条件仍为true，则会继续执行循环体，直到循环条件为false时，整个循环过程才会结束
+            3、需求：向页面中输出连续的数字
+              var i = 1; //1:创建初始化一个变量
+            // 2:在循环中设置一个条件表达式
+            while (i < 11) {
+              //3:定义一个更新表达式，每次更新初始化变量
+              i++;
+              document.write(i + "<br/>");
+            }
+            */
+      //  let i=0;//初始表达式
+      //   while(i<5){//条件表达式
+      //     console.log(i);
+      //     i++;//更新表达式
+      //   }
+      //1、打印人的一生，从1岁到100岁
+      // let i=1;
+      // while(i<101){
+      //   console.log(`${i}岁`);
+      //   i++;
+      // }
+      // 2、计算1-100之间所有整数的和
+      // let sum = 0;
+      // let i = 1;
+      // while (i <= 100) {
+      //   sum += i;
+      //   i++;
+      // }
+      // console.log(sum);
+      // 3、弹出一个提示框，你爱我吗？如果输入我爱你，则提示结束，否则，一直循环
+      // 不确定循环次数时，使用while
+      // var str;
+      // while (str != "我爱你") {
+      //   str = prompt("我爱你");
+      // }
+
+      /* 二、do··while··循环
+            1、语法结构：
+                do{
+                  循环体
+                }while(条件表达式)
+            2、执行思路：
+                先执行一次循环体，再判断条件，如果条件表达式结果为真，则继续执行循环体，否则退出循环；
+                do...while可以保证循环体至少执行一次，而while不行
+            3、需求：告白成功
+            */
+      // let i = 0;
+      // do {
+      //   i++;
+      //   console.log(i);
+      // } while (i < 5);
+      var str;
+      do {
+        str = prompt("我爱你");
+      } while (str != "我爱你");
+    </script>
+  </head>
+  <body></body>
+</html>

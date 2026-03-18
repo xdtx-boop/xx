@@ -1,0 +1,76 @@
+@import url(./jindong/footer.css);
+/* .helpl      主体尾部 */
+/*.help        第一行的帮助列表  */
+/* .helpli      第一个列表元素 */
+/* .dlzt        第二行列表主体 */
+/* .zdl         前面的五个列表 */
+
+
+/* .ztr         主体右边客服电话的外框架 */
+/* .ztrt        主体右边上面的框架 */
+/* .ztrb        主体右边下面的框架 */
+
+/* .logoh        footer中的第一块文字 */
+/* .xin          最下面的诚信网站大框架 */
+/* .jie       最下面的图片 */
+/* .shu        最下面的图片 */
+@import url(./jindong/header.css);
+/* .NavBar1         是头部红色的最外层框架 */
+/* .NavBar2         是头部红色的版心*/
+/* .xgwc            是logo */
+/* .NavBar3         是头部红色的右边图片文字 */
+/* .tj1             头部红色右边的两张图片 */
+/* .tjz             头部红色右边的两份文字 */
+
+/* .ud              下方白色导航栏框架*/
+/* .ud1             白色导航栏版心 */
+/* .u1 .u2          两边导航栏 */
+/* .xld             第一个li */
+/* .xl              第一个li的下拉框 */
+@import url(./jindong/main.css);
+/* .soubj           搜索框的外框架 */
+/* .soubx           搜索框的版芯 */
+/* .slogo           大logo */
+/* .sou             搜索框 */
+/* .souxl           搜索框下拉框 */
+/* .souw            下拉框的触发元素 */
+/* .k               下拉框 */
+/* #k1 #k2          下拉框内的元素 */
+/* .liu              Ai */
+/* .guangao          下拉框最右边的广告 */
+
+/* .zhu1             搜索框下面的外框架 */
+/* .zhu1bx           搜索框下面的版心 */
+/* .u3               左边的列表 */
+/* .cd               触发右拉框的li */
+/* .cdxl             右拉框 */
+/* .cdnr             里面每一行的总框架 */
+/* .cdtou            每行的头部*/
+/* .cdmain            每行的内容*/
+
+/* .zhu1zhongxin      列表右边的一块 称中心      width: 100%;
+    min-width: 524px;
+    max-width: 1056px;
+    height: 336px;*/
+
+/* .zhongs            中心上半部分  width: 100%;
+    min-width: 524px;
+    max-width: 1056px;
+    height: 160px;*/
+/* .lun               轮播图 width: 100%;
+    min-width: 260px;
+    max-width: 520px;
+    height: 160px;*/
+/* .lunguang          轮播图右边的 width: 100%;
+    min-width: 248px;
+    max-width: 520px;
+    height: 160px;*/
+/* .zhongx            中心下半部分  width: 100%;
+  min-width: 524px;
+    max-width: 1056px;
+    height: 160px;*/
+/* .zhongx1-4         下方四个广告 width: 100%;
+  min-width: 128px;
+    max-width: 256px;
+    height: 160px;*/
+@import url(./mr/mr.css);

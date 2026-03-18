@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Promise.prototype.then</title>
+  </head>
+  <body>
+    <script>
+      //创建 promise 对象
+      const p = new Promise((resolve, reject) => {
+        setTimeout(() => {
+          resolve("用户数据");
+          // reject('出错啦');
+        }, 1000);
+      });
+      
+
+
+      //链式调用
+      /* p.then(value=>{
+
+      }).then(value=>{
+
+      }); */
+    </script>
+  </body>
+</html>

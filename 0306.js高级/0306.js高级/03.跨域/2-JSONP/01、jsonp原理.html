@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      h1 {
+        width: 300px;
+        height: 100px;
+        border: 1px solid red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="res"></h1>
+    <script>
+      // 提前定义好一个处理数据的函数
+      function handlerData(data) {
+        let resEle = document.querySelector("#res");
+        resEle.innerHTML = data;
+      }
+    </script>
+    <!--script跨域请求数据  -->
+    <script src="http://127.0.0.1:8000/jsonp"></script>
+    <!-- 相当于下面调用handlerData方法 -->
+    <!-- <script>
+      handlerData("hello express");
+    </script> -->
+  </body>
+</html>

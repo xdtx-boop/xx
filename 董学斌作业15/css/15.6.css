@@ -1,0 +1,123 @@
+@import url(./z/15.z.css);
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+
+.bj {
+    width: 100%;
+    height: 70%;
+    overflow: hidden;
+    position: relative;
+    top: 5%;
+}
+
+.bj img:first-of-type {
+    width: 150%;
+    position: relative;
+    left: -25%;
+    height: 100%;
+    animation: bg 30s linear infinite;
+}
+
+.x {
+    position: absolute;
+    z-index: 100;
+    height: 180px;
+    overflow: hidden;
+    background-repeat: no-repeat;
+    top: 70%;
+    transform: scale(2);
+    transform-origin: left bottom;
+}
+
+.bj .xbt1 {
+    background-image: url(../img/qwe/1.png);
+    width: 200px;
+    right: 1000px;
+    background-position: 0px 0;
+    animation: s1 0.8s steps(8) infinite, moveLeft 90s linear infinite;
+    animation-delay: 0.3s;
+}
+
+.bj .xbt2 {
+    background-image: url(../img/qwe/2.png);
+    width: 200px;
+    right: 700px;
+    background-position: 0px 0;
+    animation: s1 0.8s steps(8) infinite, moveLeft 90s linear infinite;
+    animation-delay: 0.3s;
+}
+
+.bj .xbt3 {
+    background-image: url(../img/qwe/3.png);
+    width: 170px;
+    right: 450px;
+    background-position: 0 0;
+    animation: s3 0.8s steps(8) infinite, moveLeft 90s linear infinite;
+    animation-delay: 0.3s;
+}
+
+.bj .xbt4 {
+    background-image: url(../img/qwe/4.png);
+    width: 210px;
+    right: 150px;
+    background-position: 0 0;
+    animation: s2 0.8s steps(8) infinite, moveLeft 90s linear infinite;
+    animation-delay: 0.3s;
+}
+
+@keyframes bg {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(20%);
+    }
+}
+
+
+@keyframes s1 {
+    0% {
+        background-position: 0px 0;
+    }
+
+    100% {
+        background-position: -1600px 0;
+    }
+}
+
+@keyframes s2 {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: -1680px 0;
+    }
+}
+
+@keyframes s3 {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: -1360px 0;
+    }
+}
+
+
+@keyframes moveLeft {
+    0% {
+        transform: scale(2) translateX(0);
+    }
+
+    100% {
+        transform: scale(2) translateX(-100px);
+    }
+}

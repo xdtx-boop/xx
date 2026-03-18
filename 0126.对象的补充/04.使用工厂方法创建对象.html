@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      // 工厂方式创建对象，适用于创建多个对象
+      //需求：创建多个对象
+      // 函数：封装一段可被重复执行的代码块
+      function createPer(name, age) {
+        let per = {
+          //new Object()
+          name: name,
+          age,
+          say() {//new Function(),开辟了一个新的空间，用来放say函数
+            console.log("hello");
+          },
+        };
+        // 对数据的处理，不应该写在函数体里，这样就写死了
+        // console.log(per);
+        // document.writeln(per)
+        return per; //返回创建的对象，让函数外部拿到结果
+      }
+      // 函数外部拿到结果
+      let per1 = createPer("jack", 18); //在控制台输出
+      // console.log(per1);
+      let per2 = createPer("tom", 19); //页面写入
+      // document.writeln(per2);
+      let per3 = createPer("dana", 20); //弹出
+      let per4=createPer('来福',2)
+      // alert(per3);
+      console.log(per1);
+      console.log(per2);
+      console.log(per3);
+      console.log(per4);
+      
+
+      
+
+      /*
+      问题：
+        使用工厂方法创建的对象，使用的构造函数都是Object
+        所以创建的对象都是Object这个类型
+        就导致我们无法区分多种不同类型的对象    
+       */
+    </script>
+  </head>
+  <body></body>
+</html>

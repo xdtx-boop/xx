@@ -1,0 +1,262 @@
+.printarea {
+  width: 95%;
+  margin: 0 auto;
+}
+header {
+  position: fixed;
+  width: 100%;
+  z-index: 1;
+  border-bottom: solid 0.005rem rgba(0, 0, 0, 0.5);
+  padding: 0.15rem 0;
+  background-color: white;
+}
+header nav {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav img {
+  height: 0.6rem;
+  vertical-align: middle;
+}
+header nav div:nth-child(2) {
+  align-items: center;
+  justify-content: center;
+  height: 0.6rem;
+  width: 70%;
+  display: flex;
+}
+header nav div:nth-child(2) img {
+  height: 100%;
+}
+main {
+  padding: 0.9rem 0rem 1.4rem;
+}
+main nav {
+  width: 95%;
+  margin: 0 auto;
+}
+main nav ol {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.25rem;
+}
+main nav ol li {
+  padding: 0.2rem 0;
+}
+main nav ol .li {
+  border-bottom: solid 0.05rem #E32235;
+}
+main .swiper {
+  position: relative;
+  overflow: hidden;
+}
+main .swiper .imgList {
+  position: absolute;
+  display: flex;
+}
+main .swiper .imgList img {
+  width: 100vw;
+}
+main .swiper .dot {
+  position: absolute;
+  display: flex;
+  bottom: 0.2rem;
+  left: 50%;
+  transform: translate(-50%, 0);
+}
+main .swiper .dot li {
+  background-color: white;
+  margin-left: 0.2rem;
+  height: 0.1rem;
+  width: 0.5rem;
+}
+main .swiper .dot li:first-child {
+  margin-left: 0;
+}
+main .merchant {
+  width: 95%;
+  margin: 0 auto;
+}
+main .merchant li {
+  margin: 0.2rem 0;
+}
+main .merchant li .top {
+  display: flex;
+  justify-content: space-between;
+}
+main .merchant li .top .left {
+  display: flex;
+}
+main .merchant li .top .left img {
+  border-radius: 50%;
+  height: 0.7rem;
+}
+main .merchant li .top .left div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: 0.2rem;
+}
+main .merchant li .top .left div h2 {
+  font-size: 0.25rem;
+}
+main .merchant li .top .left div p {
+  font-size: 0.25rem;
+}
+main .merchant li .top .right span {
+  display: block;
+  font-size: 0.2rem;
+  color: white;
+  padding: 0.1rem 0.2rem;
+  background-color: #FE5E53;
+  border-radius: 0.2rem;
+}
+main .merchant li > h2 {
+  margin: 0.2rem 0;
+  color: rgba(0, 0, 0, 0.5);
+}
+main .merchant li > ol {
+  display: flex;
+  justify-content: space-between;
+}
+main .merchant li > ol li {
+  width: 32%;
+  margin: 0;
+}
+main .merchant li > ol li img {
+  vertical-align: middle;
+  width: 100%;
+}
+main .merchant2 {
+  width: 95%;
+  margin: 0 auto;
+}
+main .merchant2 li {
+  margin: 0.2rem 0;
+}
+main .merchant2 li .top {
+  display: flex;
+  justify-content: space-between;
+}
+main .merchant2 li .top .left {
+  display: flex;
+}
+main .merchant2 li .top .left img {
+  border-radius: 50%;
+  height: 0.7rem;
+}
+main .merchant2 li .top .left div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: 0.2rem;
+}
+main .merchant2 li .top .left div h2 {
+  font-size: 0.25rem;
+}
+main .merchant2 li .top .left div p {
+  font-size: 0.25rem;
+}
+main .merchant2 li .top .right span {
+  display: block;
+  font-size: 0.2rem;
+  color: white;
+  padding: 0.1rem 0.2rem;
+  background-color: #FE5E53;
+  border-radius: 0.2rem;
+}
+main .merchant2 li .bottom li {
+  display: flex;
+  justify-content: space-between;
+}
+main .merchant2 li .bottom li div:first-child {
+  width: 25%;
+}
+main .merchant2 li .bottom li div:first-child img {
+  width: 100%;
+}
+main .merchant2 li .bottom li div:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 70%;
+}
+main .merchant2 li .bottom li div:nth-child(2) h2 {
+  font-size: 0.25rem;
+}
+main .merchant2 li .bottom li div:nth-child(2) p {
+  margin-top: 0.2rem;
+  font-size: 0.25rem;
+  color: rgba(0, 0, 0, 0.5);
+}
+main .blist {
+  width: 95%;
+  margin: 0 auto;
+  margin-bottom: 0.2rem;
+}
+main .blist .img > img {
+  width: 100%;
+}
+main .blist > ol > li ol {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+main .blist > ol > li ol li {
+  flex-shrink: 0;
+  margin-left: 0.2rem;
+  width: 30%;
+  text-align: center;
+}
+main .blist > ol > li ol li p {
+  font-size: 0.25rem;
+}
+main .blist > ol > li ol li p span {
+  color: #E32235;
+}
+main .blist > ol > li ol li p del {
+  font-size: 0.2rem;
+  color: rgba(0, 0, 0, 0.5);
+}
+main .blist > ol > li ol li img {
+  width: 100%;
+  vertical-align: middle;
+}
+main .blist > ol > li ol li:first-child {
+  margin-left: 0;
+}
+main .yourlove h2 img {
+  width: 100%;
+}
+main .yourlove ol {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+main .yourlove ol li {
+  width: 46%;
+  font-size: 0.25rem;
+}
+main .yourlove ol li div:first-child img {
+  width: 100%;
+}
+main .yourlove ol li div:last-child {
+  display: flex;
+  justify-content: space-between;
+}
+main .yourlove ol li div:last-child span:first-child {
+  color: #EB4649;
+}
+main .yourlove ol li div:last-child span:first-child del {
+  font-size: 0.2rem;
+  color: #b0b0b0;
+}
+main .yourlove ol li div:last-child span:last-child {
+  font-size: 0.2rem;
+  color: #b0b0b0;
+}

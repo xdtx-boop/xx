@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 需求一：给未访问过的超链接加红色字体 */
+      /* 
+      超链接a标签是一个特殊的标签它有独有2个伪类选择器，:link&:visited
+      
+      */
+      /* a:link {
+        color: red;
+        background-color: aqua;
+        font-size: 12px;
+      }
+      a:visited {
+        color: green;
+        background-color: blueviolet;
+        font-size: 30px;
+      } */
+
+      /*1、:link  用来表示未访问过的链接（正常链接） */
+      /* 需求二：给访问过的超链接加绿色字体 */
+      /*2、:visited 用来表示访问过的链接
+               由于隐私的原因，所以visited只能改字体颜色 */
+      /* 需求三：鼠标移入，链接字体变大到30px */
+      /* 3、:hover 用来表示鼠标移入的状态 */
+      h2:hover {
+        color: red;
+        /* font-size: 40px;
+        background-color: green;
+        text-decoration: underline; */
+      }
+      .box {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+      }
+      /* .box:hover {
+        width: 200px;
+        height: 200px;
+      } */
+      button:active + .box {
+        width: 200px;
+        height: 200px;
+        /* 显示元素 */
+    
+      }
+      /* 需求四：鼠标点击后，增加背景色pink */
+      /* 4、:active  鼠标点击后的状态 */
+      /* .title {
+        background-color: pink;
+      }
+      .title:active {
+        color: white;
+      }
+      .a1:hover {
+        color: black;
+      }
+      .a1:active {
+        background-color: pink;
+      } */
+      /* 
+       面试题：超链接的4个伪类，设置时，有没有顺序要求？
+       遵循“lvha”的顺序
+        :link,:visited,:hover,:active
+       */
+
+      /* .a2:visited {
+        color: blueviolet;
+      }
+      .a2:hover {
+        color: green;
+      }
+      .a2:active {
+        color: orange;
+      }
+      .a2:link {
+        color: red;
+      } */
+    </style>
+  </head>
+  <body>
+    <!-- <h1> -->
+      <!-- <a href="https://www.baidu.com" class="a1">百度1</a> -->
+      <!-- <a href="https://www.baidu.com" class="a2">百度2</a>
+    </h1> -->
+    
+    <button>
+      999999999
+    </button>
+    <strong class="box">123</strong>
+    <!--  <h2>太拿了杀保身判新畴。</h2> -->
+    <!-- <button>按钮</button>
+    <div class="box"></div> -->
+    <!-- <h3 class="title">迷面娘上德氏磊，得。</h3> -->
+  </body>
+</html>

@@ -1,0 +1,217 @@
+html {
+  font-size: 39px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  text-decoration: none;
+  border: none;
+  box-sizing: border-box;
+  color: black;
+}
+a:visited {
+  color: black;
+}
+a:visited:active {
+  color: black;
+}
+img {
+  vertical-align: middle;
+}
+.daohanglan {
+  position: fixed;
+  width: 100vw;
+  /* 关键：改用视口宽度，适配所有手机 */
+  max-width: 10rem;
+  /* 限制最大宽度为390px */
+  height: 1.8974rem;
+  overflow: hidden;
+  bottom: 0;
+  background-color: #fff;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #40668f;
+  border-top: 0.0154rem solid #40668f;
+  /* 解决上下滚轮：限制纵向溢出 */
+}
+.daohanglan .daohang {
+  width: 8.5385rem;
+  height: 1.1282rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.daohanglan .daohang a img {
+  width: 0.5385rem;
+  height: 0.5385rem;
+  vertical-align: middle;
+}
+.daohanglan .daohang a p {
+  /** 文本1 */
+  font-size: 0.2821rem;
+  font-weight: 300;
+  color: #40668f;
+  text-align: center;
+}
+.daohanglan .daohang .dq img {
+  width: 1.0572rem;
+  height: 1.0441rem;
+  vertical-align: middle;
+}
+.daohanglan .dhbj {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 0;
+  width: 10rem;
+}
+.daohanglan .dhbj img {
+  width: 0.5128rem;
+  height: 0.5128rem;
+}
+.zzzzz {
+  width: 100vw;
+  max-width: 10rem;
+  height: 1.8974rem;
+}
+.kj2 {
+  width: 10rem;
+  height: 21.641rem;
+}
+.bj2 {
+  width: 10rem;
+  height: 21.641rem;
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.bj2::-webkit-scrollbar {
+  display: none;
+}
+.bj2 .db3 {
+  background: linear-gradient(90deg, #134857 0%, #3b818c 100%);
+  width: 10rem;
+  height: 2.7949rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bj2 .db3 .zw {
+  width: 10rem;
+  height: 1.1823rem;
+}
+.bj2 .db3 .dbss {
+  display: flex;
+  align-items: center;
+  width: 9.3333rem;
+  height: 0.9231rem;
+  border-radius: 1.5385rem;
+  background: #ffffff;
+}
+.bj2 .db3 .dbss img {
+  margin-left: 0.2308rem;
+  width: 0.5641rem;
+  height: 0.5641rem;
+}
+.bj2 .lun {
+  width: 10rem;
+  height: 5.2308rem;
+}
+.bj2 .lun img {
+  width: 10rem;
+  height: 5.2308rem;
+}
+.bj2 .dao {
+  position: relative;
+  width: 10rem;
+  height: 3.7692rem;
+  overflow: hidden;
+  background: rgba(216, 227, 231, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.bj2 .dao > img:first-child {
+  position: absolute;
+  left: -1rem;
+  width: 2.1795rem;
+  height: 3.9487rem;
+}
+.bj2 .dao > img:nth-child(2) {
+  position: absolute;
+  right: 0rem;
+  top: 0rem;
+  width: 1.1282rem;
+  height: 3.9487rem;
+  opacity: 1;
+}
+.bj2 .dao > img:nth-child(3) {
+  position: absolute;
+  right: 0;
+  bottom: -2.1282rem;
+  width: 1.1282rem;
+  height: 3.9487rem;
+}
+.bj2 .dao .daohantu {
+  background-image: url(../../img/3.img/asd.png);
+  width: 10rem;
+  height: 1.0256rem;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.bj2 .dao .daohantu img {
+  width: 0.4138rem;
+  height: 0.4615rem;
+  opacity: 1;
+}
+.bj2 .dao .daohangwen {
+  width: 10rem;
+  height: 0.4103rem;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.bj2 .dao .daohangwen span {
+  display: inline-block;
+  font-size: 0.3077rem;
+  font-weight: 400;
+  line-height: 0.4036rem;
+}
+.bj2 .tu {
+  display: flex;
+  flex-direction: column;
+  height: 7.8205rem;
+  justify-content: space-between;
+}
+.bj2 .tu > img {
+  width: 10.0769rem;
+  height: 2.6154rem;
+}
+.bj2 .tu .tu2 {
+  display: flex;
+  justify-content: space-between;
+  width: 10rem;
+}
+.bj2 .tu .tu2 > img {
+  width: 4.8718rem;
+  height: 5.1282rem;
+}
+.bj2 .tu .tu2 .tu3 {
+  display: flex;
+  flex-direction: column;
+  height: 5.1538rem;
+  justify-content: space-between;
+}
+.bj2 .tu .tu2 .tu3 img {
+  width: 5rem;
+  height: 2.5641rem;
+}

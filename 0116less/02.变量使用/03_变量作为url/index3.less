@@ -1,0 +1,14 @@
+@w: 300px;
+@h: height;
+@s: #wrap;
+@url: 'https://cdn.cnbj1.fds.api.mi-img.com/mi-mall/e981f78d2ac17c504975a719cb8b069d.png?w=632&h=340';
+
+@{s} {
+    //选择器作为变量
+    width: @w; //属性值作为变量
+    @{h}: @w; //属性名作为变量
+    background-color: red;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(@url);
+}

@@ -1,0 +1,126 @@
+// 版心
+.printarea {
+    width: 95%;
+    margin: 0 auto;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 1;
+    border-bottom: solid .005rem rgba(0, 0, 0, 0.5);
+    padding: .15rem 0;
+    background-color: white;
+
+    nav {
+        .printarea;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+
+        img {
+            height: .6rem;
+            vertical-align: middle;
+        }
+
+        div:nth-child(2) {
+            background-color: #E4E3E4;
+            display: flex;
+            align-items: center;
+            height: .6rem;
+            width: 70%;
+            display: flex;
+            align-items: center;
+            padding: 0 .2rem;
+            border: .005rem solid rgba(0, 0, 0, 0.2rem);
+            border-radius: .4rem;
+
+            img {
+                height: 70%;
+
+            }
+
+            input {
+                height: 100%;
+                width: 100%;
+                border: none;
+                outline: none;
+                font-size: .3rem;
+                background-color: transparent;
+                color: #b0b0b0;
+            }
+        }
+    }
+
+}
+
+main {
+    padding: 0.9rem 0rem 8rem;
+    display: flex;
+    justify-content: space-between;
+
+    // 取代固定定位空间
+    .void {
+        visibility: hidden;
+        height: 0;
+        width: 20%;
+    }
+
+    aside {
+        height: 100%;
+        position: fixed;
+        width: 20%;
+        background-color: #F1F4F5;
+        text-align: center;
+        top: 0.9rem;
+        left: 0;
+
+        li {
+            padding: .35rem 0;
+            font-size: .25rem;
+        }
+
+        .li {
+            background-color: white;
+            border-left: solid #D4274F .06rem;
+        }
+    }
+
+    .content {
+        width: 78%;
+        padding-right: .15rem;
+
+
+        li {
+            margin: .2rem 0;
+
+            img {
+                width: 100%;
+                vertical-align: middle;
+            }
+
+            h2 {
+                color: #7A7A7B;
+                margin: .15rem 0;
+            }
+
+            .shoplist {
+                display: flex;
+                flex-wrap: wrap;
+
+                li {
+                    width: 33.33%;
+                    text-align: center;
+                    font-size: .25rem;
+
+                    img {
+                        vertical-align: middle;
+                        width: 65%;
+                    }
+                }
+            }
+        }
+
+    }
+}

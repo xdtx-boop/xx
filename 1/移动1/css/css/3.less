@@ -1,0 +1,181 @@
+@import url(../ty/ty.less);
+@bbb: url(../../img/3.img/asd.png);
+
+.kj2 {
+    .tykj;
+
+}
+
+.bj2 {
+    .tykj;
+    position: relative;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    & .db3 {
+        background: linear-gradient(90deg, rgba(19, 72, 87, 1) 0%, rgba(59, 129, 140, 1) 100%);
+
+        & .zw {
+            width: 10rem;
+            height: 1.1823rem;
+        }
+
+        width: 10rem;
+        height: 2.7949rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        & .dbss {
+            display: flex;
+            align-items: center;
+
+            width: 9.3333rem;
+            height: .9231rem;
+            border-radius: 1.5385rem;
+            background: rgba(255, 255, 255, 1);
+
+            & img {
+                margin-left: .2308rem;
+                width: .5641rem;
+                height: .5641rem;
+
+            }
+        }
+
+    }
+
+    & .lun {
+        width: 10rem;
+        height: 5.2308rem;
+
+        & img {
+
+            width: 10rem;
+            height: 5.2308rem;
+
+
+        }
+    }
+
+    & .dao {
+        position: relative;
+        width: 10rem;
+
+        height: 3.7692rem;
+        overflow: hidden;
+        background: rgba(216, 227, 231, 0.5);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+
+        &>img {
+            &:first-child {
+                position: absolute;
+                left: -1rem;
+                width: 2.1795rem;
+                height: 3.9487rem;
+            }
+
+            &:nth-child(2) {
+                position: absolute;
+                right: 0rem;
+                top: 0rem;
+                width: 1.1282rem;
+                height: 3.9487rem;
+                opacity: 1;
+            }
+
+            &:nth-child(3) {
+                position: absolute;
+                right: 0;
+                bottom: -2.1282rem;
+                width: 1.1282rem;
+                height: 3.9487rem;
+
+            }
+        }
+
+
+
+        & .daohantu {
+            background-image: @bbb;
+            width: 10rem;
+            height: 1.0256rem;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-size: 100% 100%; // 背景图适配元素宽高
+            background-repeat: no-repeat; // 禁止重复
+            background-position: center; // 居中显示
+
+            & img {
+
+                width: .4138rem;
+                height: .4615rem;
+                opacity: 1;
+
+            }
+        }
+
+        & .daohangwen {
+            width: 10rem;
+            height: .4103rem;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+
+            & span {
+                display: inline-block;
+                font-size: .3077rem;
+                font-weight: 400;
+                line-height: .4036rem;
+            }
+        }
+
+    }
+
+    & .tu {
+        display: flex;
+        flex-direction: column;
+        height: 7.8205rem;
+        justify-content: space-between;
+
+        &>img {
+            width: 10.0769rem;
+            height: 2.6154rem;
+        }
+
+        & .tu2 {
+            display: flex;
+            justify-content: space-between;
+            width: 10rem;
+
+            &>img {
+                width: 4.8718rem;
+                height: 5.1282rem;
+            }
+
+            & .tu3 {
+                display: flex;
+                flex-direction: column;
+                height: 5.1538rem;
+                justify-content: space-between;
+
+                & img {
+
+                    width: 5rem;
+                    height: 2.5641rem;
+
+
+                }
+            }
+        }
+    }
+}

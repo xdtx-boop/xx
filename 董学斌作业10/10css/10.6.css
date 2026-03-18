@@ -1,0 +1,25 @@
+div{
+    width: 570px;
+}
+table {
+    border-collapse: collapse;
+}
+h1{
+    text-align: center;
+}
+td {
+    width: 80px;
+    height: 50px;
+    border: 1px solid red;
+   text-align: center;
+}
+tr:first-child td:last-child {
+            width: 160px; /* 2×80px，对应2列宽度，确保第七列有载体 */
+            min-width: 160px; /* 锁定最小宽度，防止压缩 */
+        }
+tr:nth-child(14) td:last-child {
+    height: 150px;
+}
+tr:nth-child(17) td:last-child {
+    height: 100px;
+}

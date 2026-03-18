@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      .nav {
+        width: 30px;
+        height: 30px;
+        background-color: blueviolet;
+        position: fixed;
+        text-align: center;
+        line-height: 30px;
+        right: 0px;
+        top: 40%;
+      }
+      .con {
+        position: absolute;
+        left: 0px;
+        top: 0;
+        width: 200px;
+        height: 30px;
+        background-color: blueviolet;
+        z-index: -1;
+      }
+    </style>
+    <script src="./animation.js"></script>
+  </head>
+  <body>
+    <div class="nav">
+      <span>⬅️</span>
+      <div class="con">移入弹出</div>
+    </div>
+    <script>
+      var s1 = document.querySelector("span");
+      var nav = document.querySelector(".nav");
+      var con = document.querySelector(".con");
+      nav.addEventListener("mouseenter", function () {
+        animation(con, -170, function () {
+          s1.innerHTML = "➡️";
+        });
+      });
+      nav.addEventListener("mouseleave", function () {
+        animation(con, 0, function () {
+          s1.innerHTML = "⬅️";
+        });
+      });
+    </script>
+  </body>
+</html>

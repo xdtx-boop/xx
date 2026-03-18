@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>侦听/监视 属性的变化</title>
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <h1>{{msg}}</h1>
+      数字：<input type="text" v-model="number" /><br />
+      <h2>num10:{{num10}}</h2>
+      c：<input type="text" v-model="a.b.c" />
+    </div>
+    <script>
+      const vm = new Vue({
+        // template:''
+        el: "#app",
+        data() {
+          return {
+            msg: "侦听属性的变化",
+            number: 1,
+            a: {
+              b: {
+                c: 100,
+              },
+            },
+          };
+        },
+        //  methods:{},
+        computed: {
+          num10() {
+            return this.number * 10;
+          },
+        },
+        watch: {
+          // 监听简写
+          // 监听vue原有数据（data中数据）
+          number(newVal, oldVal) {
+            console.log(newVal);
+            console.log(oldVal);
+          },
+          // 监听计算属性
+          num10() {
+            console.log("num10变化了");
+          },
+          // 监听多级结构属性
+          // 'a.b.c':function() {
+          //   console.log("a变化了");
+          // },
+          // 监听的完整写法
+          a: {
+            // 如果监听中只有handler，不需要其他配置，此时你就可以使用简写
+            // handler默认情况下，只有当a中的数据变化了，才会执行，初始化不执行
+            handler(n, o) {
+              console.log("c变化了，你想执行的逻辑");
+            },
+            // 开启深度监听
+            deep: true,
+            // 初始化就执行handler函数
+            immediate: true,
+          },
+        },
+      });
+      //3、 如何后期添加监视？调用Vue相关的API即可。
+      //3.1 语法：vm.$watch('被监视的属性名', {})
+      // vm.$watch("number", function (n, o) {
+      //   console.log(n, o);
+      // });
+      // vm.$watch("num10", {
+      //   handler(n, o) {
+      //     console.log(n, o);
+      //   },
+      //   deep: true,
+      //   immediate: true,
+      // });
+      //3.2 这是后期添加监视的简写形式。
+    </script>
+  </body>
+</html>

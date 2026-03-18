@@ -1,0 +1,138 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Untitled Document</title>
+    <link rel="stylesheet" type="text/css" href="../css/css.css" />
+    <script>
+      //实现需求
+      /* 需求:定义一个函数，专门用来为指定的元素绑定单击响应式函数
+			  参数：
+				 idSrt  要绑定单击响应函数的对象的id属性值
+				 fun  事件的回调函数，当单击元素时，该函数就会被触发
+     */
+      function a(idSrt, fun) {
+        let hca1 = document.getElementById(idSrt);
+        hca1.addEventListener("click", fun);
+      }
+      function fun1() {
+        console.log("asdasd");
+      }
+      window.onload = function () {
+        a("movie", fun1);
+        //需求1  查找#game下所有li节点，并打印所有li的内容
+        //   let a=document.getElementById('game')
+        //  let b=a.getElementsByTagName('li')
+        //   b=[...b]
+        //   for (let i in b){
+        //     console.log(b[i]);
+        //   }
+
+        //需求2  返回#game的所有子节点，并打印（有文本节点和无文本节点，分别打印）
+        // let a=document.getElementById('game')
+        // let b=a.childNodes
+        // console.log(b);
+        // for (let i in b){
+        //   console.log(b[i]);
+        // }
+        // b=a.children
+        // console.log(b);
+        // for (let i in b){
+        //   console.log(b[i]);
+        // }
+        //需求3  返回#phone的第一个子节点，并打印（有文本节点和无文本节点，分别打印）
+        // let a = document.getElementById("phone");
+        // let b = a.firstChild;
+        // console.log(b);
+        // b=a.firstElementChild
+        // console.log(b);
+        //需求4  返回#bj的父节点，并用innerText打印内容
+        // let a = document.getElementById("bj");
+        // console.log(a);
+        // console.log(a.innerText);
+
+        //需求5  返回#android的前一个兄弟节点（有文本节点和无文本节点，分别打印）
+        // let a=document.getElementById('android')
+        // console.log(a.previousElementSibling);
+        // console.log(a.previousSibling);
+        // console.log(a.nextSibling);
+        // console.log(a.nextElementSibling);
+
+        //需求6  读取#username的value属性值，并打印
+        // let a=document.getElementById('username')
+        // console.log(a.value);
+
+        //需求7  设置#username的value属性值，并修改成‘你可真好看’
+        // let a=document.getElementById('username')
+        // a.value='你可真好看'
+        // console.log(a.value);
+
+        //需求8  多种方式 返回#bj的文本值（innerHTML、innerText、nodeValue）
+        // let a=document.getElementById('bj')
+        // console.log(a.innerHTML);
+        // console.log(a.innerText);
+        // console.log(a.firstChild.nodeValue);
+      };
+    </script>
+  </head>
+
+  <body>
+    <div id="total">
+      <div class="inner">
+        <p>你喜欢哪个电影?</p>
+        <ul id="movie">
+          <li id="bj">北京，我爱你</li>
+          <li>爱上西雅图</li>
+          <li>叶问3</li>
+          <li>前任3</li>
+        </ul>
+
+        <br />
+        <br />
+
+        <p>你喜欢哪款游戏?</p>
+
+        <ul id="game">
+          <li id="rl">王者荣耀</li>
+          <li>消消乐</li>
+          <li>极品飞车</li>
+          <li>魔兽</li>
+        </ul>
+
+        <br />
+        <br />
+
+        <p>你手机的操作系统是?</p>
+
+        <ul id="phone">
+          <li>IOS</li>
+          <li id="android">Android</li>
+          <li>Windows Phone</li>
+        </ul>
+      </div>
+
+      <div class="inner">
+        gender:
+        <input class="hi" type="radio" name="gender" value="male" />
+        Male
+        <input class="hi" type="radio" name="gender" value="female" />
+        Female
+        <br />
+        <br />
+        name:
+        <input type="text" name="name" id="username" value="abcde" />
+      </div>
+    </div>
+    <div id="btnList">
+      <h3>需求如下：</h3>
+      <div><button id="btn01">1、查找#city下所有li节点</button></div>
+      <div><button id="btn02">2、返回#city的所有子节点</button></div>
+      <div><button id="btn03">3、返回#phone的第一个子节点</button></div>
+      <div><button id="btn04">4、返回#bj的父节点</button></div>
+      <div><button id="btn05">5、返回#android的前一个兄弟节点</button></div>
+      <div><button id="btn06">6、返回#username的value属性值</button></div>
+      <div><button id="btn07">7、设置#username的value属性值</button></div>
+      <div><button id="btn08">8、返回#bj的文本值</button></div>
+    </div>
+  </body>
+</html>

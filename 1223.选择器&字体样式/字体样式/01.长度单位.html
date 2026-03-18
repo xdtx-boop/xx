@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title></title>
+    <!-- 
+     长度单位
+       1、绝对单位，一旦大小设置成功，不会随着其他因素而改变
+          像素(px)又叫css像素/程序员像素
+            在pc端，1个css像素（1个px）=== 1个物理像素===1个发光的小元件
+              像素正常情况下，我们是无法观测的， 我们可以放大，放大到一定程度，可以看到
+              他就是一个1*1小正方形
+         
+
+       2、相对单位：会随着某一个元素的改变，而大小发生变化
+          百分比 %  
+            会跟随着父元素的大小变化而变化，后期可以做流式布局
+          em
+            会随着当前元素的字体大小变化而变化，1em=1个font-size,
+            如果当前元素没有设置大小，它会继承其祖先元素的字体大小，如果都没有设置字体大小，
+            最终会继承根标签（html）的字体大小，默认是16px
+          rem  
+            r===root 根
+            会随着根标签的字体大小变化而变化，1rem=1个html的font-size
+          vw
+            viewport width === 1个设备视口宽度的100%===100vw
+            1vw=设备视口宽度的1%
+          vh  viewport height  ===1个设备视口高度的100%===100vh
+            1vh=设备视口高度的1%
+			
+    */ -->
+    <style>
+      html {
+        font-size: 15px;
+      }
+      .box {
+        width: 50vw;
+        height: 50vh;
+        background-color: red;
+        font-size: 18px;
+      }
+      /* .box1 {
+        font-size: 15px;
+        width: 10rem;
+        height: 10rem;
+        background-color: orange;
+      } */
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <div class="box1"></div>
+    </div>
+  </body>
+</html>

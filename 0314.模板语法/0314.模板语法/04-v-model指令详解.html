@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>v-model指令详解</title>
+    <!-- 安装Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <!-- 需求：实时收集用户在输入框中输入的数据
+           v-bind和v-model的区别和联系-->
+    <!-- 准备一个容器 -->
+    <div id="app">
+      <h1>{{msg}}</h1>
+      <!-- 1、完整写法 -->
+      <!-- v-bind指令：<input type="text" v-bind:value="msg" /><br /> -->
+      <!-- v-model指令：<input type="text" v-model:value="msg" /><br /> -->
+
+      <!-- 注意：v-model只能在表单元素上使用 -->
+      <!-- <h1></h1> -->
+      <!-- <img src="" alt=""> -->
+      <!-- <a v-bind:href="url">bind百度</a> -->
+      <!-- <a v-model:href="url">model百度</a> -->
+      <!--2、 简写 -->
+      <!-- v-bind指令：<input type="text" /><br />
+      v-model指令：<input type="text" /><br /> -->
+      <h2>{{keyword}}</h2>
+      <input type="text" placeholder="请输入你的todo" v-model:value="keyword" />
+      <!-- v-model基本上都是作用域value属性 -->
+      <input type="text" placeholder="请输入你的todo" v-model="keyword" />
+
+
+    </div>
+
+    <!-- vue程序 -->
+    <script>
+      new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "v-model的使用",
+            name1: "zhangsan",
+            name2: "wangwu",
+            url: "https://www.baidu.com",
+            keyword: "",
+          };
+        },
+      });
+    </script>
+  </body>
+</html>

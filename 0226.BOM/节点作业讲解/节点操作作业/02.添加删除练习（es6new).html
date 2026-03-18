@@ -1,0 +1,168 @@
+<!doctype html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>添加删除记录练习</title>
+    <link rel="stylesheet" type="text/css" href="./css/ex02.css" />
+    <script type="text/javascript">
+      window.onload = function () {
+        let that;
+        class Add {
+          constructor() {
+            // 保存this
+            that = this;
+            this.arr = [
+              {
+                id: 1,
+                name: "tom",
+                email: "tom@tom.com",
+                salary: 5000,
+              },
+              {
+                id: 2,
+                name: "jack",
+                email: "jack@tom.com",
+                salary: 8000,
+              },
+              {
+                id: 3,
+                name: "tim",
+                email: "tim@tom.com",
+                salary: 10000,
+              },
+            ];
+            this.tbody = document.querySelector("#employeeTable>tbody");
+            this.addEmpButton = document.getElementById("addEmpButton");
+            // 渲染数据
+            this.render();
+            // 调用监听事件
+            this.event();
+          }
+          // 监听事件
+          event() {
+            this.addEmpButton.addEventListener("click", this.addEmpButtonFun);
+            this.tbody.addEventListener("click", this.delFun);
+          }
+          // 删除
+          delFun(e) {
+            if (e.target.id == "del") {
+              let index = e.target.getAttribute("index");
+              // 第一种写法
+              // for (let j = 0; j < that.arr.length; j++) {
+              //   if(index==that.arr[j].id){
+              //     that.arr.splice(j,1)
+              //   }
+              // }
+              // 第二种写法
+              that.arr = that.arr.filter((item) => {
+                return item.id != index;
+              });
+              // 渲染数据
+              that.render();
+            }
+          }
+          // 添加数据
+          addEmpButtonFun() {
+            let empNameValue = document.getElementById("empName").value;
+            let emailValue = document.getElementById("email").value;
+            let salaryValue = document.getElementById("salary").value;
+            let obj = {
+              id: +new Date(),
+              name: empNameValue,
+              email: emailValue,
+              salary: salaryValue,
+            };
+            that.arr.push(obj);
+            // console.log(that.arr);
+            // 渲染函数
+            that.render();
+
+            // 清除内容
+            document.getElementById("empName").value = "";
+            document.getElementById("email").value = "";
+            document.getElementById("salary").value = "";
+          }
+
+          // 渲染数据
+          render() {
+            let str = "";
+            for (let i = 0; i < this.arr.length; i++) {
+              str += `
+                  <tr>
+                    <td>${this.arr[i].name}</td>
+                    <td>${this.arr[i].email}</td>
+                    <td>${this.arr[i].salary}</td>
+                    <td><a href="javascript:;" id="del" index="${this.arr[i].id}">Delete</a></td>
+                </tr> 
+           `;
+            }
+            // this.tbody.insertAdjacentHTML("beforeend", str);
+            this.tbody.innerHTML = str;
+          }
+        }
+        new Add();
+      };
+    </script>
+  </head>
+
+  <body>
+    <table id="employeeTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Salary</th>
+          <th>&nbsp;</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+      <!-- <tr>
+        <td>Tom</td>
+        <td>tom@tom.com</td>
+        <td>5000</td>
+        <td><a href="javascript:;" id="del">Delete</a></td>
+      </tr> 
+     <tr>
+        <td>Jerry</td>
+        <td>jerry@sohu.com</td>
+        <td>8000</td>
+        <td><a href="javascript:;" id="del">Delete</a></td>
+      </tr>
+      <tr>
+        <td>Bob</td>
+        <td>bob@tom.com</td>
+        <td>10000</td>
+        <td><a href="javascript:;" id="del">Delete</a></td>
+      </tr>  -->
+    </table>
+
+    <div id="formDiv">
+      <h4>添加新员工</h4>
+      <table>
+        <tr>
+          <td class="word">name:</td>
+          <td class="inp">
+            <input type="text" name="empName" id="empName" />
+          </td>
+        </tr>
+        <tr>
+          <td class="word">email:</td>
+          <td class="inp">
+            <input type="text" name="email" id="email" />
+          </td>
+        </tr>
+        <tr>
+          <td class="word">salary:</td>
+          <td class="inp">
+            <input type="text" name="salary" id="salary" />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center">
+            <button id="addEmpButton" value="abc">Submit</button>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>

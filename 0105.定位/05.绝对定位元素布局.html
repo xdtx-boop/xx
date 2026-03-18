@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box1 {
+        width: 400px;
+        height: 400px;
+        background-color: palegreen;
+        /* position: relative; */
+        /* 将元素转成单元格 */
+        /* display: table-cell;
+        vertical-align: middle;
+        text-align: center; */
+        /* 情况五：通过父元素控制子元素的位置 */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .box2 {
+        width: 100px;
+        height: 100px;
+        background-color: orange;
+        /* 情况一 */
+        /* position: absolute;
+        left: 0px;
+        right: 0px;
+        top: 0px;
+        bottom: 0px;
+        margin: auto; */
+        /* 情况二 */
+        /* position: absolute;
+        left:50%;
+        top: 50%;
+        margin-top: -50px;
+        margin-left: -50px; */
+        /* 情况三 */
+        /* display: inline-block; */
+        /* 情况四 */
+        /* position: absolute;
+        left:50%;
+        top: 50%;
+        transform: translate(-50%,-50%); */
+      }
+      /*  水平布局
+        left+margin-left+border-left+padding-left+width+padding-right
+        +border-right+margin-right+right
+      -当开启决定定位后，水平方向的布局等式就会加上left，right两个值
+          此时规则和之前一样，只是多添加了两个值
+            -当发生过度约束时
+                1:如果9个值中没有auto，则自动调整right值以使等式满足
+                2:如果有auto，则自动调整auto的值以使等式满足
+            -可设置auto的值
+              margin  width  left  right
+              四个值中，三个值固定，某一个值设为auto，则会调整这个auto值,
+                若width  left  right都为0，margin会均分四个方向值
+          —两个auto的情况
+              margin 和width为auto， 
+              margin 和left，right其中一个值为auto，
+              width 和left，right其中一个值，
+              left，right都为auto  
+          —三个auto的情况
+            margin  width  left ===> 
+            margin  width  right ===>  
+            width  left  right  ===>  
+          —四个值auto的情况
+       总结：
+       1、优先级排序：right>left>width>margin  
+       2、在绝对定位情况下，如何使元素水平垂直居中 
+            四边偏移量为相同的固定值，margin为auto
+    */
+      /*面试题： 如何使一个元素水平垂直居中 
+    1、开绝对定位的情况下，四边偏移量为相同的固定值，margin为auto
+    2、开绝对定位的情况下，left:50%;top: 50%;使用margin，使元素回退一半自身大小
+    3、开绝对定位的情况下，left:50%;top: 50%;使用平移，使元素回退一半自身大小
+    4、父元素转成单元格，设置水平垂直居中，同时将子元素设置为行内块元素
+    5、使用弹性盒子，设置主轴justify-content: center;居中，侧轴居中align-items: center;
+    */
+    </style>
+  </head>
+  <body>
+    <div class="box1">
+      <div class="box2">11</div>
+    </div>
+    <table border="1">
+      <tr>
+        <td style="width: 100px; height: 100px; text-align: center; vertical-align: middle">1222</td>
+      </tr>
+    </table>
+  </body>
+</html>

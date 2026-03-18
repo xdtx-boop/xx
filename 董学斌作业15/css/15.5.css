@@ -1,0 +1,70 @@
+@import url(./z/15.z.css);
+
+.heder {
+    width: 100%;
+}
+
+.xin {
+    padding: 50px;
+    width: 1026px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.l1 {
+    position: relative;
+
+}
+
+.l1 img {
+    position: absolute;
+    top: -13px;
+}
+
+.l1 img:nth-of-type(2) {
+    display: none;
+}
+
+ul {
+    width: 700px;
+    display: flex;
+    justify-content: space-between;
+}
+
+ul li {
+    line-height: 49px;
+}
+
+ul li p,
+span {
+    line-height: 49px;
+}
+
+ul+div {
+    display: flex;
+    width: 90px;
+    height: 49px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+ul+div img {
+    width: 23px;
+    height: 24px;
+    transition: all 3s;
+}
+
+li p:hover {
+    color: orange;
+}
+
+.l1:hover img:nth-of-type(2) {
+    display: block;
+}
+
+
+
+ul+div img:hover {
+    transform: rotate(90deg);
+}

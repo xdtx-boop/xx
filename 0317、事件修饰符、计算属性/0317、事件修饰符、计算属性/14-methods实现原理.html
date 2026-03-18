@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>methods实现原理</title>
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <button @click="fun">按钮</button>
+    </div>
+    <!-- vue程序 -->
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        // template:'',
+        data() {
+          return {
+            msg: "hello vue!",
+          };
+        },
+        methods: {
+          fun() {
+            this.fun1()
+          },
+          fun1() {
+            console.log('fun1');
+          },
+        },
+      });
+    </script>
+    <script>
+      class MyVue {
+        constructor(options) {
+          for (const key in options.methods) {
+            this[key] = options.methods[key];
+          }
+        }
+      }
+
+      const myvm = new MyVue({
+        methods: {
+          fun() {
+            console.log("fun");
+          },
+          fun1() {
+            console.log("fun1");
+          },
+        },
+      });
+      // console.log(myvm);
+    </script>
+  </body>
+</html>

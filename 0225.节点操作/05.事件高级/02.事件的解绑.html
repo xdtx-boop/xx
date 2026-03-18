@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>02.事件的解绑</title>
+  </head>
+  <body>
+    <!--需求： 单击事件，弹出一个内容,随后解绑点击事件 -->
+    <button id="btn01">onclick</button>
+    <button id="btn02">addEventListener()</button>
+    <button id="btn03">attachEvent()</button>
+    <script>
+      var btns = document.querySelectorAll("button");
+      // 1、传统注册方式
+      // btns[0].onclick = function () {
+      //   alert("1");
+      //   //解绑事件
+      //   btns[0].onclick = null;
+      // };
+      //2、 addEventListener方法注册
+      // eventTarget.removeEventListener(type,listener)
+      btns[1].addEventListener("click", fun);
+      function fun() {
+        alert(1);
+        // 解绑事件
+        btns[1].removeEventListener("click", fun);
+      }
+
+      //3、attachEvent方法注册
+      // btns[2].attachEvent("onclick", fun1);
+      // function fun1() {
+      //   alert("attachEvent 1");
+      //   btns[2].detachEvent("onclick", fun1);
+      // }
+    </script>
+  </body>
+</html>

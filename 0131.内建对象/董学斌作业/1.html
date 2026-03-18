@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      // // 1、查找字符串"adcdserddsfehdsd"中所有d出现的位置（将位置索引放入到数组中）以及次数
+      // let a = "adcdserddsfehdsd",
+      //   b = [],
+      //   d = 0;
+      // let c = a.split("");
+      // for (let i in c) {
+      //   if (c[i] == "d") {
+      //     d += 1;
+      //     b.push(i);
+      //   }
+      // }
+      // console.log(b, d);
+
+      // 2、判断一个字符串"adcdserddsfehdsd"中出现次数最多的字符，并统计其次数 *****
+      // let a = "adcdserddsfehdsd",
+      //   b = [],
+      //   c = "",
+      //   d = 0,
+      //   h = "";
+      // let e = a.split("");
+      // arr = e.length;
+      // for (let i = 0; i < arr; i++) {
+      //   if (i < e.length - 1 || i == 0) {
+      //     let len = e.length;
+      //     c = e[i];
+      //     e = e.filter((ia) => ia !== c);
+      //     b.unshift(len - e.length);
+      //     console.log(b);
+
+      //     if (b[0] > d) {
+      //       d = b[0];
+      //       h = c;
+      //     }
+      //   } else {
+      //     break;
+      //   }
+      // }
+      // console.log(h);
+      // console.log(d);
+
+      // 3、有一个字符串"adcdserddsfehdsd"，把其中的所有的d替换成-
+      // let a='adcdserddsfehdsd'
+      // let b=a.split('')
+      // for (let i in b){
+      //   if (b[i]=='d'){
+      //     b[i]='-'
+      //   }
+      // }
+      // b=b.join('')
+      // console.log(b);
+
+      // 4：根据date日期对象 输出格式：二零二四年五月二十日 五点二分零秒 周一  *****
+      // let date = new Date();
+      // let year = date.getFullYear();
+      // let month = date.getMonth() + 1;
+      // let d = date.getDate();
+      // let h = date.getHours();
+      // let m = date.getMinutes();
+      // let s = date.getSeconds();
+      // let day = date.getDay();
+      // let arr = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
+      // let res = `${year}年${month}月${d}日 ${h}时${m}分${s}秒 ${arr[day]}`;
+      // console.log(res);
+      // 5、计算指定日期是当前年的第几天
+
+      // ​ 题目描述：制作一个函数
+      // ，getDayNum( 年月日日期 )，可以返回指定日期是当前年的第几天
+      // ​ 例： getDayNum( “2024-1-2”) 返回值为：2
+      function getDayNum(dateStr) {
+          let [year, month, day] = dateStr.split("-").map(Number);
+          let targetDate = new Date(year, month - 1, day);
+          console.log(targetDate);
+          
+          let startOfYear = new Date(year, 0, 1);
+          console.log(startOfYear);
+          
+          let timeDiff = targetDate - startOfYear;
+          console.log(timeDiff);
+          
+          let dayDiff = Math.floor(timeDiff / (1000 * 60 * 60 * 24));
+          return dayDiff + 1;
+      }
+
+      console.log(getDayNum("2026-9-2"));
+
+      // 6、16进制随机颜色，
+      // ​ 题目描述：使用Math对象，制作一个16进制的随机颜色
+      // ​ 题目提示：16进制包括 “ 0 1 2 3 4 5 6 7 8 9 A B C D E F ”
+      // ​ 例： “#f23a4b”
+      // let a='0 1 2 3 4 5 6 7 8 9 A B C D E F',b=['#'],c=0
+      // a=a.split(' ')
+      // for (let i=0; i<6;i++){
+      //   c=Math.floor(Math.random()*a.length)
+      //   b.push(a[c])
+      // }
+      // b=b.join('')
+      // console.log(b);
+
+      // 7.用 js 实现随机选取 10–100 之间的 10 个数字，存入一个数组，并排序。
+      // let b=[]
+      // for (let i=0; i<100;i++){
+      //   c=Math.floor(Math.random()*91)+10
+      //   b.push(c)
+      // }
+      // console.log(b);
+    </script>
+  </head>
+  <body></body>
+</html>

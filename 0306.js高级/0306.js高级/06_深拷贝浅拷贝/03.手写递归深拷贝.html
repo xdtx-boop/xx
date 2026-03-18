@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>手写递归克隆</title>
+  </head>
+  <body>
+    <script>
+      function deepClone(oldData) {
+        if (typeof oldData === "object" && oldData !== null) {
+          let res = Array.isArray(oldData) ? [] : {};
+          for (const key in oldData) {
+            // 递归调用自己，深拷贝
+            res[key] = deepClone(oldData[key]);
+          }
+          return res;
+        } else {
+          //处理基本数据以及以及函数
+          return oldData;
+        }
+      }
+
+      //  测试：
+      let obj = {
+        name: "jack",
+        age: 18,
+        hobby: ["song", "run"],
+        sayHi(msg) {
+          console.log(msg);
+        },
+      };
+      let newObj = deepClone(obj);
+      obj.name = "tom";
+      obj.hobby[0] = "study";
+      newObj.sayHi("hi");
+      console.log(newObj);
+    </script>
+  </body>
+</html>

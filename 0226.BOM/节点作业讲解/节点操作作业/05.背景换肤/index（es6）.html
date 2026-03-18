@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      body,
+      ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      body {
+        background: url("img/1.jpg") no-repeat;
+        background-size: cover;
+        transition: 1s;
+      }
+
+      .img-list {
+        width: 100%;
+        height: 200px;
+        background-color: rgba(0, 0, 0, 0.6);
+      }
+
+      .img-list ul {
+        display: flex;
+        justify-content: space-around;
+        text-align: center;
+        padding-top: 50px;
+        height: 100px;
+      }
+
+      img {
+        height: 100%;
+      }
+
+      .btn {
+        width: 50px;
+        height: 50px;
+        background-image: url("img/upseek.png");
+        position: absolute;
+        top: 0;
+        right: 0;
+      }
+
+      .btn:hover {
+        background-position-y: -64px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="img-list">
+      <ul>
+        <li data-src="./img/1.jpg"><img src="./img/1-1.jpg" alt="" /></li>
+        <li data-src="./img/2.jpg"><img src="./img/2-2.jpg" alt="" /></li>
+        <li data-src="./img/3.jpg"><img src="./img/3-3.jpg" alt="" /></li>
+        <li data-src="./img/4.jpg"><img src="./img/4-4.jpg" alt="" /></li>
+        <li data-src="./img/5.jpg"><img src="./img/5-5.jpg" alt="" /></li>
+      </ul>
+    </div>
+    <div class="btn"></div>
+    <script>
+      let that;
+      class Btn {
+        constructor() {
+          that = this;
+          this.btn = document.querySelector(".btn");
+          this.imgList = document.querySelector(".img-list");
+          this.flag = true;
+          this.event();
+        }
+        event() {
+          this.btn.addEventListener("click", this.btnFun);
+          this.imgList.addEventListener("click", this.imgListFun);
+        }
+        btnFun() {
+          if (that.flag) {
+            that.imgList.style.display = "none";
+            that.flag = false;
+          } else {
+            that.imgList.style.display = "block";
+            that.flag = true;
+          }
+        }
+        imgListFun(e) {
+          if (e.target.nodeName == "IMG") {
+            let bigImageSrc = e.target.parentNode.getAttribute("data-src");
+            document.body.style.background = `url(${bigImageSrc}) top/cover no-repeat`;
+          }
+        }
+      }
+      new Btn();
+    </script>
+    <!-- <script>
+      //1、点击右上角 将btn以及小图隐藏
+      var btn = document.querySelector(".btn");
+      var imgTab = document.querySelector(".img-list");
+      var flag = true; // 默认img-list是显示的
+      btn.onclick = function () {
+        if (flag) {
+          imgTab.style.display = "none";
+          flag = false;
+        } else {
+          imgTab.style.display = "block";
+          flag = true;
+        }
+      };
+      // 2、点击小图，页面换成对应的大图
+      var lis = document.querySelectorAll("li");
+      for (var i = 0; i < lis.length; i++) {
+        lis[i].onclick = function () {
+          var bigImgUrl = this.getAttribute("data-src");
+          var body = document.querySelector("body");
+          body.style.background = `url("${bigImgUrl}") top/cover no-repeat`;
+        };
+      }
+    </script> -->
+  </body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="./1.css">
+  <style>
+    #m {
+      font-size: 30px;
+    }
+
+    p.g {
+      color: orange;
+    }
+
+    [title] {
+      color: yellowgreen;
+    }
+
+    [title$=d] {
+      font-size: 40px;
+    }
+  </style>
+
+</head>
+
+<body>
+  <!--需求一  标题变红色    用内联样式
+    需求二  第一句诗字体30px  用id选择器   用内部样式表
+    需求三  第二句，第三句诗加背景色绿色  用class选择器    用外部样式表
+    需求四  额外给第三句字体变橘色  用复合选择器  
+    需求五  给含有title属性的诗句加颜色黄绿色， 
+              并且给已属性值d结束的诗句变大字体40px
+  -->
+  <style>
+    h1 {
+      color: red
+    }
+  </style>
+
+  <h1>沁园春·雪</h1>
+  <h3>毛泽东</h3>
+  <ul>
+    <span>测试</span>
+    <li id="m">北国风光，千里冰封，万里雪飘。</li>
+    <li class="g">望长城内外，惟余莽莽；大河上下，顿失滔滔。</li>
+    <p class="g">山舞银蛇，原驰蜡象，欲与天公试比高。</p>
+    <p>须晴日，看红装素裹，分外妖娆。</p>
+    <li>江山如此多娇，引无数英雄竞折腰。</li>
+    <li>惜秦皇汉武，略输文采；唐宗宋祖，稍逊风骚。</li>
+    <li title="a">一代天骄，成吉思汗，只识弯弓射大雕。</li>
+    <li title="ad">俱往矣，数风流人物，还看今朝。</li>
+  </ul>
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 深浅拷贝只针对复杂数据类型，简单数据类型，只要拷贝，都是深拷贝
+      // let obj1 = {
+      //   num: 1,
+      // };
+      // // 1、直接赋值
+      // let obj2 = obj1; //将地址值赋值给obj2
+      // obj1.num = 666;
+      // console.log(obj1.num);//666
+      // console.log(obj2.num);//666
+      // 2、Object.assign() 合并对象
+      // 对于第一层数据，可以实现深拷贝
+      // 对于嵌套的二层及以上的数据，实现的是浅拷贝
+      // let obj1 = {
+      //   name: "jack",
+      //   num: {
+      //     a: 1,
+      //   },
+      // };
+      // let obj2=Object.assign({},obj1)
+      // obj1.num.a=888 //修改了obj1中num的a的值
+      // obj1.name='tom'
+      // console.log(obj2);
+      // 3、Array.prototype.concat()
+      // 对于第一层数据，可以实现深拷贝
+      // 对于嵌套的二层及以上的数据，实现的是浅拷贝
+      // let arr1 = [1, [2, 3]];
+      // // let arr2=[2]
+      // // let arr=[...arr1,...arr2]
+      // // let arr=arr1.concat(arr2)
+      // let arr = arr1.concat([]);
+      // arr1[0] = 666;
+      // arr1[1][0] = 888;
+      // console.log(arr);
+      // 4、Array.prototype.slice()
+      // 对于第一层数据，可以实现深拷贝
+      // 对于嵌套的二层及以上的数据，实现的是浅拷贝
+      // let arr1 = [0, 1, 2, [3, 4, 5]];
+      // let arr2 = arr1.slice(0);
+      // arr1[0] = 666;
+      // arr1[3][0] = 888;
+      // console.log(arr2);
+    </script>
+  </body>
+</html>

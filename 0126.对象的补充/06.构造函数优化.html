@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 需求：创建一个Person构造函数，
+      在Person构造函数中， 为每一个对象都添加了一个sayName的方法*/
+      function Person(name, age) {
+        this.name = name;
+        this.age = age;
+        this.sayHi = sayHi;
+      }
+
+      // 全局创建函数
+      // 不安全、不小心被重写了或者误删了
+      function sayHi() {
+        console.log("hi");
+      }
+
+      //···········
+      // function sayHi() {
+      //   console.log("hello");
+      // }
+
+      let p1 = new Person("jack", 18);
+      let p2 = new Person("tom", 18);
+
+      console.log(p1);
+      p1.sayHi();
+
+      /* 优化：
+      方法是在构造函数内部创建，
+               也就是构造函数每执行一次就会创建一个新的sayName方法
+               但所有实例的sayName都是唯一的，
+               这样就导致了构造函数执行一次就会创建一个新的方法，
+               执行一万次就会创建一万个新的方法
+                 而这一万个对象都是一样的，这是没有必要的，
+                 完全可以使所有的对象共享同一个方法
+         */
+      /* 弊端：
+         将函数定义在全局作用域，污染了全局作用域的命名空间
+           而且定义在全局作用域中也很不安全  */
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button>按钮</button>
+    <script>
+      // 1、函数直接调用，this指向window
+      // 2、函数是作为对象的方法调用，this指向对象
+      // 3、构造函数中的this，指向新创建的实例对象
+      // 4、函数的方法call，aplly，bind可以指定this对象
+      // 5、事件回调中，this指向事件源
+      // 6、箭头函数中，没有自己的this，会去上层作用域下寻找，直到找到全局作用域，全局下this就是window
+      // 7、定时器的this，指向window
+      let btnEle = document.querySelector("button");
+      //   btnEle.addEventListener('click',function(){
+      //     console.log(this);//指向事件源
+      //   })
+      btnEle.addEventListener("click", () => {
+        console.log(this);
+      });
+    </script>
+  </body>
+</html>

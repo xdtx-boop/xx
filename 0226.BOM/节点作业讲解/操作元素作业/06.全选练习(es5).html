@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>全选练习</title>
+    <style>
+      #root {
+        width: 300px;
+        height: 200px;
+        border: 1px solid red;
+        margin: 50px auto;
+      }
+    </style>
+    <script type="text/javascript">
+      /*
+      1:全选按钮
+         -点击按钮以后，四个多选框全部都被选中
+       */
+      window.onload = function () {
+        var checkedAllBtn = document.getElementById("checkedAllBtn");
+        //获取四个items,放到外面，就不用每次都获取了
+        var items = document.getElementsByName("items");
+        //顶部 全选/全不选按钮
+        var checkedAllBox = document.getElementById("checkedAllBox");
+
+        checkedAllBtn.onclick = function () {
+          //遍历items
+          for (i = 0; i < items.length; i++) {
+            //通过多选框的checked属性可以来获取或设置多选框的选中状态
+            //设置四个多选框变成选中状态
+            items[i].checked = true;
+          }
+          checkedAllBox.checked = true;
+        };
+        /*
+      	2:全不选按钮
+      	   -点击按钮以后，四个多选框都变成没选中的状态
+      	 */
+        var checkedNoBtn = document.getElementById("checkedNoBtn");
+        checkedNoBtn.onclick = function () {
+          for (i = 0; i < items.length; i++) {
+            items[i].checked = false;
+          }
+          checkedAllBox.checked = false;
+        };
+
+        /*
+      	3:反选按钮
+      	  -点击按钮后，选中的变成没选中，没选中的变成选中
+      	*/
+        var checkedRevBtn = document.getElementById("checkedRevBtn");
+        checkedRevBtn.onclick = function () {
+          for (i = 0; i < items.length; i++) {
+            //第二种方式
+            items[i].checked = !items[i].checked;
+            if (items[i].checked) {
+              num++;
+            }
+          }
+          // 重新判断一下全选/全不选按钮
+          // console.log(num);
+          var num = 0;
+          if (num == items.length) {
+            checkedAllBox.checked = true;
+          } else {
+            checkedAllBox.checked = false;
+          }
+        };
+        /*
+      	4:提交按钮
+      	  -点击按钮以后，将所有选中的多选框弹出 */
+        var sendBtn = document.getElementById("sendBtn");
+        sendBtn.onclick = function () {
+          for (i = 0; i < items.length; i++) {
+            if (items[i].checked) {
+              alert(items[i].value);
+            }
+          }
+        };
+
+        /*
+      5:全选/全不选 多选框
+      	  -当它选中时，其余的也选中，当它取消时，其余的也取消
+      	*/
+        checkOrNocheck();
+        function checkOrNocheck() {
+          //先设置单击响应式函数，
+          checkedAllBox.onclick = function () {
+            for (i = 0; i < items.length; i++) {
+              //第一种方式
+              //items[i].checked = checkedAllBox.checked;
+              //第二种方式
+              /* 在事件的响应函数中，响应函数给谁绑定的，this就是谁 */
+              items[i].checked = this.checked;
+            }
+          };
+
+          /*
+      	如果四个多选框全都选中，则checkedAllbox也应该选中
+      	如果四个多选框没都选中，则checkedAllbox也不应该选中
+      	*/
+
+          //为四个多选框分别绑定单击响应式函数
+          //首次循环，给每个items[i]绑定单击响应函数
+          for (var i = 0; i < items.length; i++) {
+            items[i].onclick = function () {
+              //默认将checkedAllBox设置为选中状态
+              checkedAllBox.checked = true;
+              // console.log(checkedAllBox.checked);
+              //设置
+              for (var j = 0; j < items.length; j++) {
+                //再次循环，判断每个j是否有被全选
+                //只要有一个没选中，则就不是全选
+                if (!items[j].checked) {
+                  //一旦进入判断，则是没选中的状态
+                  checkedAllBox.checked = false;
+                  break; //一旦进入判断，则已经得出结果，不用再继续判断
+                }
+              }
+            };
+          }
+        }
+      };
+    </script>
+  </head>
+
+  <body>
+    <form method="post" action="" id="root">
+      <br />
+      你爱好的运动是？<input type="checkbox" id="checkedAllBox" />全选/全不选 <br /><br />
+      <input type="checkbox" name="items" value="足球" />足球 <input type="checkbox" name="items" value="篮球" />篮球 <input type="checkbox" name="items" value="羽毛球" />羽毛球
+      <input type="checkbox" name="items" value="乒乓球" />乒乓球 <br /><br />
+      <input type="button" id="checkedAllBtn" value="全　选" />
+      <input type="button" id="checkedNoBtn" value="全不选" />
+      <input type="button" id="checkedRevBtn" value="反　选" />
+      <input type="button" id="sendBtn" value="提　交" />
+    </form>
+  </body>
+</html>

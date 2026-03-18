@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      h1 {
+        cursor: pointer;
+        margin: 50px auto;
+      }
+      /* 模态框 */
+      .modal-box {
+        display: none;
+        width: 400px;
+        height: 300px;
+        background-color: #bfa;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 99;
+      }
+      button {
+        position: absolute;
+        right: 50px;
+        top: 30px;
+        width: 80px;
+        line-height: 40px;
+      }
+      /* 遮罩层 */
+      .bg {
+        display: none;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        background-color: #000;
+        opacity: 0.3;
+      }
+      .title {
+        background-color: aqua;
+        line-height: 60px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>点击，弹出模态框</h1>
+    <!-- 弹出框 -->
+    <div class="modal-box">
+      <button>关闭</button>
+      <h2 class="title">我是一个可爱的模态框·····</h2>
+    </div>
+    <!-- 遮罩层 -->
+    <div class="bg"></div>
+    <!-- js -->
+    <script>
+      window.onload = () => {
+        var isDragging = false,
+          offsetX = 0,
+          offsetY = 0;
+        const a = document.querySelector("h1"),
+          b = document.getElementsByClassName("modal-box"),
+          c = document.querySelector("div>button"),
+          d = document.querySelector("h2"),
+          bg = document.getElementsByClassName("bg");
+        a.addEventListener("click", () => {
+          b[0].style.display = "block";
+        });
+        b[0].addEventListener("mousedown", (ev) => {
+          isDragging = true;
+          offsetX = ev.offsetX;
+          offsetY = ev.offsetY;
+          const rect = b[0].getBoundingClientRect();
+          b[0].style.transform = "none";
+          b[0].style.left = rect.left + "px";
+          b[0].style.top = rect.top + "px";
+        }); 
+        document.addEventListener("mousemove", (ev) => {
+          if (!isDragging) return;
+          const left = ev.clientX - offsetX;
+          const top = ev.clientY - offsetY;
+          b[0].style.left = left + "px";
+          b[0].style.top = top + "px";
+        });
+        document.addEventListener("mouseup", () => {
+          isDragging = false;
+        });
+        c.addEventListener("click", () => {
+          b[0].style.display = "none";
+        });
+      };
+    </script>
+  </body>
+</html>

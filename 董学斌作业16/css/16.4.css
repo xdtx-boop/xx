@@ -1,0 +1,67 @@
+@import url(../css/z/z.css);
+
+.bj {
+    width: 1920px;
+    height: 1080px;
+    background: url(../img/images2/bg.png)no-repeat center center/cover;
+    position: relative;
+    display: flex;
+}
+
+.mt {
+    top: 86.4px;
+    left: 614.4px;
+    width: 720px;
+    height: 720px;
+    position: relative;
+    animation: t 10s linear infinite;
+}
+
+.mt img {
+    position: absolute;
+}
+
+.mt img:first-of-type {
+    width: 720px;
+}
+
+.mt img:not(:first-of-type) {
+    width: 96px;
+    transform-origin: 48px 0px;
+    animation: d 10s linear infinite;
+}
+
+.mt img:nth-of-type(2) {
+    top: 162px;
+    left: 96px;
+}
+
+.mt img:nth-of-type(3) {
+    top: 475.2px;
+    left: 0px;
+}
+
+.mt img:nth-of-type(4) {
+    top: 656px;
+    left: 192px;
+}
+
+@keyframes t {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes d {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(-360deg);
+    }
+}

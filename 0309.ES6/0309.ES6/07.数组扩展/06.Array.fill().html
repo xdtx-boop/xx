@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>array.fill()</title>
+  </head>
+  <body>
+    <script>
+      /*  arr.fill('xxx','xxx')  
+      使用自己想要的参数替换原数组内容,但是会改变原来的数组*/
+      // let arr=[1,2,3,4,5]
+      // [{name:'jack',age:18},{name:'jack',age:18},{name:'jack',age:18}]
+      // let arr = new Array(10).fill({ name: "jack", age: 18 });
+      // let arr = new Array(10).fill({ name: "jack", age: 18 },5);
+      let arr = new Array(10).fill({ name: "jack", age: 18 },5,7);
+
+
+      console.log(arr);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>发送 AJAX 请求</title>
+  </head>
+
+  <body>
+    <script>
+      const p = new Promise((resolve, reject) => {
+        // 进行异步操作：定时器、ajax请求
+        // 第一次发送请求，例如登录==》cookie
+
+        //1. 创建请求实例对象
+        const xhr = new XMLHttpRequest();
+        //2. 初始化
+        xhr.open("get", "http://localhost:3000/users");
+        //3. 发送
+        xhr.send();
+        //4. 绑定事件, 处理响应结果
+        xhr.onreadystatechange = function () {
+          if (xhr.readyState === 4) {
+            if (xhr.status >= 200 && xhr.status < 300) {
+              // console.log(xhr.response);
+              resolve(xhr.response);
+              // 第二次发送请求：例如加入购物车
+            } else {
+              // console.log(xhr.status);
+              reject(xhr.status);
+            }
+          }
+        };
+      });
+
+      //指定回调
+      p.then(
+        (value) => {
+          console.log(value);
+        },
+        (reason) => {
+          console.error(reason);
+        },
+      );
+    </script>
+  </body>
+</html>

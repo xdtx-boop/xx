@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 对象是一组无序的属性和方法的集合
+      let per = new Object();
+      // 添加属性
+      per.name = "jack";
+      per.age = 18;
+      // 添加方法:给对象添加一个属性,属性值为函数
+      //   per.sayHi = function () {
+      //     console.log("hello");
+      //   };
+      //   let fun = function () {
+      //     console.log("hello");
+      //   };
+      //   per.sayHi = fun;
+
+      function fun() {
+        console.log("hello");
+      }
+      per.sayHi = fun;
+      //   console.log(per.sayHi);
+      per.sayHi();
+    </script>
+  </body>
+</html>

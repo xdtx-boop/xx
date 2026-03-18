@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>列表渲染</title>
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <h1>{{msg}}</h1>
+
+      <!-- <h2>1、遍历对象的属性</h2>
+      <ul>
+        <li v-for="(val,key) in user" :key="key">
+          <span>{{val}}</span>
+          <a href="">{{key}}</a>
+        </li>
+      </ul> -->
+      <!-- <hr /> -->
+
+      <!-- <h2>2、遍历字符串</h2>
+      <ul>
+        <li v-for="item,index in str" :key="index">{{item}}-{{index}}</li>
+      </ul>
+      <hr /> -->
+
+      <!-- <h2>3、遍历指定的次数</h2>
+      <ul>
+        <li v-for="item,index in 10" :key="index">{{item}}-{{index}}</li>
+      </ul>
+      <hr /> -->
+
+      <!-- <h2>4、遍历数组</h2>  -->
+      <!-- 静态列表 -->
+      <!-- <ul>
+        <li>张三</li>
+        <li>李四</li>
+        <li>王五</li>
+      </ul> -->
+
+      <!-- 动态列表 -->
+      <!-- 
+                1. v-for要写在循环项上。
+                2. v-for的语法规则：
+                    v-for="(变量名,index) in/of 数组"
+                    变量名 代表了 数组中的每一个元素
+             -->
+      <!-- <ul>
+        <li v-for="item,index in names" :key="index">
+          <strong>{{item}}</strong>
+          <span>{{index}}</span>
+        </li>
+      </ul> -->
+      <!-- 根据数据创建表格 -->
+      <!-- <table>
+        <tr>
+          <th>序号</th>
+          <th>会员名</th>
+          <th>年龄</th>
+          <th>选择</th>
+        </tr>
+        <tr>
+          <td>序号</td>
+          <td>会员名</td>
+          <td>年龄</td>
+          <td><input type="checkbox" /></td>
+        </tr>
+      </table> -->
+    </div>
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "列表渲染",
+            user: {
+              id: "001",
+              name: "张三",
+              gender: "男",
+              address: "合肥",
+            },
+            str: "helloworld",
+            counter: 10,
+            names: ["jack", "lucy", "james"],
+            vips: [
+              { id: "001", name: "jack", age: 20 },
+              { id: "002", name: "lucy", age: 18 },
+              { id: "003", name: "james", age: 30 },
+            ],
+          };
+        },
+      });
+    </script>
+  </body>
+</html>

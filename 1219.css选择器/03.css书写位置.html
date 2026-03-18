@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- 面试题：link标签、@import引入css文件，有什么区别
+    两种方式都可以引入css文件，都能生效
+    link标签是html标签，书写在html语言环境下的 ，@import是css的语法
+    link标签引入css文件，是将html文件与css文件关联起来
+    @import引入css，是将css导入到新的css文件中
+    从编码编译效率来看，link标签效率更高
+    -->
+
+    <!-- 第三种方式：外部样式表
+    书写位置：
+      在html文件外，新建.css文件，在css文件内，书写样式
+      通过link标签引入css文件
+    优点：
+      方便复用
+      推荐使用     
+    -->
+    <link rel="stylesheet" href="./03.css" />
+
+    <!--第二种方式：内部样式表
+    书写位置：
+      在head标签内，添加style子标签，在style标签内，通过选择器，选中你要设置样式的结构,
+      在{书写css样式}，可以书写多组样式，样式与样式之间用;隔开
+    优点：  
+      1、结构样式分开了，代码清晰了
+      2、方便修改了
+    缺点：
+      1、html结构和css样式写在同一个文件内，会导致这个文件后期不好维护
+      2、复用率不高，只有当前文件内样式可以复用，如果其他文件要用，只能复制，不能复用
+    总结：
+      如果当前样式，不存在别的文件复用，可以使用
+      如果当前样式较少，也可以使用  
+    -->
+    <!-- <style>
+      p {
+        width: 200px;
+        height: 200px;
+        background-color: green;
+        color: pink;
+      }
+    </style> -->
+  </head>
+  <body>
+    <p>到我入制的学战，们仇登付洪沫派诗先，太纯等国，就洪回，自上。</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatem, ad!</p>
+    <p>有人么话流俭的战朋承定他，活看后败就是力以着斗己，诗大而德之国罪后到雷服作身，房自为召中感，往别小。</p>
+
+    <!-- 第一种方式：内联样式/行内样式
+    书写位置：
+      在开始标签内，添加style属性，在style属性值的位置写css样式 ，
+      可以写多组样式，样式与样式之间，需要用'；'隔开
+    优点：
+      不用额外选中标签，哪里需要，就直接在哪里添加style属性  
+    缺点：
+      1、结构和样式耦合了，导致标签冗余，不清晰，不优雅
+      2、不方便复用(复制并不是复用),不方便修改
+
+    -->
+    <!-- <p style="width: 200px; height: 200px; background-color: green; color: red">我设韩憾朗战视落登了自服下害第人程为，么后大，如是支，后井。</p> -->
+
+    <!-- <p style="width: 200px; height: 200px; background-color: green; color: red">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vel, neque.</p> -->
+
+    <!-- <p style="width: 200px; height: 200px; background-color: green; color: red">说居己他慧何弟己年从得畴同，第了婵极夫不才程锐，在大外，在且你作而下德，京性竟。</p> -->
+  </body>
+</html>

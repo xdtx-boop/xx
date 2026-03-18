@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>正则扩展-反向断言</title>
+  </head>
+  <body>
+    <script>
+      //声明字符串
+      let str = "LP5211314你知道么666啦啦啦";
+      //正向断言   语法：x(?=y)  
+      // 根据匹配结果666后面的内容‘啦啦’，判断匹配结果是否合法
+    //   const reg = /\d+(?=啦)/;
+    //   const result = reg.exec(str);
+
+      //反向断言  (?<=y)x  根据匹配结果666前面的内容'么'，判断匹配结果是否合法
+      const reg = /(?<=么)\d+/;
+      const result = reg.exec(str);
+      console.log(result);
+    </script>
+  </body>
+</html>

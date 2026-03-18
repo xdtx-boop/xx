@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      //打印1-100之间所有的7的倍数的个数及总和
+      /* 1:打出1-100之间的数
+           2:打出7的倍数：
+               1.7.14.31.28.35····
+           3:每次求和，求个数
+           4:输出求和*/
+      //创建变量n用于表达奇数，sum用于储存7倍数之和
+      for (var n = 1, sum = 0, cont = 0; n <= 100; n++) {
+        if (n % 7 == 0) {
+          //判断n是否是7的倍数，被7整除的数，就是7的倍数
+          sum = sum + n;
+          cont++;
+        }
+      }
+      console.log("7的倍数:" + sum);
+      console.log("循环次数:" + cont);
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <style>
+    /* css空间 */
+    /* .box {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+      } */
+  </style>
+</head>
+
+<body>
+  <!-- html结构 -->
+  <!-- <div class="box"></div> -->
+  <!-- 创建一个js书写环境 -->
+  <script>
+    // ctrl+/  单行注释
+    /*多行注释*/
+    // js语言环境
+    // 1、alert 页面弹出
+    // alert("hello");//简写
+    // window.alert("hi"); //完整写法
+    // 2、控制台输出
+    //  console.log("<a href='#'>你好123</a>");
+    // 3、页面输出
+    // document.writeln("12345");
+    // document.writeln("<h1>123456</h1>");//可以识别标签
+
+    // 4、输入语句
+    // prompt("你叫什么名字");
+    // document.writeln(prompt("你叫什么名字"));
+    // alert(prompt("你叫什么名字"));
+    // console.log(prompt("你叫什么名字"));
+    // 5、输入语句--得到的时true或false，常用于做逻辑判断
+    // console.log(confirm("你确定要删除吗？"));
+
+    // let a = prompt(' asd');
+    // console.log(a);
+    // console.log(typeof a);
+    // let res = a - 0;
+    // console.log(typeof res);
+    // res = a - (-1);
+    // console.log(res)
+    // console.log(typeof res);
+    // res = a + (+1);
+    // console.log(res)
+    // console.log(typeof res);
+
+    // let a1 = (-1);
+    // res = Boolean(a1)
+    // console.log(res);
+
+    var c = 90,
+      d = 120,
+      e = 21;
+    console.log((c>d || c<d), (e>c || c>e), (d>e || e>d));
+
+  </script>
+</body>
+
+</html>
+<!-- 
+    一、js注释 （注释中的内容不会被执行，但可以在源代码中查看）
+       1、多行注释，默认的快捷键：shift+alt+a
+       2、单行注释，ctrl+/   只对后面的内容有效   
+       3、注释作用：  养成良好的编写注释的习惯，可以通过注释对代码进行一些调试
+    
+    二、为了方便信息的输入输出，JS中提供了一些输入输出语句
+      1、控制浏览器弹出一个警告框
+      2、让计算机在页面中输出一个内容
+      3、向控制台输出一个内容
+      4、用户输入数据
+
+    三、js代码是从上到下，一行行执行的，有执行顺序
+ -->

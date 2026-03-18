@@ -1,0 +1,7 @@
+/* css环境 */
+p {
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    color: red;
+}

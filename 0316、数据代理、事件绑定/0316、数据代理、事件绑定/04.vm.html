@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="./js/vue.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <!-- vue承诺，凡是写在data中的数据，都可以直接通过vm拿到，
+        只要在模板语句中，vm可以省略 
+        -->
+      <!-- 数据代理的意义：简化拿到Vue中data的数据 -->
+      <h1>{{a}}</h1>
+    </div>
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "vm的属性",
+            a: 1,
+            b: 2,
+            c: 3,
+          };
+        },
+      });
+      console.log(vm);
+    //   当传入data配置项时，vue先Object.defineProperty拷贝了2份，一份放到$data,一份放到_data
+    // 就_data通过Object.defineProperty实现了数据代理，目的是为了更方便的获取_data中的数据
+    // 代理对象：vm
+    // 目标对象：vm._data    
+    vm.a=888
+    </script>
+    <script>
+      //   class MyVue {
+      //     constructor(options) {
+      //       //   this.data = options.data;
+      //       for (const key in options.data) {
+      //         // 给myvm添加属性，值为options.data对象对应的属性值
+      //         // this[key]=options.data[key]
+      //         Object.defineProperty(this, key, {
+      //           get() {
+      //             console.log("监听到谁读了key属性");
+      //             return options.data[key];
+      //           },
+      //           set(val) {
+      //             console.log("监听到谁修改了key属性，vue要去更新页面");
+      //             options.data[key] = val;
+      //           },
+      //         });
+      //       }
+      //     }
+      //   }
+      //   const myvm = new MyVue({
+      //     data: {
+      //       a: 1,
+      //       b: 2,
+      //       c: 3,
+      //       msg: "hello",
+      //     },
+      //   });
+      //   console.log(myvm.a);
+      //   myvm.a = 888;
+      //   myvm.a
+      // 代理对象：myvm
+      // 目标对象：myvm.data
+      // 不动原数据，要修改，要读，操作原数据的备份
+    </script>
+  </body>
+</html>

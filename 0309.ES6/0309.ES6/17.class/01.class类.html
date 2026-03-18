@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>类声明</title>
+  </head>
+  <body>
+    <script>
+      // 需求：创建一个Person构造函数，添加方法
+      //es5通过构造函数实现
+      // function Person(name, age) {
+      //   this.name = name;
+      //   this.age = age;
+      // }
+
+      // // 添加静态属性:构造函数有，实例对象没有，不能使用
+      // Person.address='合肥'
+
+      // let p1 = new Person("jack", 18);
+      // // console.log(p1);
+      // console.log(Person.address);
+
+      // es6实现  class方法实现
+      class PersonN {
+        // 实例属性
+        a = 1;
+        // 静态属性
+        static address = "合肥";
+        //构造方法  constructor名字不能修改
+        constructor(name, age) {
+          this.name = name;
+          this.age = age;
+        }
+        // 当我们new实例对象的时候，这个方法自动执行
+        //方法必须使用该语法, 不能使用 ES5 的对象完整形式
+      }
+      let p1 = new PersonN("jack", 18);
+      console.log(p1);
+      console.log(PersonN.address);
+    </script>
+  </body>
+</html>

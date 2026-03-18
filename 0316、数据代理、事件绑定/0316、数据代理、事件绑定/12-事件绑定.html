@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vue的事件绑定</title>
+    <!-- 导入Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <!-- 容器 -->
+    <div id="app">
+      <!-- <button @click="flag=!flag">是否显示标题</button>
+      <h1 v-if="flag">{{msg}}</h1> -->
+      <!--需求二: 使用Vue来完成事件绑定   -->
+      <!-- <button v-on:click="msg='hello'">{{msg}}</button> -->
+      <!-- v-on:事件名==》@事件名 -->
+      <!-- <button @click="msg='hello'">{{msg}}</button> -->
+      <!-- <button onclick="getSum()">原生求和</button> -->
+      <!-- 调用函数,不传参，加不加（）,都可以 -->
+      <!-- <button @click="getSum1">10以内的和1</button> -->
+      <!-- 传参，需要加（） -->
+      <!-- <button @click="getSum2(20)">20以内的和2</button> -->
+      <!-- <h1>sum:{{sum}}</h1> -->
+      <!-- 使用插值语法，也调用methods中的方法，vm身上有methods中的方法 -->
+      <!-- <h2>sum:{{getSum2(10)}}</h2> -->
+      <!-- <h1>sum:{{sum}}</h1> -->
+      <!-- 1、注意：alert()并没有被Vue实例管理，无法直接调用-->
+      <!-- 2、注意：全局定义的sayHello()也不会被Vue实例管理。 -->
+      <!-- 3、正确的写法，配合methods配置项 -->
+      <!-- 4、v-on指令的简写形式 -->
+      <!-- 5、v-on指令的传参 sayHi($event, 'jack') -->
+      <!-- 当用户输入时，实时拿到用户输入 -->
+      <!--方式一：不传参时,事件回调默认会收到事件对象，只需要定义形参接收即可 -->
+      <!-- <input type="text" :value="keyword" @input="changeVal" /> <br /> -->
+      <!-- <input type="text" v-model="keyword" /> -->
+      <!-- 方式二：需要传参，有(),用$event占位，提醒浏览器，将事件对象传进对应位置 -->
+      <input type="text" :value="keyword" @input="changeVal(1,2,3,$event)" />
+      <br />
+
+      <h1>keyword:{{keyword}}</h1>
+    </div>
+    <!-- vue代码 -->
+    <script>
+      // 自定义一个函数
+      // function getSum() {
+      //   let sum = 0;
+      //   for (let i = 0; i <= 10; i++) {
+      //     sum += i;
+      //   }
+      //   // return sum;
+      //   console.log(sum);
+      // }
+
+      const vm = new Vue({
+        el: "#app",
+        // template:'',
+        data() {
+          return {
+            msg: "Vue的事件绑定",
+            flag: true,
+            sum: 0,
+            keyword: "",
+          };
+        },
+        methods: {
+          getSum1() {
+            let sum = 0;
+            for (let i = 0; i <= 10; i++) {
+              sum += i;
+            }
+            // return sum;
+            console.log(sum);
+          },
+          getSum2(n) {
+            let sum = 0;
+            for (let i = 0; i <= n; i++) {
+              sum += i;
+            }
+            // this.sum = sum;
+            console.log(this); //当前vm
+
+            return sum;
+            // console.log(sum);
+          },
+
+          changeVal(a, b, c, e) {
+            this.keyword = e.target.value;
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

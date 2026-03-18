@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+    font: normal normal 12px / 1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji, BlinkMacSystemFont, Helvetica Neue, Arial, PingFang SC, PingFang TC, PingFang HK, Microsoft Yahei, Microsoft JhengHei;
+}
+
+
+img {
+    border: 0;
+    vertical-align: middle;
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+
+div {
+    display: inline-block;
+    unicode-bidi: isolate;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none !important;
+    /* 强制清除下划线 */
+    color: #333333;
+    /* 统一默认文字颜色，替换浏览器默认蓝色 */
+    cursor: pointer;
+}

@@ -1,0 +1,64 @@
+@import url(./10css/10.css);
+
+div {
+    background-color: gray;
+    overflow: hidden;
+}
+
+li {
+    line-height: 62px;
+    float: left;
+    padding-right:30px;
+}
+
+img {
+    width: 100px;
+    float: left;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+#r2 {
+    float: right;
+     margin-right: 10px;
+     height: 62px;
+     text-align: center;
+     padding-left:10px;
+     padding-right: 10px;
+}
+#r1 {
+    float: right;
+     margin-right: 50px;
+     height: 62px;
+     text-align: center;
+     padding-left:10px;
+     padding-right: 10px;
+}
+
+a{
+        color: #F8F8F8;
+}
+#r1 a{
+    color: #986B0D;
+    border: 1px yellow solid;
+    padding: 10px 15px 10px 15px;
+    background-color: yellow;
+    border-radius: 20px;
+}
+#r2 a{
+        color: yellow;
+    border: 1px yellow solid;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+li:hover a{
+    color: blue;
+}
+#r2 a:hover{
+    background-color: yellow;
+    color: #986B0D;
+}
+#r1 a:hover{
+    background-color: transparent;
+    color: #fff;
+}

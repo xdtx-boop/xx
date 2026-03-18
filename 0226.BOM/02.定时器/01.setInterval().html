@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>setInterval()</title>
+  </head>
+
+  <body>
+    <!-- 需求：页面出现出现数字，每秒自增1 -->
+    <h1 id="count"></h1>
+    <button id="btn">清除定时器</button>
+    <script>
+      var count = document.getElementById("count");
+      var num = 1;
+      count.innerText = num;
+
+      let timer = setInterval(function () {
+        num++;
+        count.innerText = num;
+      }, 1000);
+      document.getElementById("btn").addEventListener("click", () => {
+        // 清除定时器
+        clearInterval(timer);
+      });
+
+      // setInterval(() => {
+      //   console.log(this);
+
+      // }, 1000);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Object.defineProperty()</title>
+  </head>
+  <body>
+    <!-- Object.create(),配置属性的value值，是否可被修改，可被删除，可被遍历 -->
+    <!-- 需求：用Object.defineProperty，为下面的变化person，添加name属性 -->
+    <script>
+      // 这是一个普通的对象
+      let person = {
+        age: 18,
+        job: "student",
+      };
+      // 方式一：新增属性
+      person.name1 = "jack1";
+      // console.log(person);
+      // 方式二：新增属性：Object.defineProperty(哪个对象，新增属性名，属性值配置对象)
+      // 增加属性，我们可以更加精细化的控制这个属性
+      Object.defineProperty(person, "name2", {
+        // 1、value配置项
+        // value: "jack2",
+        // 2、writable配置项,默认是false
+        // writable: true,
+        // 3、enumerable配置项
+        // enumerable:true,
+        // 4、configurable配置项
+        // configurable:true
+        // 5、get() {return 属性值},当用户读取这个属性的时候，getter就会执行
+        get() {
+          console.log("执行了");
+          return "jack2";
+        },
+        // 6、set(val) {},当用户修改这个属性时，setter就会执行
+        set(val) {
+          console.log("修改后的值",val);
+          // 不能直接将修改之后的值赋给person，否则会陷入递归调用，报内存溢出的错误
+          // person.name2=val
+        },
+      });
+      // person.name1 = "杰克1";
+      // person.name2 = "杰克2";
+      console.log(person);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <script src="../js/axios.js"></script>
+    <style>
+      #warp {
+        width: 400px;
+        margin: 50px auto;
+      }
+      .showUser {
+        width: 400px;
+        margin: 10px auto;
+        height: 260px;
+        border: 1px solid red;
+      }
+      li {
+        line-height: 2;
+        background-color: pink;
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="warp">
+      <button onclick="deleteInfo()">delete请求</button>
+    </div>
+    <script>
+      function deleteInfo() {
+        axios.delete("http://localhost:3000/list/3");
+        // axios({
+        //   method: "delete",
+        //   url: "http://localhost:3000/list/2",
+        // });
+      }
+    </script>
+  </body>
+</html>

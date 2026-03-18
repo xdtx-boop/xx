@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>w3导航条</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+      a {
+        color: #000;
+      }
+      .nav {
+        width: 1210px;
+        height: 48px;
+        background-color: #e8e7e4;
+        margin: 100px auto;
+      }
+      .nav > li {
+        float: left;
+        padding: 0 46.5px;
+        height: 48px;
+        line-height: 48px;
+      }
+      .nav > li:hover {
+        background-color: #3f3f3f;
+      }
+
+      .nav a {
+        color: #777;
+      }
+      .nav > li:hover > a {
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 按什么顺序写的结构，就按什么顺序去写样式 -->
+    <ul class="nav">
+      <li>
+        <a href="#">HTML/CSS</a>
+      </li>
+      <li>
+        <a href="#">Browser Side</a>
+      </li>
+      <li>
+        <a href="#">Server Side</a>
+      </li>
+      <li>
+        <a href="#">programming</a>
+      </li>
+      <li>
+        <a href="#">xml</a>
+      </li>
+      <li>
+        <a href="#">web building</a>
+      </li>
+      <li class="h">
+        <a href="#">reference</a>
+      </li>
+    </ul>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>async函数</title>
+  </head>
+  <body>
+    <script>
+      //async 函数
+      async function fn() {
+        /* 1: 返回的结果不是一个 Promise 类型的对象, 是字符串、数字、undefined等
+        返回的结果就是成功 Promise 对象 */
+        // 2:抛出错误, 返回的结果是一个失败的 Promise
+        // throw new Error("出错啦!");
+        // 3:返回的结果如果是一个 Promise 对象，根据Promise返回的结果确定状态
+      }
+
+      const result = fn();
+
+      //result  调用 then 方法
+      
+    </script>
+  </body>
+</html>

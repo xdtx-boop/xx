@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>05.优化缓动动画动画函数</title>
+    <style>
+      *{
+        padding: 0;
+        margin: 0;
+      }
+      span {
+        background-color: pink;
+        position: absolute;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="btn01">点击按钮，执行动画函数 500</button><br />
+    <button id="btn02">点击按钮，执行动画函数 800</button><br />
+
+    <span>丹洋其</span>
+    <script>
+      //优化三  加回调函数，可以在执行动画后，再执行其他内容
+      function animation(obj, target, callback) {
+        clearInterval(obj.timer);
+        obj.timer = setInterval(function () {
+          // 定义step，来代表每次移动的距离值
+          // 优化一：对于step会涉及到小数，将小数向上取整
+          // var step = Math.ceil((target - obj.offsetLeft) / 10);
+          // 优化二：动画还是会涉及到往回走，如果往回走，则step会是负值，要向小取整
+          var step = (target - obj.offsetLeft) / 10;
+          step = step > 0 ? Math.ceil(step) : Math.floor(step);
+          if (obj.offsetLeft == target) {
+            clearInterval(obj.timer);
+            // 如果传入了回调，则执行回调，否则，就不执行
+            if (callback) {
+              callback();
+            }
+          } else {
+            console.log(222);
+            obj.style.left = obj.offsetLeft + step + "px";
+          }
+        }, 15);
+      }
+
+      var s1 = document.querySelector("span");
+      var btn01 = document.querySelector("#btn01");
+      var btn02 = document.querySelector("#btn02");
+
+      btn01.addEventListener("click", function () {
+        animation(s1, 500);
+      });
+      btn02.addEventListener("click", function () {
+        animation(s1, 800, function () {
+          alert("111");
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+      }
+      img {
+        width: 400px;
+        height: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <ul id="view">
+      <li>
+        <img data-src="./img/img1.gif" src="./img/loading.gif" alt="" />
+      </li>
+      <li>
+        <img data-src="./img/img2.gif" src="./img/loading.gif" alt="" />
+      </li>
+      <li>
+        <img data-src="./img/img3.gif" src="./img/loading.gif" alt="" />
+      </li>
+      <li>
+        <img data-src="./img/img4.gif" src="./img/loading.gif" alt="" />
+      </li>
+      <li>
+        <img data-src="./img/img5.png" src="./img/loading.gif" alt="" />
+      </li>
+    </ul>
+
+    <script>
+      const imgs = document.querySelectorAll("img");
+      
+      var callback = function (res) {
+        //res 是观察的元素数组   info 每个被观察的图片信息
+        res.forEach(function (info) {
+          //  isIntersecting 目标是否被观察到，返回布尔值
+          if (info.isIntersecting) {
+            // img 就是当前的图片标签
+            const img = info.target;
+            img.src = img.getAttribute("data-src");
+            // 真实地址替换后 取消对它的观察
+            obs.unobserve(img);
+           // console.log("触发");
+          }
+        });
+      };
+
+      // 实例化 IntersectionObserver
+      const obs = new IntersectionObserver(callback);
+      // 遍历imgs所有的图片，然后给每个图片添加观察实例
+      imgs.forEach(function (img) {
+        //  observe : 被调用的IntersectionObserver实例。给每个图片添加观察实例
+        obs.observe(img);
+      });
+
+      /* 
+     IntersectionObserver(callback) 
+        callback回调触发两次，看见了出发，看不见也触发
+   */
+    </script>
+  </body>
+</html>

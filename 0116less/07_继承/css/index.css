@@ -1,0 +1,30 @@
+.box,
+#wrap #box1,
+#wrap #box2 {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+}
+.box:hover,
+#wrap #box2:hover {
+  background-color: red;
+}
+#wrap {
+  width: 300px;
+  height: 300px;
+  border: 1px solid red;
+  position: relative;
+}
+#wrap #box1 {
+  width: 100px;
+  height: 100px;
+  background-color: pink;
+}
+#wrap #box2 {
+  width: 50px;
+  height: 50px;
+  background-color: orange;
+}

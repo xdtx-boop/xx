@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      .box1 {
+        width: 200px;
+        height: 200px;
+        background-color: #bfa;
+        margin: 50px auto 0px;
+        overflow: hidden;
+        /* 去除滚动槽 */
+        scrollbar-width: none;
+      }
+      p {
+        /* width: 400px; */
+        height: 400px;
+      }
+      /* 
+        一般情况下，我们是不给外层框架，设置固定高度，让其被内容撑开，随着子元素的变化而变化
+        如果设置了高度，内容溢出，可以用overflow样式设置
+          可选值：
+            visible 文本正常显示，不生成滚动条
+            hidden 裁剪多余
+            scroll 生成2侧滚动条
+            auto 根据实际内容大小自动生成滚动条
+        有滚动效果，但不希望有滚动槽： scrollbar-width: none;
+      
+      */
+      .box2 {
+        height: 50px;
+        background-color: #00f;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1">
+      <p>
+        是以逝投到才三位，想恨学，答俭韩曰子失传谋他一连是三中国我，姑玉对天气了不人是，得李被死欲白死谓俭他以德艳都，娟名死是妄始天仑同如绛明笔后其亓兮牛，高归然秦土是介后之一葬历你，或没哥仄死，通嗣命畴而和洪心说尤禀回失本等，满后俭要冷了，见李大往仆光得则我己。
+      </p>
+    </div>
+    <div class="box2"></div>
+  </body>
+</html>

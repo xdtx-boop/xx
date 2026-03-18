@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/12.5.css">
+    <link rel="stylesheet" href="./swiper1/swiper-bundle.min.css">
+    <script src="./swiper1/swiper-bundle.min.js">
+    </script>
+</head>
+
+<body>
+
+    <div class="swiper" style="width: 730px; height: 454px;">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <img src="./img/image1/focus.jpg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="./img/image1/1.jpg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="./img/image1/2.jpg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="./img/image1/3.jpg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="./img/image1/4.jpg" alt="">
+            </div>
+        </div>
+        <!-- 如果需要分页器 -->
+        <div class="swiper-pagination"></div>
+
+        <!-- 如果需要导航按钮 -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+
+        <!-- 如果需要滚动条 -->
+        <div class="swiper-scrollbar"></div>
+    </div>
+    <script>
+        var mySwiper = new Swiper('.swiper', {
+            // direction: 'vertical', // 垂直切换选项
+            loop: true, // 循环模式选项
+
+            autoplay: {
+                delay: 1000,
+                stopOnLastSlide: false,
+                disableOnInteraction: true,
+            },
+            effect: "cube",
+            // 如果需要分页器
+            pagination: {
+                el: '.swiper-pagination',
+            },
+
+            // 如果需要前进后退按钮
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+
+            // 如果需要滚动条
+            // scrollbar: {
+            //     el: '.swiper-scrollbar',
+            // },
+        })    
+    </script>
+</body>
+
+</html>

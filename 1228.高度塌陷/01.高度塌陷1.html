@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title></title>
+    <!-- 
+    浮动是什么：
+    开启浮动：
+    浮动的特点：
+    浮动带来的问题：高度塌陷
+      没有给外层框架设置固定高度，让其被内容撑开，实现自适应高度，
+      此时如果设置其子元素浮动，子元素会脱离文档流，就不能撑起父元素的高度了，
+      导致父元素高度的丢失，父元素以下结构就会发生混乱，导致页面布局错误。
+      这就是高度塌陷问题
+   面试题：如何解决高度塌陷
+     1、设置固定高度
+     2、开启BFC,overflow:hidden;
+     3、在浮动元素的下方增加一个块元素，然后给块元素用clear:both;清除浮动影响
+     4、优化第三种方案
+      单独定义一个类，利用::after，在类中添加一个空白的内容，并转成块元素，然后对齐
+      清除浮动浮动，谁需要解决高度塌陷问题，就给谁加这个类
+
+
+
+   BFC:是元素一种隐藏属性，一旦开启，它就有3个功能
+    1、解决父子外边距折叠问题
+    2、解决高度塌陷
+    3、不会被浮动元素盖住  
+   如何开启BFC
+     overflow:hidden;
+    -->
+    <style type="text/css">
+      .outer {
+        border: 10px red solid;
+        /* height: 100px; */
+        /* overflow: hidden; */
+      }
+
+      .inner {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        /* 开启浮动 */
+        float: left;
+      }
+
+      .box3 {
+        width: 100%;
+        height: 100px;
+        background-color: orange;
+      }
+      .inner1 {
+        /* width: 150px;
+        height: 150px;
+        background-color: blueviolet; */
+        clear: both;
+      }
+      .clearfix::after {
+        content: "";
+        display: block;
+        clear: both;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="outer clearfix">
+      <div class="inner"></div>
+      <!-- 页面就多了一个空白的结构 -->
+      <!-- <div class="inner1"></div> -->
+    </div>
+
+    <div class="box3"></div>
+  </body>
+</html>

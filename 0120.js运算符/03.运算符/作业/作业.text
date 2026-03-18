@@ -1,0 +1,26 @@
+小练习：
+1、怎么判断一个数能够被整除
+2、请问1+2*3结果是多少
+
+var a = 10;
+++a;
+var b = ++a + 2;
+console.log(b);
+
+var c = 10;
+c++;
+var d = c++ + 2;
+console.log(d);
+
+var e = 10;
+var f = e++ + ++e;
+console.log(f);
+
+var a;
+var b = a * 0;
+if (b == b) {
+  console.log(b * 2 + "2" - 0 + 4);
+} else {
+  console.log(!b * 2 + "2" - 0 + 4);
+}
+//26

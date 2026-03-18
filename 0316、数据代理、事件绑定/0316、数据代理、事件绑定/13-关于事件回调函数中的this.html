@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>关于事件回调函数中的this</title>
+    <!-- 安装Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+
+  <body>
+    <!-- 需求：点击num，num数值进行++ 
+      1、js表达式中直接书写
+      2、method中正常函数写法
+      3、method中箭头函数写法
+      问题1:methods对象中的方法可以通过vm去访问吗？
+      问题2:methods对象中的方法有没有做数据代理呢？
+    -->
+
+    <!-- 容器 -->
+    <div id="app">
+      <h1>{{msg}}</h1>
+      <h1>计数器：{{num}}</h1>
+      <button @click="addNum1">正常函数点击加1</button>
+      <button>箭头函数点击加1</button>
+    </div>
+    <!-- vue代码 -->
+    <script>
+      const vm = new Vue({
+        el: "#app",
+        data() {
+          return {
+            msg: "关于事件回调函数中的this",
+            num: 0,
+          };
+        },
+        methods: {
+          // addNum1() {
+          //   this.num++;
+          // },
+          // addNum1: function () {
+          //   this.num++;
+          // },
+          // vue所管理的函数，正常情况下，this都指向当前的vm，箭头函数，this指向window
+          addNum1: () => {
+            // console.log(this);
+            this.num++;
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

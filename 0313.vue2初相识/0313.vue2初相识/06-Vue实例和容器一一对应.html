@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Vue实例和容器一一对应</title>
+    <!-- 第一步、导入Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+  <body>
+    <!-- 
+        需求：验证一个Vue实例可以接管多个容器吗？
+        不能。一个Vue实例只能接管一个容器。一旦接管到容器之后，
+       即使后面有相同的容器，Vue也是不管的。因为Vue实例已经“娶到媳妇”了。
+     -->
+    <!-- 第二步、准备容器 -->
+    <div class="app1">
+      <h1>{{msg}}</h1>
+      <h2>第一个</h2>
+    </div>
+
+    <div class="app2">
+      <h1>{{msg}}</h1>
+      <h2>第二个</h2>
+    </div>
+
+    <!-- vue程序 -->
+    <script>
+      const vm1 = new Vue({
+        el: ".app1",
+        data() {
+          return {
+            msg: "app1",
+          };
+        },
+      });
+      const vm2 = new Vue({
+        el: ".app2",
+        data() {
+          return {
+            msg: "app2",
+          };
+        },
+      });
+    </script>
+  </body>
+</html>

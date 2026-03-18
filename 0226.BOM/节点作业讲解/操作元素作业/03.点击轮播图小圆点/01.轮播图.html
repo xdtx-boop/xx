@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>轮播图结构</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+      #outer {
+        width: 590px;
+        height: 470px;
+        border: 10px solid red;
+        margin: 50px auto;
+        position: relative;
+        overflow: hidden;
+      }
+      #outer > ul {
+        width: 500%;
+        position: absolute;
+        left: 0;
+        top: 0;
+      }
+      #outer > ul > li {
+        float: left;
+      }
+      .dot {
+        position: absolute;
+        bottom: 30px;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+      .dot > a {
+        display: inline-block;
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background-color: #999;
+        margin: 0 5px;
+      }
+      .dot > .active,
+      .dot > a:hover {
+        background-color: orange;
+      }
+      .prev,
+      .next {
+        width: 40px;
+        height: 40px;
+        background-color: rgba(0, 0, 0, 0.4);
+        text-align: center;
+        position: absolute;
+        font-size: 30px;
+        color: #999;
+        /* 隐藏左右按钮 */
+        /* display: none; */
+      }
+      .prev > a,
+      .next > a {
+        color: #fff;
+      }
+      .prev {
+        left: 10px;
+        top: 42%;
+      }
+      .next {
+        right: 10px;
+        top: 42%;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="outer">
+      <!-- 图片部分 -->
+      <ul>
+        <li>
+          <a href="#"><img src="./img/1.jpg" alt="" class="image" /></a>
+        </li>
+      </ul>
+      <!-- 导航点  class="active"-->
+      <div class="dot">
+        <a href="#"></a>
+        <a href="#"></a>
+        <a href="#"></a>
+        <a href="#"></a>
+      </div>
+      <!-- 左右导航 -->
+      <ol class="prevNext">
+        <li class="prev">
+          <a href="#"> &lt;</a>
+        </li>
+        <li class="next">
+          <a href="#">&gt;</a>
+        </li>
+      </ol>
+    </div>
+    <script>
+      // 点击小圆点，切换图片
+      var arr = ["./img/1.jpg", "./img/2.jpg", "./img/3.jpg", "./img/4.jpg"];
+      var dots = document.querySelectorAll(".dot>a");
+      var img = document.querySelector(".image");
+      for (var i = 0; i < dots.length; i++) {
+        // 给每个小圆点添加一个属性index，保存i变量
+        dots[i].index = i;
+        dots[i].onclick = function () {
+          for (var j = 0; j < dots.length; j++) {
+            dots[j].style.backgroundColor = "";
+          }
+          this.style.backgroundColor = "orange";
+          img.src = arr[this.index];
+        };
+      }
+    </script>
+  </body>
+</html>

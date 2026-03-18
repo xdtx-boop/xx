@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // es5：创建类
+      //   function CreatePer(name,age){
+      //       this.name=name
+      //       this.age=age
+      //   }
+
+      //   CreatePer.prototype.sayHi=function(){
+      //       console.log('hi');
+      //   }
+
+      // let p1=new CreatePer('jack',18)
+
+      // console.log(p1);
+      // p1.sayHi()
+
+      // es6创建一个类，为了初始化多个对象
+      class CreatePer {
+        //=== function CreatePer(){}
+        // 静态属性
+        cood = "鸿蒙2525班";
+        // 构造方法  constructor名字不能修改
+        constructor(name, age) {
+          this.name = name;
+          this.age = age;
+        }
+        // 方式,方法还是放到了类的原型对象上
+        say() {
+          console.log("hi");
+        }
+      }
+      let p1 = new CreatePer("jack", 18);
+      let p2 = new CreatePer("tom", 19);
+      let p3 = new CreatePer("tim", 20);
+
+      console.log(p1);
+      console.log(p2);
+      console.log(p3);
+
+      //   p1.say();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      *{
+        padding: 0;
+        margin: 0;
+      }
+      h1 {
+        /*  10: text-shadow: h-shadow v-shadow blur color;
+        参数：
+        h-shadow ：阴影的水平移动距离，正值向右移动，负值向左移动,必写
+        v-shadow 阴影的垂直移动距离，正值向下移动，负值向上移动,必写
+        blur 阴影的模糊半径，值越大，越模糊，可不写，默认是0
+        color： 阴影的颜色 可不写，默认是字体的颜色
+        */
+        text-shadow: 10px 10px;
+        color: #f00;
+      }
+      .box2 {
+        color: pink;
+        width: 200px;
+        height: 200px;
+        background-color: red;
+        /*   11: box-shadow: h-shadow v-shadow blur color; 
+          参数：
+        h-shadow ：阴影的水平移动距离，正值向右移动，负值向左移动,必写
+        v-shadow 阴影的垂直移动距离，正值向下移动，负值向上移动,必写
+        blur 阴影的模糊半径，值越大，越模糊，可不写，默认是0
+        color： 阴影的颜色 可不写，默认是字体的颜色
+        */
+        box-shadow: 10px 10px;
+      }
+
+      /* 
+       9:vertical-align  设置元素垂直对齐的方式
+        可选值：
+          baseline 基线对齐 默认值，沿着字母x的最下方对齐
+          bottom 图文靠下对齐
+          top 图文靠上对齐
+          middle  图文居中对齐
+
+        作用1:设置图文对齐方式
+        作用2:解决图片三像素的问题
+      */
+      /* 面试题：如何解决图片的三像素问题
+      1、给图片设置vertical-align,非baseline即可
+      2、将图片这个行内块元素转成块元素 display: block;
+      3、在图片的父元素上设置font-size:0;
+      4、将图片脱离文档流（页面最底层），例如设置浮动
+      */
+      img{
+        /* vertical-align: top; */
+        /* display: block; */
+        /* 设置浮动 */
+        float: left;
+
+      }
+      .box1{
+        /* font-size: 0; */
+      }
+      span{
+        /* background-color: pink; */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- <h1>诗不升这弟，首竟一。</h1> -->
+    <!-- <div class="box2">box2</div> -->
+
+    <div class="box1">
+      <img src="./img1.jpeg" alt="" width="300" />
+      <span>xXaabb 的打你其。 </span>
+      <img src="./img1.jpeg" alt="" width="300" />
+      <img src="./img1.jpeg" alt="" width="300" />
+
+    </div>
+  </body>
+</html>

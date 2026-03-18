@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>动态 import</title>
+  </head>
+  <body>
+    <button id="btn">登录</button>
+    <script type="module">
+      // 定义一个函数，模拟用户登录，返回用户账户密码
+      function login() {
+        return "普通用户";
+      }
+      // 给按钮绑定点击事件，将用户输入的内容传递给事件处理函数
+      let btn = document.querySelector("#btn");
+      btn.onclick = function () {
+        let role = login();
+        render(role);
+      };
+      // 定义具体事件处理函数
+      function render(role) {
+        if (role == "管理员") {
+        } else {
+        }
+      }
+    </script>
+  </body>
+</html>

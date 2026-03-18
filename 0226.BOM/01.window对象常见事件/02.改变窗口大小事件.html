@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>02.改变窗口大小事件</title>
+    <style>
+      div {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <!--需求：当前屏幕大小在800以内的时候，box消失，否则显示 -->
+    <div>box</div>
+    <script>
+      var box = document.querySelector("div");
+      window.addEventListener("resize", function () {
+        if (window.innerWidth < 800) {
+          box.style.display = "none";
+        } else {
+          box.style.display = "block";
+        }
+      });
+    </script>
+  </body>
+</html>

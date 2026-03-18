@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>String.prototype.matchAll</title>
+  </head>
+  <body>
+    <script>
+      // 需求，提取li中的内容
+      // let str = `<ul>
+      //       <li>1111</li>
+      //       <li>2222</li>
+      //   </ul>`;
+
+      // //声明正则
+      // const reg = /<li>(.*)<\/li>/g;
+
+      // //调用方法
+      // const result = str.matchAll(reg);
+      // console.log(result, "result"); //result里有next()方法，可遍历
+      // for (let v of result) {
+      //   //返回一个数组，[0]符合条件的每一项，[1]每一项里面的值
+      //   // console.log(v, "v");
+      // }
+
+      let str = "aasssdwexccsss";
+      let res = str.matchAll("s");
+      for (const v of res) {
+        // console.log(Object.prototype.toString.call(v));
+
+        console.log(v["index"]);
+      }
+    </script>
+  </body>
+</html>

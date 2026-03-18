@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css" />
+    <!-- 需求1:通过ul找到诗句'顿失滔滔',字体变红色 -->
+    <!-- 需求2:通过class属性值‘l1’ 找到下面所有的兄弟，加背景色绿色-->
+    <!-- 需求3:诗句的第一句一直是红色 -->
+    <!-- 需求4:除了l1,所有的诗句字体变大25px -->
+    <style>
+      ul>li>.s1{
+        color: red;
+      }
+      .l1~li{
+        background-color: green;
+      }
+      li:first-of-type{
+        color: red !important;
+      }
+      *{
+        font-size: 25px;
+      }
+      li:first-of-type{
+        font-size:initial;
+      }
+    </style>
+  <body>
+    <h1>沁园春·雪</h1>
+    <h3>毛泽东</h3>
+    <ul>
+      <span>测试</span>
+      <li>北国风光，千里冰封，万里雪飘。</li>
+      <li>望长城内外，惟余莽莽；大河上下，<span class="s1">顿失滔滔</span></li>
+      <p>山舞银蛇，原驰蜡象，欲与天公试比高。</p>
+      <p>须晴日，看红装素裹，分外妖娆。</p>
+      <li class="l1">江山如此多娇，引无数英雄竞折腰。</li>
+      <li>惜秦皇汉武，略输文采；唐宗宋祖，稍逊风骚。</li>
+      <li>一代天骄，成吉思汗，只识弯弓射大雕。</li>
+      <li>俱往矣，数风流人物，还看今朝。</li>
+    </ul>
+  </body>
+</html>

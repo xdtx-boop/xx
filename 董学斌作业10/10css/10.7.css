@@ -1,0 +1,13 @@
+table{
+    border-collapse: collapse;
+}
+td{
+    border: 1px black solid;
+    width: 50px;
+}
+[colspan="8"]{
+    width: 400px;
+}
+[rowspan="4"]{
+    width: 20px;
+}

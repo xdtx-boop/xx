@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>放大镜案例</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      /* 小图 */
+      .camera {
+        width: 300px;
+        height: 300px;
+        position: relative;
+        border: 1px solid black;
+      }
+
+      .cameraImg img {
+        width: 300px;
+        height: 300px;
+      }
+      /* 遮罩层 */
+      .zoom {
+        width: 100px;
+        height: 100px;
+        background-color: #ccc;
+        opacity: 0.8;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        display: none;
+        pointer-events: none;
+      }
+      /* 大图 */
+
+      .bDiv {
+        width: 500px;
+        height: 500px;
+        background-color: bisque;
+        position: absolute;
+        left: 350px;
+        top: 0;
+        overflow: hidden;
+        display: none;
+      }
+      .bImg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 1500px;
+        height: 1500px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="camera">
+      <!-- 小图 -->
+      <div class="cameraImg">
+        <img src="./img0.jpg" alt="" />
+      </div>
+      <!-- 放大镜 -->
+      <div class="zoom"></div>
+      <!-- 大图 -->
+      <div class="bDiv">
+        <img src="./img1.jpg" alt="" class="bImg" />
+      </div>
+    </div>
+    <!-- 引入js -->
+    <!-- <script src="./放大镜.js"></script> -->
+    <script src="./放大镜.js"></script>
+      <!-- // 当页面加载完成后执行
+      // window.onload = function (event) {
+      //   // 获取放大镜元素（.zoom）和相机容器元素（.camera）
+      //   var box1 = document.querySelector(".zoom"),
+      //     box2 = document.querySelector(".camera");
+      //   var bDiv = document.querySelector(".bDiv");
+      //   var bImg = document.querySelector(".bImg");
+      //   // 临时显示放大镜（为了获取其尺寸）
+      //   box1.style.display = "block";
+      //   const mouseX = box1.offsetWidth;
+      //   const mouseY = box1.offsetHeight;
+      //   box1.style.display = "none";
+      //   const maxx = box2.offsetWidth - mouseX;
+      //   const miny = box2.offsetHeight - mouseY; // 注：变量名应为maxy更合理
+      //   box2.addEventListener("mousemove", (e) => {
+      //     // 显示放大镜
+      //     box1.style.display = "block";
+      //     // 显示大图容器
+      //     bDiv.style.display = "block";
+      //     // 计算放大镜的X坐标（鼠标位置减去放大镜宽度的一半，使鼠标位于放大镜中心）
+      //     var boxX = e.offsetX - mouseX / 2;
+      //     // 计算放大镜的Y坐标（同理，使鼠标位于放大镜中心）
+      //     var boxY = e.offsetY - mouseY / 2;
+      //     // 限制放大镜X坐标不小于0（防止超出左边界）
+      //     boxX = boxX < 0 ? 0 : boxX;
+      //     // 限制放大镜X坐标不大于最大范围（防止超出右边界）
+      //     boxX = boxX > maxx ? maxx : boxX;
+      //     // 限制放大镜Y坐标不小于0（防止超出上边界）
+      //     boxY = boxY < 0 ? 0 : boxY;
+      //     // 限制放大镜Y坐标不大于最大范围（防止超出下边界）
+      //     boxY = boxY > miny ? miny : boxY;
+      //     // 设置放大镜的左位置
+      //     box1.style.left = boxX + "px";
+      //     // 设置放大镜的上位置
+      //     box1.style.top = boxY + "px";
+      //     // 设置大图的左位置（放大5倍，所以乘以5并取负，实现同步移动）
+      //     bImg.style.left = -boxX * 5 + "px";
+      //     // 设置大图的上位置（同理，放大5倍并取负）
+      //     bImg.style.top = -boxY * 5 + "px";
+      //   });
+
+      //   // 为相机容器添加鼠标离开事件监听
+      //   box2.addEventListener("mouseleave", function () {
+      //     // 隐藏放大镜
+      //     box1.style.display = "none";
+      //     // 隐藏大图容器
+      //     bDiv.style.display = "none";
+      //   });
+      // }; -->
+
+  </body>
+</html>

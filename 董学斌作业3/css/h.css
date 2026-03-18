@@ -1,0 +1,5 @@
+h1{
+    display: inline-block; /* 核心：行内块 */
+    margin: 0; /* 清除默认间距 */
+    padding: 0 5px; /* 自定义内边距 */
+}

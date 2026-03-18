@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //   防抖
+      function debounce(fn, time = 250, context) {
+        let timer = null;
+        return function (...args) {
+          const self = context || this;
+          if (timer) {
+            clearTimeout(timer);
+          }
+          timer = setTimeout(() => {
+            fn.apply(self, args);
+            timer = null;
+          }, time);
+        };
+      }
+      //节流
+      function throttle(fn, time = 250, context) {
+        let lastTime = null;
+        return function (...args) {
+          const self = context || this;
+          const now = Date.now(); //当前时间
+          if (!lasttime || now - lastTime >= time) {
+            fn.apply(self, args); //帮助执行函数，改变上下文
+            lastTime = now;
+          }
+        };
+      }
+    </script>
+
+  </body>
+</html>

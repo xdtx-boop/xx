@@ -1,0 +1,121 @@
+@import url(./9css/9.css);
+
+#d1 {
+    height: 1000px;
+    margin: 0 auto 0 auto;
+    width: 1150px;
+}
+
+h1 {
+    font: normal normal 700 35px/2em arial
+}
+
+h2 {
+    font: italic normal 300 16px/1em arial;
+    margin-bottom: 40px;
+}
+
+li {
+    float: left;
+    border: 1px black solid;
+    padding: 10px;
+
+}
+
+a {
+    color: gray;
+}
+
+header {
+    border-bottom: 1px black solid;
+    height: 163px;
+    padding: 0 0 0 50px;
+}
+
+main {
+    margin-top: 50px;
+}
+
+#d2 {
+    border: 1px black solid;
+    padding: 5px;
+}
+
+h3 {
+    font: normal normal 700 25px/1em arial
+}
+
+h3+p {
+    color: #919191;
+
+}
+
+.d4>p {
+    font: normal normal 700 16px/1.6em arial;
+    margin-top: 20px;
+}
+
+.d4>p+p {
+    font: normal normal 400 16px/1.2em arial;
+    color: #4C5358;
+    margin-top: 0px;
+}
+
+h4 {
+    font: normal normal 700 25px/1.6em arial;
+    border: 1px black solid;
+    padding-left: 10px;
+}
+
+#d5 {
+    border: 1px black solid;
+    width: 484px;
+    padding: 5px 10px 5px 15px;
+}
+
+h6 {
+    font: italic normal 300 20px/2em arial;
+
+}
+
+aside {
+    float: left;
+    width: 700px;
+    margin-left: 25px;
+}
+
+article {
+    float: right;
+    width: 300px;
+    border: 1px gray solid;
+    margin-right: 25px;
+    padding: 30px 20px 20px 20px;
+}
+
+input {
+    border: 1px black solid;
+    color: black;
+}
+
+input::placeholder {
+    color: black;
+}
+
+#p1 {
+    font: oblique normal 300 16px/1.6em arial;
+    color: #919191;
+}
+
+footer {
+    width: 1300px;
+    float: left;
+    margin-top: 20px;
+    border-top: 1px black solid;
+    
+}
+
+footer p {
+    text-align: center;
+    font: normal normal 400 16px/2em arial;
+    color: gray;
+}

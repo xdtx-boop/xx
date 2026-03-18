@@ -1,0 +1,101 @@
+@import url(./9css/9.css);
+
+div {
+    display: block;
+    height: 700px;
+    width: 600px;
+    background-color: #C84154;
+    margin: 50px 0 0 50px;
+    text-align: center;
+}
+
+div>span {
+    padding: 20px 0 20px 0;
+}
+
+span {
+    display: block;
+    margin: 0 auto;
+    font: normal normal 400 20px/1.6em arial;
+}
+
+header {
+    background-color: #FFF;
+    text-align: center;
+    width: 550px;
+    margin: 0 auto;
+}
+
+nav {
+    background-color: #FFF;
+    text-align: center;
+    width: 550px;
+    margin: 0 auto;
+    border-top: 1px black solid;
+}
+
+section {
+    background-color: #FFF;
+    text-align: center;
+    width: 550px;
+    height: 500px;
+    margin: 10px auto;
+}
+
+
+aside {
+    background-color: #4F4E4F;
+    text-align: center;
+    width: 240px;
+    height: 350px;
+    margin: 10px 0px 10px 20px;
+    float: left;
+
+}
+
+aside>span {
+    color: #EDECED;
+    line-height: 60px;
+}
+
+article {
+    background-color: #4F4E4F;
+    text-align: center;
+    width: 250px;
+    height: 350px;
+    float: right;
+    margin: 10px 20px 10px 20px;
+}
+
+article>span {
+
+    color: #EDECED;
+    margin: 10px auto 5px auto;
+}
+
+hgroup {
+    background-color: #C84154;
+    width: 230px;
+    margin: 5px 10px 5px 10px;
+}
+
+p {
+    background-color: #C84154;
+    width: 230px;
+    margin: 5px 10px 5px 10px;
+}
+
+dialog {
+    display: block;
+    background-color: #C84154;
+    width: 230px;
+    margin: 5px 10px 5px 365px;
+
+}
+
+footer {
+    background-color: #FFF;
+    text-align: center;
+    width: 550px;
+    margin: 0 auto;
+}

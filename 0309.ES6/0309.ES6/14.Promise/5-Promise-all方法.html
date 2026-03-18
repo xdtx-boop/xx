@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>catch方法</title>
+  </head>
+  <body>
+    <script>
+      const p1 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+          resolve("用户数据");
+          // reject("出错啦!");
+        }, 1000);
+      });
+      const p2 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+          resolve("商品数据");
+          // reject("出错啦!");
+        }, 1000);
+      });
+      const p3 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+          resolve("用户订单");
+          // reject("出错啦!");
+        }, 1000);
+      });
+
+      // 只有当[p1, p2, p3]状态都是true时，才会返回成功的数据
+    </script>
+  </body>
+</html>

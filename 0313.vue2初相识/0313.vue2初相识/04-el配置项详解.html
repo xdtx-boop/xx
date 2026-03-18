@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>el配置项</title>
+    <!--第一步、 引入Vue -->
+    <script src="./js/vue.js"></script>
+  </head>
+  <body>
+    <!-- 需求：需求：页面显示：
+              欢迎学习Vue！！
+              我叫XXX，我今年XX岁了
+        两种挂载方式：
+          第一种：vm.$mount('#app')
+          第二种：el: "#app",
+       -->
+    <!--第二步 指定挂载位置 -->
+    <div id="app">
+      <!-- 模板语句 -->
+      <h1>欢迎学习Vue！！</h1>
+      <h2>我叫{{name}}，我今年{{age}}岁了</h2>
+    </div>
+    
+    <!-- vue程序 -->
+    <script>
+      const vm = new Vue({
+        el:'#app',//方式二：用来指定vm挂载的容器
+        // el:document.getElementById('app'),
+        // tempalte:''
+        data() {
+          return {
+            name: "jack",
+            age: 18,
+          };
+        },
+      });
+      // 方式一：指定vm挂载容器
+      // vm.$mount("#app");
+    </script>
+  </body>
+</html>

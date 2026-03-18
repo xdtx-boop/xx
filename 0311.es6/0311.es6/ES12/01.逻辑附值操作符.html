@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>01.逻辑附值操作符</title>
+  </head>
+  <body>
+    <script>
+      // let a = true;
+      // let b = false;
+      // console.log(a || b);//true
+      //console.log(a && b);//false
+
+      // a ||= b; //a=a||b
+      //console.log(a); //true
+
+      // a &&= b; //a=a&&b
+      //console.log(a); //false
+
+      let obj = {
+        name: "章三",
+      };
+      obj.name ??= "李四"; //obj.name=obj.name??"李四"
+      console.log(obj.name, "name");
+      obj.age ??= 18;
+      console.log(obj.age, "age");
+    </script>
+  </body>
+</html>

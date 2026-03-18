@@ -1,0 +1,21 @@
+@import url(./9css/9.css);
+header{
+    overflow: hidden;
+    background-color: #535652;
+    margin: 50px 0 0 50px;
+    width: 700px;
+}
+li{
+    float: left;
+    margin: 0 5px 0 5px;
+}
+.c1{
+    float: right;
+}
+a{
+    font: normal normal 400 16px/1.6em arial;
+    color: #D5D5D5;
+}
+li:hover a{
+    color: #fff;
+}

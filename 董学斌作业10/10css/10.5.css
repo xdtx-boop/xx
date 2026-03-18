@@ -1,0 +1,10 @@
+div{
+    float: left;
+    margin: 0 5px 0 5px;
+}
+div img{
+    width: 170px;
+}
+footer{
+    clear: both;
+}

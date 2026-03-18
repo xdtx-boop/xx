@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      // 1、undefined 声明未定义
+      // 定义方式一：定义不赋值
+      // let a;
+      // console.log(a);
+      // console.log(typeof a);
+      // 定义方式二：定义并赋值未undefined
+      // let b=undefined;
+      // console.log(b-1);//undefined进行任何运算，都是NaN,除了和字符串做+运算
+      // console.log(b+'1');//拼串
+
+      // console.log(typeof b);
+
+      // 2、null  声明定义为null
+      // 定义并赋值为null
+      // let n = null;
+      // console.log(n + 2); //null在进行数值运算时为0
+      // console.log(typeof n);// object  js底层的一个错误
+      // n=true
+      // let res = Object.prototype.toString.call(n);//通用的数据类型检测方式
+      // console.log(res);
+
+      let f = null; //f是一个对象，不知道什么对象，先占位
+      //·····
+      f = "hello";
+
+      let str = "12111";
+      //····
+      str = null; //对内存进行释放
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+
+    <style>
+      * {
+        /*通配符选择器   reset.css*/
+        margin: 0;
+        padding: 0;
+      }
+      ul {
+        list-style-type: none;
+        /* overflow: hidden; */
+      }
+      ul::after {
+        content: "";
+        display: block;
+        clear: both;
+      }
+      .wrap {
+        width: 600px; /*宽*/
+        /*高*/
+        margin: 50px auto 0; /*上 左右 下*/
+        background-color: pink; /*背景颜色*/
+        border: 1px solid blue;
+      }
+      .wrap ul li {
+        float: left; /*横排显示*/
+        width: 150px;
+        height: 150px;
+        margin: 22px;
+        border: 3px solid transparent;
+        background-color: skyblue;
+      }
+    </style>
+  </head>
+  <body>
+    <!--块标签 初始宽度会继承父级的宽度的100% 独占一行-->
+    <div class="wrap">
+      <ul>
+        <li class="box">1</li>
+        <li class="box">2</li>
+        <li class="box">3</li>
+        <li class="box">4</li>
+        <li class="btn">抽奖</li>
+        <li class="box">6</li>
+        <li class="box">7</li>
+        <li class="box">8</li>
+        <li class="box">9</li>
+      </ul>
+    </div>
+    <script>
+      // 动态效果 捕捉用户的操作 点击 键盘操作 前后端数据交互
+      // 函数 定时器 获取元素 点击事件 for循环  if判断
+      //10个课时
+      var Btn = document.querySelector(".btn");
+      var Box = document.querySelectorAll(".box");
+      var timer = null;
+
+      Btn.onclick = function () {
+        //设置，当用户点击间隔过小（小于1.5s时）重新清除我们的定时器
+        clearInterval(timer);
+        // num  01234567  0-1 *8   0-7 小数
+        var date = new Date();
+        timer = setInterval(function () {
+          for (var i = 0; i < 8; i++) {
+            Box[i].style.borderColor = "transparent";
+          }
+          //拿到我们的7个值并把它装入到num中
+          var num = Math.floor(Math.random() * 8);
+          Box[num].style.borderColor = "black";
+          if (new Date() - date > 1500) {
+            // 清除定时器
+            clearInterval(timer);
+          }
+        }, 50); //setInterval匿名函数，每隔50毫秒执行一次匿名函数
+      };
+
+      //font  align="center"  marquee
+
+      //h5的时代  font被淘汰了 tabel 少用
+
+     // 抽象;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      /* 需求：创造一个构造函数，专门用来创建person对象 */
+      //  构造函数特点2：函数名首字母大写
+      function CreatePer(name, age) {
+        // 构造函数特点3：函数体一般结合this
+        // this是一个对象，this.属性名=属性值
+        // this是新创建的那个对象
+        this.name = name;
+        this.age = age;
+        
+        this.say = function () {
+          console.log("hello");
+        };
+        // js底层会把你创建的对象，return出去
+      }
+      //   //  构造函数特点1：调用时，必须要new调用
+      let per1 = new CreatePer("jack", 18);
+      let per2 = new CreatePer("tom", 28);
+      let per3 = new CreatePer("dana", 8);
+
+      console.log(per1);
+      //   console.log(per2);
+      //   console.log(per3);
+
+      function CreateDog(name, age) {
+        // 构造函数特点3：函数体一般结合this
+        // this是一个对象，this.属性名=属性值
+        this.name = name;
+        this.age = age;
+        this.say = fun;
+        // js底层会把你创建的对象，return出去
+      }
+
+      function fun() {
+        console.log("hello");
+      }
+
+      let dog1 = new CreateDog("来福", 2);
+      console.log(dog1);
+      // 检查某个对象是否是某个类的实例对象
+      let flag = per1 instanceof CreateDog;
+      //  任何一个对象都是Object的实例对象
+      flag = dog1 instanceof Object;
+      console.log(flag);
+
+      let obj = {
+        a: 1,
+      };
+      //   检查某个属性是否是某个对象的属性
+      //   console.log(a in obj);
+
+      /* 
+        1、定义：构造函数：是一种特殊的函数，主要用来初始化对象，即为对象成员变量赋值初始值，它综合new运算符一起使用。
+        我们可以把对象中一些公共属性和方法抽取出来，然后封装到这个函数里面
+        
+        2、语法规范：
+        function  构造函数名(){
+            this.属性=值；
+            this.方法=function(){}
+        }
+         var  实例=new 构造函数名();   
+        3、注意
+            构造函数就是一个普通的函数，创建方式和普通函数没有区别，不同的是构造函数习惯上首字母大写
+            构造函数和普通函数的区别就是调用方式的不同 ，普通函数是直接调用，构造函数需要使用new关键字来调用
+            构造函数创建属性和方法，必须结合this使用，此时的this就是新创建的那个对象；
+        4、 构造函数的执行流程：
+          1:立刻创建一个新的对象
+          2:将新建的对象设置为函数中this，指向新建的对象
+          3:逐行执行函数中的代码
+          4:将新建的对象作为返回值返回
+          （new一个对象时，会在堆中开辟一片区域，new Person()会在堆中开辟一块区域
+             这块区域的地址复制给per）
+        5、类的实例
+        使用同一个构造函数创建的对象，我们称为一类对象，也将一个构造函数称为一个类
+          我们将通过一个构造函数创建的对象，称为该类的实例
+        6、this的情况
+         1:当以函数的形式调用时，this是window
+         2:当以方法的形式调用时， 谁调用方法this就是谁
+         3:当以构建函数的形式调用时，this就是新创建的那个对象
+        7、instanceof
+        使用instanceof可以检查一个对象是否是一个类的实例
+           语法：
+              对象  instanceof 构造函数
+            如果是，则返回true，否则返回false
+        所有的对象都是Object的后代，
+            所以任何的对象和我们的instanceof 检查时，都是true
+         */
+      //加个狗类
+    </script>
+  </head>
+
+  <body></body>
+</html>

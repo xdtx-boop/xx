@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="../js/axios.js"></script>
+  </head>
+  <body>
+    <!--button 默认类型是submit提交表单信息，默认行为就是刷新掉当前页面 -->
+    <button id="postBtn" type="button">点击添加数据</button>
+    <ul class="list">
+      <li>唐僧</li>
+    </ul>
+    <script>
+      let postBtn = document.getElementById("postBtn");
+      let listEle = document.querySelector(".list");
+
+      postBtn.addEventListener("click", async (e) => {
+        let obj = {
+          id: +new Date(),
+          name: "蜘蛛精123",
+          age: 300,
+          address: "盘丝洞123",
+        };
+        // 添加数据
+        await axios.post("http://localhost:3000/list", obj);
+        // 重新获取数据，渲染结构
+        gender();
+      });
+
+      async function gender() {
+        // 关键：用console.table替代console.log，数据不会闪
+        // console.table("1111：", res.data);
+        // 获取数据
+        let res = await axios.get("http://localhost:3000/list");
+
+        let str = "";
+        res.data.map((item) => {
+          str += `<li>${item.name}</li>`;
+        });
+        listEle.innerHTML = str;
+      }
+      // 初始化执行一下
+      gender();
+    </script>
+  </body>
+</html>

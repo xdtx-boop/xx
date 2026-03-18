@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>京东倒计时</title>
+    <style>
+      span {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        background-color: rgb(48, 52, 48);
+        color: #fff;
+        font-weight: 500;
+        font-size: 20px;
+        text-align: center;
+        line-height: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <span class="hour">00</span>: 
+    <span class="minute">00</span>:
+    <span class="second">00</span>
+    <script>
+      var hour = document.querySelector(".hour");
+      var minute = document.querySelector(".minute");
+      var second = document.querySelector(".second");
+      // 判断，如果活动时间已过，是没有倒计时的
+      var activeTime = +new Date("2024-5-31 12:00:00");
+      var nowTime = +new Date();
+      var times = (activeTime - nowTime) / 1000; //剩余秒数
+      if (times > 0) {
+        countDown();
+        var timer = setInterval(countDown, 1000);
+      }
+      //  倒计时函数
+      function countDown() {
+        nowTime = +new Date();
+        times = (activeTime - nowTime) / 1000; //剩余秒数
+        // 如果倒计时过了，就关闭定时器函数
+        if (times < 0) {
+          clearInterval(timer);
+        }
+        // 计算出倒计时的时间
+        var h = parseInt((times / 60 / 60) % 24); //时
+        h = h < 10 ? "0" + h : h;
+        hour.innerHTML = h; //把hour写进
+        var m = parseInt((times / 60) % 60); //分
+        m = m < 10 ? "0" + m : m;
+        minute.innerHTML = m;
+        var s = parseInt(times % 60); //当前秒数
+        s = s < 10 ? "0" + s : s;
+        second.innerHTML = s;
+      }
+    </script>
+  </body>
+</html>

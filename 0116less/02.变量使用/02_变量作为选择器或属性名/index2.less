@@ -1,0 +1,9 @@
+@w: 100px;
+@h:height;
+@s:#wrap;
+
+@{s} {//选择器作为变量
+    width: @w;  //属性值作为变量
+    @{h}: @w;//属性名作为变量
+    background-color: red;
+}

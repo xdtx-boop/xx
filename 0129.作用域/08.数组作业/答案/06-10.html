@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 6、已知有字符串 foo=”get-element-by-id”,写一个 function 将其转化成驼峰表示法”getElementById”。
+      // var foo = "get-element-by-id";
+      // function combo(msg) {
+      //   var arr = msg.split("-"); //拆分数组
+      //   for (var i = 1; i < arr.length; i++) {
+      //     //选中每个值的第一位，变大写，然后截取剩余字符串，再拼串
+      //     // 写法1
+      //     // arr[i] = arr[i].charAt(0).toUpperCase() + arr[i].substr(1, arr[i].length - 1);
+      //     // 写法2
+      //     arr[i] = arr[i]
+      //       .trim()
+      //       .toLowerCase()
+      //       .replace(arr[i][0], arr[i][0].toUpperCase());
+      //   }
+      //   msg = arr.join("");
+      //   return msg;
+      // }
+      // console.log(combo(foo));
+      // 7: 计算如下数组的和以及平均值。var arr = [10,5,6,9,4,5]
+      // var arr = [10, 5, 6, 9, 4, 5];
+      // function getSumAndAverage(arr) {
+      //   // 方式一
+      //   // var sum = 0,
+      //   //   average = 0;
+      //   // for (var i = 0; i < arr.length; i++) {
+      //   //   sum += arr[i];
+      //   // }
+      //   // average = sum / arr.length;
+      //   // return [sum, average];
+      //   // 方式二：
+      //   let sum = arr.reduce((prev, item) => {
+      //     return prev + item;
+      //   }, 0);
+      //   return [sum, sum / arr.length];
+      // }
+      // var res = getSumAndAverage(arr);
+      // console.log(res);
+      //8、 求数组中的最大值。var arr = [10,5,6,9,4,1]；
+      // var arr = [10, 50, 6, 9, 4, 1];
+      // function getMax(arr) {
+      //   // 方式一
+      //   // var max = arr[0];
+      //   // for (var i = 1; i < arr.length; i++) {
+      //   //   if (arr[i] > max) {
+      //   //     max = arr[i];
+      //   //   }
+      //   // }
+      //   // return max;
+      //   // 方式二：
+      //   return Math.max(...arr);
+      // }
+      // var res = getMax(arr);
+      // console.log(res);
+      // 9：定义两个数组并合并。
+      // var arr1 = [1, 2, 3];
+      // var arr2 = [4, 5, 6, 7];
+      // 方式一
+      // function contant(arr1, arr2) {
+      //   for (var i = 0; i < arr2.length; i++) {
+      //     arr1.push(arr2[i]);
+      //   }
+      //   return arr1;
+      // }
+      // var res = contant(arr1, arr2);
+      // console.log(res);
+      // 方式二
+      // var arr = arr1.concat(arr2);
+      // console.log(arr);
+      // 10、弹出框接收N位评委的打分，去掉一个最高分和一个最低分，求最后的平均分。
+      var num = +prompt("输入几位评委评分");
+      function getAverage(num) {
+        // 获取评委的评分
+        var scoArr = [];
+        for (var i = 0; i < num; i++) {
+          var sco = +prompt("请输入分数");
+          scoArr.push(sco);
+        }
+        scoArr = scoArr.sort();
+
+        // 除去第一位，最后一位，算出平均分
+        var sum = 0,
+          average = 0;
+        for (var i = 1; i < scoArr.length - 1; i++) {
+          sum += scoArr[i];
+        }
+        average = sum / (scoArr.length - 2);
+        return average;
+      }
+      var res = getAverage(num);
+      console.log(res);
+    </script>
+  </body>
+</html>

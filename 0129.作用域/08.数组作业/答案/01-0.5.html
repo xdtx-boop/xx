@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 1、将数组[2,4,6,8,10]的内容反过来存放，输出[10,8,6,4,2]
+      // var arr1 = [2, 4, 6, 8, 10];
+      // function reverseArr(arr) {
+      //   var newarr = [];
+      //   for (var i = arr1.length - 1; i >= 0; i--) {
+      //     // newarr[newarr.length] = arr1[i];
+      //     newarr.push(arr1[i]);
+      //   }
+      //   return newarr;
+      // }
+      // console.log(reverseArr(arr1));
+      //2、将数组中[90,20,49,10,80,65,44,70,60]中，大于60的元素筛选出来
+      // var arr = [90, 20, 4, 10, 0, 65, 44, 70, 60];
+      // // 方式二：过滤方法
+      // let newArr = arr.filter((item) => {
+      //   // return true;
+      //   return item >= 60; //将为true的情况，返回到一个新的数组中
+      // });
+      // console.log(newArr);
+
+      // 方式一：自己循环筛选
+      // function getNewArr() {
+      //   var newarr = [];
+      //   var j = 0;
+      //   for (var i = 0; i < arr.length; i++) {
+      //     if (arr[i] > 5) {
+      //       // 第一种方式
+      //       // newarr[j] = arr[i];
+      //       // j++;
+      //       //第二种方式
+      //       // newarr[newarr.length]=arr[i]
+      //       // 第三种方式
+      //       newarr.push(arr[i]);
+      //     }
+      //   }
+      //   return newarr;
+      // }
+      // console.log(getNewArr());
+      // 3、数组排列，把一组数据按从大到小排列（冒泡排序）。
+      // var arr = [1, 3, 6, 4, 5, 2];
+      // function sort(arr) {
+      //   //外层循环决定数值比较的轮数，6个值确定5个值，就能排列出大小
+      //   for (var i = 0; i < arr.length - 1; i++) {
+      //     //将取出来的元素进行两两对比，较大的数放到后面，进行交换
+      //     for (var j = 0; j < arr.length - i - 1; j++) {
+      //       if (arr[j] > arr[j + 1]) {
+      //         var temp = arr[j];
+      //         arr[j] = arr[j + 1];
+      //         arr[j + 1] = temp;
+      //       }
+      //     }
+      //   }
+      //   return arr;
+      // }
+      // console.log(sort(arr));
+      /* 
+      4、   var perArr = [
+    { name: "张三", age: 18 },
+    { name: "李四", age: 28 },
+    { name: "王五", age: 8 },
+    { name: "张六", age: 48 },
+    { name: "赵七", age: 38 },
+      ];
+    创建一个函数，可以将perArr中的满18岁的Person提取出来，
+    然后封装到一个新的数组中并返回
+      */
+      // var perArr = [
+      //   { name: "张三", age: 18 },
+      //   { name: "李四", age: 28 },
+      //   { name: "王五", age: 8 },
+      //   { name: "张六", age: 48 },
+      //   { name: "赵七", age: 38 },
+      // ];
+      // function getPer(perArr, age) {
+      //   return perArr.filter((item) => {
+      //     return item.age > age;
+      //   });
+      // }
+      // let res = getPer(perArr, 28);
+      // console.log(res);
+
+      // function getPer(perArr) {
+      //   var newArr = [];
+      //   for (var i = 0; i < perArr.length; i++) {
+      //     if (perArr[i].age >= 18) {
+      //       newArr.push(perArr[i]);
+      //     }
+      //   }
+      //   return newArr;
+      // }
+      // var res = getPer(perArr);
+      // console.log(res);
+      // 5、去除重复的数组 var arr = [1, 2, 3, 2, 2, 1, 3, 4, 2, 5];
+      var arr = [1, 2, 3, 2, 2, 1, 3, 4, 2, 5];
+      // 方式一 for+indexOf
+      // function newArr(arr) {
+      //   var newArr = [];
+      //   for (var i = 0; i < arr.length; i++) {
+      //     if (newArr.indexOf(arr[i]) == -1) {
+      //       newArr.push(arr[i]);
+      //     }
+      //   }
+      //   return newArr;
+      // }
+      // 方式二：for+includs
+      // function newArr(arr) {
+      //   var newArr = [];
+      //   for (var i = 0; i < arr.length; i++) {
+      //     if (!newArr.includes(arr[i])) {
+      //       newArr.push(arr[i]);
+      //     }
+      //   }
+      //   return newArr;
+      // }
+      // 方式三：filter+indexOf
+      // function newArr(arr) {
+      //   return arr.filter((item, index) => {
+      //     return arr.indexOf(item) === index;
+      //   });
+      // }
+      // var res = newArr(arr);
+      // console.log(res);
+      // 方式四：new Set()
+      let res = [...new Set(arr)];//创建一个不重复的集合
+      console.log(res);
+      
+
+    </script>
+  </body>
+</html>

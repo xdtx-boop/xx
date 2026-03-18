@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>call()-apply()</title>
+    <script>
+      // Object.prototype.toString.call()
+      // function fun() {
+      //   console.log("123");
+      // }
+      // console.log(fun.prototype);
+      // fun()
+      // 改变this的指向
+      // fun.call();
+      // fun.apply();
+      // fun.bind()()
+
+      // 需求：以下代码输出什么
+      var myName = "我是window";
+      function fun() {
+        // console.log("a=", a);
+        console.log(this.myName);
+      }
+      var obj1 = {
+        myName: "我是obj1",
+        sayName: function (a,b) {
+          console.log(a);
+          console.log(b);
+          console.log(this.myName);
+        },
+      };
+      var obj2 = {
+        myName: "我是obj2",
+      };
+      // obj1.sayName(1,2);//正常调用
+      // 需求：this指向obj2对象
+      // call(指定this是谁,实参1，实参2，·····)
+      // obj1.sayName.call(obj2,1,2)
+      // obj1.sayName.call(window)
+      // obj1.sayName.call();//如果什么都不传，默认传递的是window
+
+      // apply(指定this是谁,[参数1，参数2,·····])
+      // obj1.sayName.apply(obj2,[1,2])
+      // obj1.sayName.apply(window)
+      // obj1.sayName.apply();//如果什么都不传，默认传递的是window
+
+      // bind(指定this是谁)
+      obj1.sayName.bind(obj2)(1,2);
+      // obj1.sayName.bind(window)();
+      // obj1.sayName.bind()(); //如果什么都不传，默认传递的是window
+
+      /* 
+       1、 call()-apply() 
+         -这两个方法都是函数对象的方法，需要通过函数对象来调用
+         -当对函数调用call()和apply()方法时，都会调用函数执行
+         -在调用call和apply()可以将一个对象指定为第一个参数
+            此时这个对象将会成为函数执行的this
+         -call()方法可以将实参在对象之后一次传递
+          apply()方法需要将实参封装到一个数组中统一传递
+          
+       2、 this的情况
+           1.以函数形式调用时，this永远是window
+           2.以方法的形式调用时，this是调用方法的对象
+           3.以构造函数的形式调用时，this是新创建的那个对象
+           4.使用call和apply调用时，this是指定的那个对象
+        */
+    </script>
+  </head>
+  <body></body>
+</html>

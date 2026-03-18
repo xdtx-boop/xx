@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+      a {
+        color: rgb(51, 51, 51);
+      }
+      ul {
+        width: 190px;
+        height: 480px;
+        background-color: azure;
+        line-height: 2;
+        margin: 0 auto;
+      }
+      li {
+        padding-left: 10px;
+      }
+      /* li:hover {
+        background-color: rgb(217, 217, 217);
+      }
+      a:hover {
+        color: red;
+      } */
+    </style>
+    <script>
+      window.onload = () => {
+        const a = document.querySelectorAll("ul>li"),
+          b = document.querySelectorAll("a");
+        for (let c = 0; c < a.length; c++) {
+          a[c].addEventListener("mouseover", () => {
+            a[c].style.backgroundColor = "rgb(217, 217, 217)";
+          });
+          a[c].addEventListener("mouseleave", () => {
+            a[c].style.backgroundColor = "transparent";
+          });
+        }
+        for (let c = 0; c < b.length; c++) {
+          b[c].addEventListener("mouseover", () => {
+            b[c].style.color = "red";
+          });
+          b[c].addEventListener("mouseleave", () => {
+            b[c].style.color = "black";
+          });
+        }
+      };
+    </script>
+  </head>
+  <body>
+    <ul>
+      <li><a href="#">家用电器</a></li>
+      <li>
+        <a href="#">手机</a>/ <a href="#">运营商</a>/
+        <a href="#">数码</a>
+      </li>
+      <li>
+        <a href="#">电脑</a>/ <a href="#">办公</a>/
+        <a href="#">文具用品</a>
+      </li>
+      <li>
+        <a href="#">家居</a>/ <a href="#">家具</a>/ <a href="#">家装</a>/
+        <a href="#">厨具</a>
+      </li>
+      <li>
+        <a href="#">家居</a>/ <a href="#">家具</a>/ <a href="#">家装</a>/
+        <a href="#">厨具</a>
+      </li>
+    </ul>
+  </body>
+</html>
